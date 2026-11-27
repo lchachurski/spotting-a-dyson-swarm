@@ -1,0 +1,50 @@
+50372 stars scanned; 45613 bright and steady enough (6 to 110 mJy); 38413 clean after dropping crowded ones (7x7 over 5x5 above 1.038)
+
+changes between visits: 38314 clean stars with two visits or more
+   changed by 3% or more and 5 times the uncertainty in either detector: 33 stars (0.09%). They are left out of the cliff ranking below, because a star that
+   changes between visits shows false cliffs: its colours were photographed at different times.
+   detector 1 (bluer than 1.1 um) changed by 4% or more: 22; detector 2 by 4% or more: 7
+   detector 1 changed and detector 2 held still (at most half as much, allowing for its uncertainty): 3
+   the mirror case, detector 2 changed and detector 1 held still: 0
+   detector 1 only, the most significant:
+      1191376515769335424  RP 12.28 colour  1.27   41.5 mJy scatter 2.6%:  +7.4 +- 1.1% against  +0.2 +- 0.8% in the other detector, visits around MJD 60880 and 61246
+      1204063643003896832  RP 13.77 colour  1.40   12.3 mJy scatter 2.9%:  -6.4 +- 1.1% against  -1.1 +- 0.9% in the other detector, visits around MJD 60875 and 61248
+      4466621440717808256  RP 13.78 colour  0.84    8.1 mJy scatter 2.2%:  +5.3 +- 1.0% against  +0.0 +- 1.1% in the other detector, visits around MJD 61082 and 61256
+   detector 2 only, the most significant:
+
+cliffs: 38380 stars judged. A typical star can be judged at 57 of the 75 cutoffs. Uncertainty of a cliff in one star: 1.5% at the median
+score against look-alikes: median 1.7, 99% of stars below 3.5, 99.9% below 4.7, highest 10.7
+   at or above 4: 114   5: 27   6: 9   7: 5   8: 1
+   cutoffs 0.82 to 0.92 um: highest score 7.3, so the bar there is 7.8; stars at or above 5: 19
+   cutoffs 0.92 to 1.04 um: highest score 4.8, so the bar there is 5.3; stars at or above 5: 0
+   cutoffs 1.15 to 1.35 um: highest score 10.7, so the bar there is 11.2; stars at or above 5: 3
+   cutoffs 1.35 to 1.57 um: highest score 7.2, so the bar there is 7.7; stars at or above 5: 5
+   the other side (blue side brighter, which no swarm gives): at or below -5: 34   -6: 8   -7: 5; of the -6 ones, 7 sit outside 0.92 to 1.04 um, next to the join
+
+the 25 highest:
+   Gaia DR3                 RP  BP-RP   teff  logg     mJy  img scat% | cut um  cliff%    +-  group%  score | depth at cut-0.02 .. cut+0.02, %
+   1204320619485392384   12.69   0.94   5430   4.1    23.0   77   2.4 |   1.20   +21.0   1.5    -0.1   10.7 | -53 -53 +21 +21 +21
+   1195473948927786496   13.51   0.18    nan   nan     9.3  108   2.5 |   0.87    +7.9   0.9    +0.7    7.3 | +6 +6 +8 +8 +7
+   4463731133886564864   10.98   0.82   5735   4.4   107.3   87   2.0 |   1.43   +12.9   1.5    +0.5    7.2 | +9 +9 +13 +13 +14
+   4464635379121622912   11.29   0.14    nan   nan    62.8   92   2.2 |   0.85    +6.7   1.2    -1.2    7.1 | +2 +7 +7 +8 +8
+   1169495096207349760   13.64   0.12    nan   nan     7.6   96   2.9 |   0.85   +12.5   1.7    -1.2    7.0 | +7 +7 +12 +13 +10
+   1202396027460758144   12.03   0.13    nan   nan    35.7  121   2.7 |   0.87    +7.5   0.9    +0.7    6.9 | +6 +7 +7 +8 +6
+   1195380249921087488   13.53   0.07    nan   nan     7.9  119   3.2 |   0.85    +8.7   1.4    -1.2    6.3 | -1 +3 +9 +9 +8
+   4457902622747540096   12.26   0.14    nan   nan    29.1   74   2.7 |   0.88    +8.9   1.2    +0.9    6.2 | +8 +8 +9 +8 +8
+   1191836145990526464   11.16  -0.03   9998   3.6    51.6  102   2.6 |   0.90    +6.8   1.0    +0.8    6.1 | +6 +5 +7 +7 +4
+   1196640633846848512   13.06   0.11    nan   nan    13.1  100   3.0 |   0.87    +9.2   1.4    +0.7    5.9 | +4 +6 +9 +9 +8
+   4465752895251481216   13.48   0.16    nan   nan     9.0  103   2.9 |   0.86    +8.0   1.3    -0.1    5.9 | +3 +6 +8 +9 +8
+   1207681345494528768   13.05  -0.02    nan   nan    12.5   84   2.8 |   0.87    +6.9   1.0    +0.7    5.7 | +2 +4 +7 +8 +6
+   4454069038019151104   13.01   0.06    nan   nan    12.6   85   3.1 |   0.89    +9.3   1.5    +0.9    5.6 | +9 +9 +9 +9 +8
+   4451424987431452032   11.20   1.12   5576   3.2   102.7   81   1.4 |   1.47   +10.5   1.4    +0.3    5.4 | . -5 +11 +11 -3
+   1201942891230932736   13.21   0.13    nan   nan    11.7   87   2.7 |   0.86    +8.2   1.5    -0.1    5.3 | +4 +7 +8 +8 +8
+   4454302924757840768   12.17   0.96   5291   4.5    38.4   79   1.4 |   1.30    +7.7   1.0    +0.5    5.3 | +7 +6 +8 +8 +6
+   1166300057152248704   12.95   1.12    nan   nan    20.4  107   2.3 |   1.43   +10.7   1.4    +0.1    5.3 | +9 +9 +11 +11 +10
+   1201071249090951168   12.47   0.25    nan   nan    23.2   98   2.8 |   0.87    +7.2   1.2    +0.7    5.3 | +5 +7 +7 +8 +7
+   4451771196155770880   12.01   0.08   9260   3.4    33.9   84   3.1 |   0.86    +8.0   1.4    -0.1    5.2 | +4 +4 +8 +8 +6
+   1206248613124645760   12.73   0.09    nan   nan    17.6   82   2.4 |   0.89    +7.9   1.3    +0.9    5.2 | +7 +8 +8 +8 +8
+   4456166867547254272   11.97   0.30    nan   nan    35.6   90   2.4 |   0.88    +6.4   1.0    +0.9    5.2 | +5 +6 +6 +7 +6
+   4457616852803881344   13.42   0.07   9392   3.5     8.6   74   3.7 |   0.87    +9.4   1.6    +0.7    5.2 | +4 +8 +9 +10 +9
+   1204780004890931584   11.70   1.08   5125   4.5    62.0   87   1.6 |   1.32   +10.2   1.7    +0.5    5.1 | +9 +10 +10 +10 +6
+   1200155050964309376   13.72   0.10   9110   3.4     6.8  102   3.8 |   0.87    +9.0   1.6    +0.7    5.0 | +7 +8 +9 +9 +6
+   4463715431486059392   13.07   0.98    nan   nan    17.6   99   1.8 |   1.45    +8.5   1.4    +0.0    5.0 | +6 +6 +8 +8 +5

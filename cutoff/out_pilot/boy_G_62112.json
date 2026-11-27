@@ -1,0 +1,21 @@
+{
+ "name": "boy_G_62112",
+ "ra": 301.944709,
+ "dec": 44.355855,
+ "pm_mas_yr": [
+  -5.08,
+  1.02
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 164,
+ "images_measured": 161,
+ "not_measured": {
+  "star too close to the edge": 3
+ },
+ "megabytes": 62.9,
+ "seconds": 61.5
+}

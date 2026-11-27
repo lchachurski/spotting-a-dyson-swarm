@@ -1,0 +1,21 @@
+{
+ "name": "boy_G_45792",
+ "ra": 301.267372,
+ "dec": 44.027704,
+ "pm_mas_yr": [
+  20.89,
+  10.33
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 128,
+ "images_measured": 127,
+ "not_measured": {
+  "star too close to the edge": 1
+ },
+ "megabytes": 49.4,
+ "seconds": 72.8
+}

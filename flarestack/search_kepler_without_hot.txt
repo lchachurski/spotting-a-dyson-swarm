@@ -1,0 +1,24 @@
+rows of the last search reused, nothing searched again; 54 of its 2290 stars left out
+2236 stars searched; same-phase noise curves available for 1980
+score with real flares    (median / 90% / 99% / highest): 0.8 / 2.9 / 5.1 / 10.0
+score from chance alone   (median / 90% / 99% / highest): -0.3 / 1.4 / 3.0 / 5.5
+threshold 6.0: 16 stars score above it
+   what became of them (per window set): not the same every time: 6, not level: 5, candidate: 2, not repeatable: 1, too few flares: 1, tied to rotation: 1
+   candidates left: 2
+   kepler 11970692   long  score 10.04  step    194 ppm to 10.50 h  n=82  level  1.39 | smaller flares  2.83 (   101 ppm), bigger  0.64 (    75 ppm) | rotation   None h -> not the same every time
+   kepler 11666309   long  score  8.47  step    802 ppm to 10.50 h  n=23  level  1.14 | smaller flares   2.3 (   498 ppm), bigger  5.16 (  3556 ppm) | rotation  40.77 h -> not the same every time
+   kepler 11190713   long  score  8.33  step    436 ppm to  9.50 h  n=28  level  0.66 | smaller flares -0.09 (     0 ppm), bigger  8.47 (   717 ppm) | rotation 133.16 h -> not the same every time
+   kepler 6035535    long  score  8.26  step   2097 ppm to 10.50 h  n=13  level  0.73 | smaller flares   3.9 (  3678 ppm), bigger  8.72 ( 11889 ppm) | rotation  13.75 h -> not the same every time
+   kepler 6843185    long  score  8.22  step    433 ppm to 10.50 h  n=38  level  0.88 | smaller flares  5.54 (   553 ppm), bigger  4.28 (   437 ppm) | rotation 135.36 h -> not repeatable
+   kepler 11709022   long  score  7.86  step    717 ppm to 10.50 h  n=34  level  0.13 | smaller flares  4.42 (   615 ppm), bigger  6.11 (  1268 ppm) | rotation  17.31 h -> not level
+   kepler 7449976    long  score  7.14  step    232 ppm to  9.00 h  n=31  level  1.74 | smaller flares -0.33 (     0 ppm), bigger  3.49 (   598 ppm) | rotation  21.78 h -> not the same every time
+   kepler 9992083    long  score  6.91  step    949 ppm to 10.50 h  n=12  level  1.22 | smaller flares  0.45 (   216 ppm), bigger   4.6 (  1385 ppm) | rotation  10.09 h -> tied to rotation
+smallest fake step found again, by how long it lasts after the flare peak (number of stars):
+    1.5 h: <=0.05%: 0, <=0.1%: 0, <=0.2%: 0, <=0.5%: 0, <=1%: 0, never: 1702, of 1702 stars with at least 12 usable flares
+    2.0 h: <=0.05%: 0, <=0.1%: 0, <=0.2%: 0, <=0.5%: 1, <=1%: 1, never: 1701, of 1702 stars with at least 12 usable flares
+    2.5 h: <=0.05%: 16, <=0.1%: 25, <=0.2%: 53, <=0.5%: 64, <=1%: 64, never: 1636, of 1702 stars with at least 12 usable flares
+    3.0 h: <=0.05%: 268, <=0.1%: 537, <=0.2%: 718, <=0.5%: 802, <=1%: 818, never: 879, of 1702 stars with at least 12 usable flares
+    4.0 h: <=0.05%: 379, <=0.1%: 812, <=0.2%: 1251, <=0.5%: 1475, <=1%: 1515, never: 321, of 1847 stars with at least 12 usable flares
+    6.0 h: <=0.05%: 636, <=0.1%: 1201, <=0.2%: 1606, <=0.5%: 1776, <=1%: 1801, never: 39, of 1847 stars with at least 12 usable flares
+    8.0 h: <=0.05%: 786, <=0.1%: 1356, <=0.2%: 1697, <=0.5%: 1821, <=1%: 1833, never: 6, of 1847 stars with at least 12 usable flares
+   10.0 h: <=0.05%: 824, <=0.1%: 1368, <=0.2%: 1709, <=0.5%: 1818, <=1%: 1833, never: 8, of 1847 stars with at least 12 usable flares

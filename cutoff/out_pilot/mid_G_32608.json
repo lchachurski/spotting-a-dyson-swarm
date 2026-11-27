@@ -1,0 +1,21 @@
+{
+ "name": "mid_G_32608",
+ "ra": 239.670791,
+ "dec": 14.711451,
+ "pm_mas_yr": [
+  26.13,
+  -26.42
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 142,
+ "images_measured": 139,
+ "not_measured": {
+  "star too close to the edge": 3
+ },
+ "megabytes": 57.8,
+ "seconds": 57.4
+}

@@ -1,0 +1,21 @@
+{
+ "name": "hilat_K_60256",
+ "ra": 189.948495,
+ "dec": 5.010997,
+ "pm_mas_yr": [
+  -30.41,
+  -18.42
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 113,
+ "images_measured": 111,
+ "not_measured": {
+  "star too close to the edge": 2
+ },
+ "megabytes": 46.7,
+ "seconds": 68.5
+}

@@ -1,0 +1,21 @@
+{
+ "name": "boy_G_20768",
+ "ra": 301.071859,
+ "dec": 44.642616,
+ "pm_mas_yr": [
+  3.94,
+  -11.58
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 148,
+ "images_measured": 141,
+ "not_measured": {
+  "star too close to the edge": 7
+ },
+ "megabytes": 55.2,
+ "seconds": 69.2
+}

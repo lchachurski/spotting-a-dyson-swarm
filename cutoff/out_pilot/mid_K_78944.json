@@ -1,0 +1,21 @@
+{
+ "name": "mid_K_78944",
+ "ra": 239.738487,
+ "dec": 14.573971,
+ "pm_mas_yr": [
+  -18.5,
+  -5.37
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 132,
+ "images_measured": 127,
+ "not_measured": {
+  "star too close to the edge": 5
+ },
+ "megabytes": 53.1,
+ "seconds": 59.9
+}

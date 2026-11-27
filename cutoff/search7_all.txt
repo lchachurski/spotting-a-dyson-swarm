@@ -1,0 +1,483 @@
+
+============================== kepler ==============================
+247978 stars scanned; 184210 bright and steady enough (6 to 90 mJy); 164582 clean after dropping crowded ones (7x7 over 5x5 above 1.213)
+changes between visits: 151945 clean stars with two visits or more; changed by 3% or more and 5 times the uncertainty in either detector: 333 (0.22%), set aside
+   detector 1 changed by 4% or more and detector 2 held still: 56; the mirror case: 10
+brief changes: 150 clean stars set aside (0.09%): a run of low exposures in 149, a run of high ones in 1, both in 0; 0 of them also changed between visits
+   runs of low exposures that share their time (within half an hour) with another star's run, which would point at the exposures and not at the star: 45 of 149
+   stars left in with a run that could not be checked, for lack of normal images of other days at those wavelengths: 0
+   the strongest runs of low exposures:
+      2086665506641958272  RP 13.14 colour  1.07   17.6 mJy: 8 exposures 35% low around MJD 60792.15, 0.81 to 1.57 um
+      2128893453296443008  RP 13.81 colour  1.24   10.0 mJy: 4 exposures 44% low around MJD 60966.44, 0.86 to 0.92 um; 2 runs
+      2076611258777357824  RP 11.58 colour  0.85   62.3 mJy: 4 exposures 38% low around MJD 60792.80, 1.39 to 1.49 um
+      2107671057811634176  RP 12.41 colour  0.48   25.7 mJy: 3 exposures 51% low around MJD 60948.03, 0.77 to 0.81 um; 4 runs
+      2126219166140210560  RP 13.97 colour  0.84    7.9 mJy: 4 exposures 36% low around MJD 61138.82, 0.85 to 0.91 um
+      2139632177203129856  RP 13.24 colour  0.73   12.8 mJy: 4 exposures 34% low around MJD 61190.48, 1.21 to 1.29 um; 4 runs
+      2087408020587915904  RP 12.09 colour  0.79   41.4 mJy: 4 exposures 33% low around MJD 60792.12, 0.77 to 0.83 um
+      2135488770715834496  RP 11.77 colour  1.21   69.3 mJy: 4 exposures 33% low around MJD 60972.48, 1.12 to 1.20 um; 4 runs
+Gaia variables: 9052 of the 164099 stars left are listed as variable by Gaia (5.52%); G range of 0.05 mag or more: 1714 (1.04%), set aside
+   their classes in Gaia: RS 599, DSCT|GDOR|SXPHE 391, SOLAR_LIKE 330, ECL 215, LPV 120, no class 54, S 3, RR 1, SPB 1
+hot stars: 494 by colour, 3627 more by Gaia's class alone (their colours: median 0.52, up to 2.49); 2304 of all hot stars have a temperature and a gravity
+
+============================== north ==============================
+61874 stars scanned; 53847 bright and steady enough (6 to 90 mJy); 45413 clean after dropping crowded ones (7x7 over 5x5 above 1.023)
+changes between visits: 45389 clean stars with two visits or more; changed by 3% or more and 5 times the uncertainty in either detector: 30 (0.07%), set aside
+   detector 1 changed by 4% or more and detector 2 held still: 2; the mirror case: 0
+brief changes: 38 clean stars set aside (0.08%): a run of low exposures in 36, a run of high ones in 2, both in 0; 0 of them also changed between visits
+   runs of low exposures that share their time (within half an hour) with another star's run, which would point at the exposures and not at the star: 2 of 36
+   stars left in with a run that could not be checked, for lack of normal images of other days at those wavelengths: 0
+   the strongest runs of low exposures:
+      3718318978180519296  RP 14.14 colour  0.96    6.3 mJy: 4 exposures 43% low around MJD 60841.05, 1.20 to 1.29 um
+      3902457111062055552  RP 13.90 colour  2.58   16.7 mJy: 4 exposures 42% low around MJD 60822.91, 0.95 to 1.02 um; 2 runs
+      3948378248555038208  RP 13.80 colour  1.48   11.6 mJy: 4 exposures 41% low around MJD 61187.44, 1.10 to 1.18 um; 5 runs
+      3738222062788485120  RP 13.49 colour  1.06   13.1 mJy: 4 exposures 32% low around MJD 61207.74, 0.81 to 0.87 um
+      3691110635238302208  RP 13.97 colour  0.79    6.9 mJy: 3 exposures 41% low around MJD 61197.77, 1.18 to 1.24 um
+      3943280431613408128  RP 11.71 colour  0.76   52.8 mJy: 4 exposures 25% low around MJD 61032.16, 0.85 to 0.91 um
+      3687466475746736768  RP 13.31 colour  1.43   15.7 mJy: 2 exposures 44% low around MJD 61043.08, 0.76 to 0.78 um
+      3714142620701281664  RP 13.56 colour  1.25   12.3 mJy: 4 exposures 21% low around MJD 60843.56, 1.10 to 1.18 um; 2 runs
+Gaia variables: 2890 of the 45345 stars left are listed as variable by Gaia (6.37%); G range of 0.05 mag or more: 417 (0.92%), set aside
+   their classes in Gaia: RS 171, SOLAR_LIKE 117, no class 48, ECL 31, DSCT|GDOR|SXPHE 26, LPV 16, S 7, RR 1
+hot stars: 76 by colour, 207 more by Gaia's class alone (their colours: median 0.79, up to 2.58); 99 of all hot stars have a temperature and a gravity
+
+============================== mid ==============================
+50372 stars scanned; 44587 bright and steady enough (6 to 90 mJy); 37608 clean after dropping crowded ones (7x7 over 5x5 above 1.039)
+changes between visits: 37516 clean stars with two visits or more; changed by 3% or more and 5 times the uncertainty in either detector: 33 (0.09%), set aside
+   detector 1 changed by 4% or more and detector 2 held still: 3; the mirror case: 0
+brief changes: 25 clean stars set aside (0.07%): a run of low exposures in 25, a run of high ones in 0, both in 0; 0 of them also changed between visits
+   runs of low exposures that share their time (within half an hour) with another star's run, which would point at the exposures and not at the star: 0 of 25
+   stars left in with a run that could not be checked, for lack of normal images of other days at those wavelengths: 0
+   the strongest runs of low exposures:
+      4455960816494559232  RP 13.24 colour  0.65   12.7 mJy: 4 exposures 33% low around MJD 60875.49, 1.37 to 1.47 um; 3 runs
+      1216913291799272448  RP 14.18 colour  1.86    9.4 mJy: 3 exposures 43% low around MJD 61078.87, 1.15 to 1.21 um; 2 runs
+      4453375035725325312  RP 13.34 colour  1.23   14.3 mJy: 3 exposures 40% low around MJD 60882.49, 0.91 to 0.97 um; 2 runs
+      1204320619485392384  RP 12.69 colour  0.94   23.0 mJy: 4 exposures 29% low around MJD 60868.97, 1.11 to 1.19 um; 3 runs
+      1216415384832127232  RP 13.45 colour  0.83   11.1 mJy: 4 exposures 26% low around MJD 61074.66, 0.86 to 0.93 um; 3 runs
+      1205604058792521344  RP 12.63 colour  0.88   25.7 mJy: 3 exposures 28% low around MJD 61082.74, 1.25 to 1.31 um
+      4431024717408130432  RP 12.86 colour  0.56   16.9 mJy: 4 exposures 21% low around MJD 61078.05, 0.77 to 0.83 um; 2 runs
+      1189055171843466752  RP 14.11 colour  0.89    6.3 mJy: 4 exposures 20% low around MJD 61234.42, 1.32 to 1.41 um
+Gaia variables: 2203 of the 37550 stars left are listed as variable by Gaia (5.87%); G range of 0.05 mag or more: 319 (0.85%), set aside
+   their classes in Gaia: RS 118, SOLAR_LIKE 82, no class 45, DSCT|GDOR|SXPHE 37, ECL 24, LPV 8, S 4, RR 1
+hot stars: 60 by colour, 216 more by Gaia's class alone (their colours: median 0.78, up to 2.11); 114 of all hot stars have a temperature and a gravity
+
+============================== cap2 ==============================
+56588 stars scanned; 51111 bright and steady enough (6 to 90 mJy); 43181 clean after dropping crowded ones (7x7 over 5x5 above 1.021)
+changes between visits: 43130 clean stars with two visits or more; changed by 3% or more and 5 times the uncertainty in either detector: 31 (0.07%), set aside
+   detector 1 changed by 4% or more and detector 2 held still: 3; the mirror case: 1
+brief changes: 33 clean stars set aside (0.08%): a run of low exposures in 33, a run of high ones in 0, both in 0; 0 of them also changed between visits
+   runs of low exposures that share their time (within half an hour) with another star's run, which would point at the exposures and not at the star: 2 of 33
+   stars left in with a run that could not be checked, for lack of normal images of other days at those wavelengths: 0
+   the strongest runs of low exposures:
+      1522871884198349440  RP 12.23 colour  0.83   34.4 mJy: 4 exposures 31% low around MJD 61020.36, 0.76 to 0.98 um
+      1535200982957824512  RP 13.49 colour  1.48   14.6 mJy: 4 exposures 30% low around MJD 60806.60, 1.42 to 1.53 um; 4 runs
+      1514642623779727616  RP 12.84 colour  1.44   27.2 mJy: 3 exposures 25% low around MJD 61176.92, 1.53 to 1.61 um
+      1500943739690383744  RP 14.01 colour  0.60    6.1 mJy: 5 exposures 15% low around MJD 60828.44, 0.87 to 1.01 um
+      1496564522315886720  RP 13.50 colour  0.86   10.7 mJy: 4 exposures 18% low around MJD 61032.57, 1.18 to 1.27 um
+      4015656334267200640  RP 13.44 colour  0.91   11.4 mJy: 4 exposures 17% low around MJD 61175.90, 1.14 to 1.22 um
+      1465465213880806912  RP 13.62 colour  1.64   13.1 mJy: 3 exposures 23% low around MJD 61020.00, 1.00 to 1.05 um
+      1525631864543977856  RP 13.56 colour  1.09   14.4 mJy: 3 exposures 22% low around MJD 60819.37, 0.85 to 0.91 um
+Gaia variables: 3956 of the 43117 stars left are listed as variable by Gaia (9.18%); G range of 0.05 mag or more: 548 (1.27%), set aside
+   their classes in Gaia: SOLAR_LIKE 285, RS 119, no class 65, DSCT|GDOR|SXPHE 28, LPV 24, ECL 19, S 7, RR 1
+hot stars: 68 by colour, 189 more by Gaia's class alone (their colours: median 0.81, up to 2.43); 84 of all hot stars have a temperature and a gravity
+
+============================== cap3 ==============================
+59247 stars scanned; 50516 bright and steady enough (6 to 90 mJy); 42738 clean after dropping crowded ones (7x7 over 5x5 above 1.021)
+changes between visits: 42213 clean stars with two visits or more; changed by 3% or more and 5 times the uncertainty in either detector: 20 (0.05%), set aside
+   detector 1 changed by 4% or more and detector 2 held still: 0; the mirror case: 0
+brief changes: 38 clean stars set aside (0.09%): a run of low exposures in 38, a run of high ones in 0, both in 0; 0 of them also changed between visits
+   runs of low exposures that share their time (within half an hour) with another star's run, which would point at the exposures and not at the star: 8 of 38
+   stars left in with a run that could not be checked, for lack of normal images of other days at those wavelengths: 0
+   the strongest runs of low exposures:
+      720607589993874688   RP 12.22 colour  0.69   30.8 mJy: 4 exposures 40% low around MJD 60999.76, 0.89 to 0.95 um
+      3989125324847496832  RP 12.40 colour  0.71   26.9 mJy: 4 exposures 34% low around MJD 60794.24, 0.82 to 0.88 um; 3 runs
+      757357701000344960   RP 13.43 colour  1.07   13.2 mJy: 3 exposures 41% low around MJD 60804.23, 0.85 to 0.89 um; 4 runs
+      3982134011442311936  RP 11.80 colour  0.61   45.4 mJy: 3 exposures 38% low around MJD 60798.95, 0.77 to 0.87 um
+      3984894988219217408  RP 13.22 colour  0.85   13.6 mJy: 3 exposures 38% low around MJD 61177.26, 0.97 to 1.02 um
+      3994068660406320128  RP 13.11 colour  0.80   15.2 mJy: 3 exposures 37% low around MJD 60812.31, 0.90 to 0.94 um; 2 runs
+      3982980974697858048  RP 12.26 colour  0.88   33.4 mJy: 4 exposures 28% low around MJD 60816.39, 1.24 to 1.33 um
+      3999738910590593024  RP 12.63 colour  0.72   22.1 mJy: 4 exposures 27% low around MJD 60809.46, 1.48 to 1.59 um
+Gaia variables: 1564 of the 42680 stars left are listed as variable by Gaia (3.66%); G range of 0.05 mag or more: 213 (0.50%), set aside
+   their classes in Gaia: RS 126, ECL 24, DSCT|GDOR|SXPHE 16, LPV 16, SOLAR_LIKE 14, no class 13, S 2, RR 1, CEP 1
+hot stars: 75 by colour, 220 more by Gaia's class alone (their colours: median 0.78, up to 2.49); 104 of all hot stars have a temperature and a gravity
+
+============================== cap4 ==============================
+71115 stars scanned; 63705 bright and steady enough (6 to 90 mJy); 53339 clean after dropping crowded ones (7x7 over 5x5 above 1.025)
+changes between visits: 53266 clean stars with two visits or more; changed by 3% or more and 5 times the uncertainty in either detector: 37 (0.07%), set aside
+   detector 1 changed by 4% or more and detector 2 held still: 4; the mirror case: 0
+brief changes: 42 clean stars set aside (0.08%): a run of low exposures in 42, a run of high ones in 0, both in 0; 1 of them also changed between visits
+   runs of low exposures that share their time (within half an hour) with another star's run, which would point at the exposures and not at the star: 4 of 42
+   stars left in with a run that could not be checked, for lack of normal images of other days at those wavelengths: 0
+   the strongest runs of low exposures:
+      1282024858567188736  RP 14.03 colour  1.43    9.4 mJy: 4 exposures 43% low around MJD 60854.63, 0.85 to 0.91 um
+      1259277199937850368  RP 12.36 colour  1.29   38.8 mJy: 4 exposures 42% low around MJD 61043.36, 0.92 to 0.99 um
+      1280152699501421440  RP 14.08 colour  1.01    7.1 mJy: 4 exposures 32% low around MJD 60850.71, 0.78 to 0.88 um
+      1262920362997504640  RP 13.73 colour  1.93   14.4 mJy: 4 exposures 28% low around MJD 61221.04, 1.15 to 1.23 um; 2 runs
+      1261749726711071360  RP 12.61 colour  0.89   24.3 mJy: 4 exposures 28% low around MJD 60865.23, 0.93 to 1.00 um; 3 runs
+      1279579922662946688  RP 11.72 colour  0.85   52.4 mJy: 4 exposures 26% low around MJD 61217.17, 0.98 to 1.05 um; 2 runs
+      1241060216411081728  RP 12.77 colour  0.67   20.9 mJy: 4 exposures 25% low around MJD 60849.95, 1.26 to 1.36 um
+      1450746532755975680  RP 14.09 colour  0.83    6.1 mJy: 3 exposures 32% low around MJD 61205.30, 1.51 to 1.63 um; 4 runs
+Gaia variables: 4021 of the 53261 stars left are listed as variable by Gaia (7.55%); G range of 0.05 mag or more: 483 (0.91%), set aside
+   their classes in Gaia: SOLAR_LIKE 164, RS 160, no class 54, DSCT|GDOR|SXPHE 50, ECL 37, LPV 11, S 4, RR 2, YSO 1
+hot stars: 90 by colour, 273 more by Gaia's class alone (their colours: median 0.79, up to 2.39); 143 of all hot stars have a temperature and a gravity
+
+============================== cap5 ==============================
+76373 stars scanned; 62233 bright and steady enough (6 to 90 mJy); 52216 clean after dropping crowded ones (7x7 over 5x5 above 1.025)
+changes between visits: 52115 clean stars with two visits or more; changed by 3% or more and 5 times the uncertainty in either detector: 40 (0.08%), set aside
+   detector 1 changed by 4% or more and detector 2 held still: 4; the mirror case: 0
+brief changes: 45 clean stars set aside (0.09%): a run of low exposures in 43, a run of high ones in 2, both in 0; 0 of them also changed between visits
+   runs of low exposures that share their time (within half an hour) with another star's run, which would point at the exposures and not at the star: 16 of 43
+   stars left in with a run that could not be checked, for lack of normal images of other days at those wavelengths: 1
+   the strongest runs of low exposures:
+      3759039906711564032  RP 13.60 colour  1.17   12.9 mJy: 4 exposures 43% low around MJD 61015.24, 0.81 to 0.86 um; 4 runs
+      3784413916366014976  RP 12.89 colour  1.15   24.4 mJy: 4 exposures 40% low around MJD 61025.02, 1.50 to 1.61 um; 3 runs
+      3914838127386768128  RP 12.92 colour  1.26   23.0 mJy: 4 exposures 39% low around MJD 61179.10, 1.37 to 1.47 um; 2 runs
+      3911087933742611584  RP 13.21 colour  1.33   17.2 mJy: 4 exposures 39% low around MJD 60811.50, 1.46 to 1.57 um; 3 runs
+      3586723443678280320  RP 13.34 colour  1.59   19.1 mJy: 4 exposures 35% low around MJD 61026.31, 0.89 to 0.96 um; 2 runs
+      3762695473635995776  RP 12.47 colour  1.41   39.9 mJy: 4 exposures 34% low around MJD 61008.32, 0.96 to 1.03 um
+      3756835007940937984  RP 13.74 colour  1.53   11.8 mJy: 4 exposures 32% low around MJD 61013.14, 0.96 to 1.03 um; 3 runs
+      3800664358922401024  RP 13.11 colour  1.03   16.9 mJy: 4 exposures 30% low around MJD 61176.45, 1.32 to 1.41 um; 3 runs
+Gaia variables: 1604 of the 52131 stars left are listed as variable by Gaia (3.08%); G range of 0.05 mag or more: 313 (0.60%), set aside
+   their classes in Gaia: RS 183, ECL 33, LPV 28, SOLAR_LIKE 26, DSCT|GDOR|SXPHE 26, no class 12, S 5
+hot stars: 75 by colour, 280 more by Gaia's class alone (their colours: median 0.78, up to 2.35); 125 of all hot stars have a temperature and a gravity
+
+############################## the same once more, with the stars that rule 9 lets in ##############################
+
+============================== kepler ==============================
+247978 stars scanned; 184210 bright and steady enough (6 to 90 mJy); 166644 clean after dropping crowded ones (7x7 over 5x5 above 1.213)
+changes between visits: 153792 clean stars with two visits or more; changed by 3% or more and 5 times the uncertainty in either detector: 355 (0.23%), set aside
+   detector 1 changed by 4% or more and detector 2 held still: 58; the mirror case: 13
+brief changes: 159 clean stars set aside (0.10%): a run of low exposures in 158, a run of high ones in 1, both in 0; 0 of them also changed between visits
+   runs of low exposures that share their time (within half an hour) with another star's run, which would point at the exposures and not at the star: 47 of 158
+   stars left in with a run that could not be checked, for lack of normal images of other days at those wavelengths: 0
+   the strongest runs of low exposures:
+      2086665506641958272  RP 13.14 colour  1.07   17.6 mJy: 8 exposures 35% low around MJD 60792.15, 0.81 to 1.57 um
+      2104591085224328064  RP 13.12 colour  0.51   12.3 mJy: 4 exposures 46% low around MJD 61131.89, 1.28 to 1.37 um; 3 runs
+      2128893453296443008  RP 13.81 colour  1.24   10.0 mJy: 4 exposures 44% low around MJD 60966.44, 0.86 to 0.92 um; 2 runs
+      2076611258777357824  RP 11.58 colour  0.85   62.3 mJy: 4 exposures 38% low around MJD 60792.80, 1.39 to 1.49 um
+      2107671057811634176  RP 12.41 colour  0.48   25.7 mJy: 3 exposures 51% low around MJD 60948.03, 0.77 to 0.81 um; 4 runs
+      2126219166140210560  RP 13.97 colour  0.84    7.9 mJy: 4 exposures 36% low around MJD 61138.82, 0.85 to 0.91 um
+      2128386612795059712  RP 13.80 colour  1.24   12.2 mJy: 4 exposures 35% low around MJD 60815.49, 1.42 to 1.53 um; 6 runs
+      2139632177203129856  RP 13.24 colour  0.73   12.8 mJy: 4 exposures 34% low around MJD 61190.48, 1.21 to 1.29 um; 4 runs
+Gaia variables: 9171 of the 166130 stars left are listed as variable by Gaia (5.52%); G range of 0.05 mag or more: 1775 (1.07%), set aside
+   their classes in Gaia: RS 613, DSCT|GDOR|SXPHE 396, SOLAR_LIKE 331, ECL 231, LPV 141, no class 58, S 3, RR 1, SPB 1
+hot stars: 498 by colour, 3679 more by Gaia's class alone (their colours: median 0.52, up to 2.49); 2339 of all hot stars have a temperature and a gravity
+
+============================== north ==============================
+61874 stars scanned; 53847 bright and steady enough (6 to 90 mJy); 45501 clean after dropping crowded ones (7x7 over 5x5 above 1.023)
+changes between visits: 45477 clean stars with two visits or more; changed by 3% or more and 5 times the uncertainty in either detector: 34 (0.07%), set aside
+   detector 1 changed by 4% or more and detector 2 held still: 2; the mirror case: 0
+brief changes: 39 clean stars set aside (0.09%): a run of low exposures in 37, a run of high ones in 2, both in 0; 0 of them also changed between visits
+   runs of low exposures that share their time (within half an hour) with another star's run, which would point at the exposures and not at the star: 2 of 37
+   stars left in with a run that could not be checked, for lack of normal images of other days at those wavelengths: 0
+   the strongest runs of low exposures:
+      3927584727032528128  RP 11.66 colour  0.43   52.1 mJy: 4 exposures 49% low around MJD 60826.78, 1.24 to 1.33 um; 2 runs
+      3718318978180519296  RP 14.14 colour  0.96    6.3 mJy: 4 exposures 43% low around MJD 60841.05, 1.20 to 1.29 um
+      3902457111062055552  RP 13.90 colour  2.58   16.7 mJy: 4 exposures 42% low around MJD 60822.91, 0.95 to 1.02 um; 2 runs
+      3948378248555038208  RP 13.80 colour  1.48   11.6 mJy: 4 exposures 41% low around MJD 61187.44, 1.10 to 1.18 um; 5 runs
+      3738222062788485120  RP 13.49 colour  1.06   13.1 mJy: 4 exposures 32% low around MJD 61207.74, 0.81 to 0.87 um
+      3691110635238302208  RP 13.97 colour  0.79    6.9 mJy: 3 exposures 41% low around MJD 61197.77, 1.18 to 1.24 um
+      3943280431613408128  RP 11.71 colour  0.76   52.8 mJy: 4 exposures 25% low around MJD 61032.16, 0.85 to 0.91 um
+      3687466475746736768  RP 13.31 colour  1.43   15.7 mJy: 2 exposures 44% low around MJD 61043.08, 0.76 to 0.78 um
+Gaia variables: 2904 of the 45428 stars left are listed as variable by Gaia (6.39%); G range of 0.05 mag or more: 431 (0.95%), set aside
+   their classes in Gaia: RS 174, SOLAR_LIKE 117, no class 48, ECL 37, DSCT|GDOR|SXPHE 27, LPV 20, S 7, RR 1
+hot stars: 76 by colour, 207 more by Gaia's class alone (their colours: median 0.79, up to 2.58); 99 of all hot stars have a temperature and a gravity
+
+============================== mid ==============================
+50372 stars scanned; 44587 bright and steady enough (6 to 90 mJy); 37652 clean after dropping crowded ones (7x7 over 5x5 above 1.039)
+changes between visits: 37560 clean stars with two visits or more; changed by 3% or more and 5 times the uncertainty in either detector: 34 (0.09%), set aside
+   detector 1 changed by 4% or more and detector 2 held still: 4; the mirror case: 0
+brief changes: 26 clean stars set aside (0.07%): a run of low exposures in 26, a run of high ones in 0, both in 0; 0 of them also changed between visits
+   runs of low exposures that share their time (within half an hour) with another star's run, which would point at the exposures and not at the star: 0 of 26
+   stars left in with a run that could not be checked, for lack of normal images of other days at those wavelengths: 0
+   the strongest runs of low exposures:
+      4455960816494559232  RP 13.24 colour  0.65   12.7 mJy: 4 exposures 33% low around MJD 60875.49, 1.37 to 1.47 um; 3 runs
+      1216913291799272448  RP 14.18 colour  1.86    9.4 mJy: 3 exposures 43% low around MJD 61078.87, 1.15 to 1.21 um; 2 runs
+      4453375035725325312  RP 13.34 colour  1.23   14.3 mJy: 3 exposures 40% low around MJD 60882.49, 0.91 to 0.97 um; 2 runs
+      1204320619485392384  RP 12.69 colour  0.94   23.0 mJy: 4 exposures 29% low around MJD 60868.97, 1.11 to 1.19 um; 3 runs
+      1216415384832127232  RP 13.45 colour  0.83   11.1 mJy: 4 exposures 26% low around MJD 61074.66, 0.86 to 0.93 um; 3 runs
+      1205604058792521344  RP 12.63 colour  0.88   25.7 mJy: 3 exposures 28% low around MJD 61082.74, 1.25 to 1.31 um
+      4431024717408130432  RP 12.86 colour  0.56   16.9 mJy: 4 exposures 21% low around MJD 61078.05, 0.77 to 0.83 um; 2 runs
+      1189055171843466752  RP 14.11 colour  0.89    6.3 mJy: 4 exposures 20% low around MJD 61234.42, 1.32 to 1.41 um
+Gaia variables: 2213 of the 37592 stars left are listed as variable by Gaia (5.89%); G range of 0.05 mag or more: 327 (0.87%), set aside
+   their classes in Gaia: RS 120, SOLAR_LIKE 82, no class 48, DSCT|GDOR|SXPHE 37, ECL 26, LPV 9, S 4, RR 1
+hot stars: 61 by colour, 216 more by Gaia's class alone (their colours: median 0.78, up to 2.11); 114 of all hot stars have a temperature and a gravity
+
+============================== cap2 ==============================
+56588 stars scanned; 51111 bright and steady enough (6 to 90 mJy); 43246 clean after dropping crowded ones (7x7 over 5x5 above 1.021)
+changes between visits: 43195 clean stars with two visits or more; changed by 3% or more and 5 times the uncertainty in either detector: 33 (0.08%), set aside
+   detector 1 changed by 4% or more and detector 2 held still: 3; the mirror case: 1
+brief changes: 35 clean stars set aside (0.08%): a run of low exposures in 35, a run of high ones in 0, both in 0; 0 of them also changed between visits
+   runs of low exposures that share their time (within half an hour) with another star's run, which would point at the exposures and not at the star: 2 of 35
+   stars left in with a run that could not be checked, for lack of normal images of other days at those wavelengths: 0
+   the strongest runs of low exposures:
+      1522871884198349440  RP 12.23 colour  0.83   34.4 mJy: 4 exposures 31% low around MJD 61020.36, 0.76 to 0.98 um
+      1535200982957824512  RP 13.49 colour  1.48   14.6 mJy: 4 exposures 30% low around MJD 60806.60, 1.42 to 1.53 um; 4 runs
+      1522797357925896320  RP 13.78 colour  1.71   12.5 mJy: 3 exposures 31% low around MJD 61179.43, 1.13 to 1.19 um
+      1514642623779727616  RP 12.84 colour  1.44   27.2 mJy: 3 exposures 25% low around MJD 61176.92, 1.53 to 1.61 um
+      1500943739690383744  RP 14.01 colour  0.60    6.1 mJy: 5 exposures 15% low around MJD 60828.44, 0.87 to 1.01 um
+      1496564522315886720  RP 13.50 colour  0.86   10.7 mJy: 4 exposures 18% low around MJD 61032.57, 1.18 to 1.27 um
+      4015656334267200640  RP 13.44 colour  0.91   11.4 mJy: 4 exposures 17% low around MJD 61175.90, 1.14 to 1.22 um
+      1465465213880806912  RP 13.62 colour  1.64   13.1 mJy: 3 exposures 23% low around MJD 61020.00, 1.00 to 1.05 um
+Gaia variables: 3964 of the 43178 stars left are listed as variable by Gaia (9.18%); G range of 0.05 mag or more: 555 (1.29%), set aside
+   their classes in Gaia: SOLAR_LIKE 288, RS 120, no class 66, DSCT|GDOR|SXPHE 28, LPV 25, ECL 20, S 7, RR 1
+hot stars: 68 by colour, 189 more by Gaia's class alone (their colours: median 0.81, up to 2.43); 84 of all hot stars have a temperature and a gravity
+
+============================== cap3 ==============================
+59247 stars scanned; 50516 bright and steady enough (6 to 90 mJy); 42799 clean after dropping crowded ones (7x7 over 5x5 above 1.021)
+changes between visits: 42274 clean stars with two visits or more; changed by 3% or more and 5 times the uncertainty in either detector: 23 (0.05%), set aside
+   detector 1 changed by 4% or more and detector 2 held still: 0; the mirror case: 0
+brief changes: 38 clean stars set aside (0.09%): a run of low exposures in 38, a run of high ones in 0, both in 0; 0 of them also changed between visits
+   runs of low exposures that share their time (within half an hour) with another star's run, which would point at the exposures and not at the star: 8 of 38
+   stars left in with a run that could not be checked, for lack of normal images of other days at those wavelengths: 0
+   the strongest runs of low exposures:
+      720607589993874688   RP 12.22 colour  0.69   30.8 mJy: 4 exposures 40% low around MJD 60999.76, 0.89 to 0.95 um
+      3989125324847496832  RP 12.40 colour  0.71   26.9 mJy: 4 exposures 34% low around MJD 60794.24, 0.82 to 0.88 um; 3 runs
+      757357701000344960   RP 13.43 colour  1.07   13.2 mJy: 3 exposures 41% low around MJD 60804.23, 0.85 to 0.89 um; 4 runs
+      3982134011442311936  RP 11.80 colour  0.61   45.4 mJy: 3 exposures 38% low around MJD 60798.95, 0.77 to 0.87 um
+      3984894988219217408  RP 13.22 colour  0.85   13.6 mJy: 3 exposures 38% low around MJD 61177.26, 0.97 to 1.02 um
+      3994068660406320128  RP 13.11 colour  0.80   15.2 mJy: 3 exposures 37% low around MJD 60812.31, 0.90 to 0.94 um; 2 runs
+      3982980974697858048  RP 12.26 colour  0.88   33.4 mJy: 4 exposures 28% low around MJD 60816.39, 1.24 to 1.33 um
+      3999738910590593024  RP 12.63 colour  0.72   22.1 mJy: 4 exposures 27% low around MJD 60809.46, 1.48 to 1.59 um
+Gaia variables: 1568 of the 42738 stars left are listed as variable by Gaia (3.67%); G range of 0.05 mag or more: 217 (0.51%), set aside
+   their classes in Gaia: RS 129, ECL 25, DSCT|GDOR|SXPHE 16, LPV 16, SOLAR_LIKE 14, no class 13, S 2, RR 1, CEP 1
+hot stars: 75 by colour, 220 more by Gaia's class alone (their colours: median 0.78, up to 2.49); 104 of all hot stars have a temperature and a gravity
+
+============================== cap4 ==============================
+71115 stars scanned; 63705 bright and steady enough (6 to 90 mJy); 53415 clean after dropping crowded ones (7x7 over 5x5 above 1.025)
+changes between visits: 53342 clean stars with two visits or more; changed by 3% or more and 5 times the uncertainty in either detector: 38 (0.07%), set aside
+   detector 1 changed by 4% or more and detector 2 held still: 4; the mirror case: 0
+brief changes: 45 clean stars set aside (0.08%): a run of low exposures in 45, a run of high ones in 0, both in 0; 1 of them also changed between visits
+   runs of low exposures that share their time (within half an hour) with another star's run, which would point at the exposures and not at the star: 4 of 45
+   stars left in with a run that could not be checked, for lack of normal images of other days at those wavelengths: 0
+   the strongest runs of low exposures:
+      1259236243129748864  RP 14.19 colour  1.45    8.0 mJy: 4 exposures 46% low around MJD 61205.57, 1.24 to 1.33 um; 2 runs
+      1282024858567188736  RP 14.03 colour  1.43    9.4 mJy: 4 exposures 43% low around MJD 60854.63, 0.85 to 0.91 um
+      1259277199937850368  RP 12.36 colour  1.29   38.8 mJy: 4 exposures 42% low around MJD 61043.36, 0.92 to 0.99 um
+      1280152699501421440  RP 14.08 colour  1.01    7.1 mJy: 4 exposures 32% low around MJD 60850.71, 0.78 to 0.88 um
+      1262920362997504640  RP 13.73 colour  1.93   14.4 mJy: 4 exposures 28% low around MJD 61221.04, 1.15 to 1.23 um; 2 runs
+      1261749726711071360  RP 12.61 colour  0.89   24.3 mJy: 4 exposures 28% low around MJD 60865.23, 0.93 to 1.00 um; 3 runs
+      1279579922662946688  RP 11.72 colour  0.85   52.4 mJy: 4 exposures 26% low around MJD 61217.17, 0.98 to 1.05 um; 2 runs
+      1241060216411081728  RP 12.77 colour  0.67   20.9 mJy: 4 exposures 25% low around MJD 60849.95, 1.26 to 1.36 um
+Gaia variables: 4033 of the 53333 stars left are listed as variable by Gaia (7.56%); G range of 0.05 mag or more: 495 (0.93%), set aside
+   their classes in Gaia: SOLAR_LIKE 165, RS 164, no class 56, DSCT|GDOR|SXPHE 51, ECL 39, LPV 13, S 4, RR 2, YSO 1
+hot stars: 90 by colour, 273 more by Gaia's class alone (their colours: median 0.79, up to 2.39); 143 of all hot stars have a temperature and a gravity
+
+============================== cap5 ==============================
+76373 stars scanned; 62233 bright and steady enough (6 to 90 mJy); 52296 clean after dropping crowded ones (7x7 over 5x5 above 1.025)
+changes between visits: 52195 clean stars with two visits or more; changed by 3% or more and 5 times the uncertainty in either detector: 41 (0.08%), set aside
+   detector 1 changed by 4% or more and detector 2 held still: 4; the mirror case: 0
+brief changes: 48 clean stars set aside (0.09%): a run of low exposures in 46, a run of high ones in 2, both in 0; 0 of them also changed between visits
+   runs of low exposures that share their time (within half an hour) with another star's run, which would point at the exposures and not at the star: 16 of 46
+   stars left in with a run that could not be checked, for lack of normal images of other days at those wavelengths: 1
+   the strongest runs of low exposures:
+      3759039906711564032  RP 13.60 colour  1.17   12.9 mJy: 4 exposures 43% low around MJD 61015.24, 0.81 to 0.86 um; 4 runs
+      3784413916366014976  RP 12.89 colour  1.15   24.4 mJy: 4 exposures 40% low around MJD 61025.02, 1.50 to 1.61 um; 3 runs
+      3591311435118798336  RP 12.82 colour  0.96   21.0 mJy: 4 exposures 39% low around MJD 61182.22, 0.88 to 0.94 um; 2 runs
+      3914838127386768128  RP 12.92 colour  1.26   23.0 mJy: 4 exposures 39% low around MJD 61179.10, 1.37 to 1.47 um; 2 runs
+      3911087933742611584  RP 13.21 colour  1.33   17.2 mJy: 4 exposures 39% low around MJD 60811.50, 1.46 to 1.57 um; 3 runs
+      3586723443678280320  RP 13.34 colour  1.59   19.1 mJy: 4 exposures 35% low around MJD 61026.31, 0.89 to 0.96 um; 2 runs
+      3762695473635995776  RP 12.47 colour  1.41   39.9 mJy: 4 exposures 34% low around MJD 61008.32, 0.96 to 1.03 um
+      3811041442290209024  RP 11.85 colour  0.87   53.8 mJy: 4 exposures 32% low around MJD 60825.22, 1.25 to 1.34 um
+Gaia variables: 1614 of the 52207 stars left are listed as variable by Gaia (3.09%); G range of 0.05 mag or more: 323 (0.62%), set aside
+   their classes in Gaia: RS 185, ECL 35, LPV 33, SOLAR_LIKE 27, DSCT|GDOR|SXPHE 26, no class 12, S 5
+hot stars: 76 by colour, 280 more by Gaia's class alone (their colours: median 0.78, up to 2.35); 126 of all hot stars have a temperature and a gravity
+
+============================== search7: the stars that the scatter rule kept out, and that a cliff makes steady ==============================
+
+------------------------------ kepler ------------------------------
+12326 stars failed the scatter rule alone; around its best curve 2062 are at or below 4% and are let in
+   set aside by the standing rules: 22 for a change between visits, 9 for a brief change, 61 for a change in Gaia's record; judged: 1970
+   their scatter: 4.1% around the curve without a cliff, 3.9% around the best curve (medians)
+   score against the standing look-alikes: median 2.0, highest 6.3; at or above 4: 14   5: 5   6: 2   8: 0   10: 0
+   14 stars had a score of 4 or more in some zone; 1 scores are void: the star's core does not show it 1
+   cutoffs 0.82 to 0.92 um: highest score that stands 4.7 (before the checks 4.7); standing bar 5.4, bar of this class 5.4; above the standing bar 0, above the bar of the class 0
+   cutoffs 0.92 to 1.04 um: highest score that stands 4.1 (before the checks 4.1); standing bar 5.4, bar of this class 5.4; above the standing bar 0, above the bar of the class 0
+   cutoffs 1.15 to 1.35 um: highest score that stands 6.3 (before the checks 6.3); standing bar 6.1, bar of this class 6.8; above the standing bar 2, above the bar of the class 0
+   cutoffs 1.35 to 1.57 um: highest score that stands 5.2 (before the checks 5.2); standing bar 6.9, bar of this class 6.9; above the standing bar 0, above the bar of the class 0
+   the 12 highest that stand:
+   Gaia DR3                 RP  BP-RP   teff  logg     mJy  img scat% | cut um  cliff%    +- expect%  score | depth at cut-0.02 .. cut+0.02, % | hot star: class, temperature, gravity (Gaia)
+   2105762202546340992   13.93   3.34    nan   nan    25.9  122   5.1 |   1.24   +16.5   2.1    +1.3    6.3 | +14 +16 +17 +17 +14 |  | scatter 5.1 -> 3.7%
+   2105762202548465280   13.94   3.33    nan   nan    25.8  121   5.3 |   1.24   +16.8   2.1    +1.3    6.3 | +15 +17 +17 +17 +14 |  | scatter 5.3 -> 3.8%
+   2131474625559766400   13.90   3.18    nan   nan    23.5  107   4.4 |   1.20   +14.4   1.9    +2.0    5.7 | +12 +13 +14 +14 +14 |  | scatter 4.4 -> 2.9%
+   2086434918439142912   14.03   1.45    nan   nan    10.6   79   4.1 |   1.33   +10.3   1.9    -0.2    5.2 | +2 +8 +10 +10 +10 |  | scatter 4.1 -> 3.2%
+   2077479224433455744   14.00   0.81   6274   4.1     8.2   81   4.3 |   1.54   +18.3   3.5    -1.0    5.2 | +18 +18 +18 +18 . |  | scatter 4.3 -> 3.8%
+   2076051435562248192   14.14   0.79   9212   3.5     6.3  127   4.0 |   0.86   +15.3   2.9    +3.0    4.7 | +2 +15 +15 +16 +16 | hot A  9649 K g 4.2 | scatter 4.0 -> 3.5%
+   2103872176420155136   13.93   0.93   5686   4.4     8.2  102   4.4 |   1.34   +10.6   2.1    +0.7    4.5 | +7 +9 +11 +11 +6 |  | scatter 4.4 -> 3.9%
+   2079880145509596160   14.04   0.88   6121   3.9     7.0   94   4.4 |   1.44   +12.3   2.6    +0.2    4.4 | +9 +12 +12 +12 +11 |  | scatter 4.4 -> 3.9%
+   2131777059976237440   13.39   0.67   6252   4.1    12.1  100   4.0 |   1.37   +10.1   2.1    +1.0    4.3 | +9 +10 +10 +10 +6 |  | scatter 4.0 -> 3.6%
+   2100730871698919552   13.03   1.56   4586   1.7    33.2  112   5.9 |   1.25   +13.4   2.7    +1.0    4.2 | +13 +13 +13 +13 +12 |  | scatter 5.9 -> 3.5%
+   2128336928614738304   13.36   0.79   5791   4.1    13.3   93   4.4 |   1.35   +10.9   2.4    +0.9    4.1 | +7 +11 +11 +11 +7 |  | scatter 4.4 -> 4.0%
+   2051851498174635776   13.01   0.91   5644   4.3    18.5   81   4.1 |   1.36   +14.3   3.3    +0.6    4.1 | +14 +14 +14 +14 +8 |  | scatter 4.1 -> 3.8%
+
+------------------------------ north ------------------------------
+289 stars failed the scatter rule alone; around its best curve 88 are at or below 4% and are let in
+   set aside by the standing rules: 4 for a change between visits, 1 for a brief change, 14 for a change in Gaia's record; judged: 69
+   their scatter: 4.2% around the curve without a cliff, 3.5% around the best curve (medians)
+   score against the standing look-alikes: median 2.5, highest 4.0; at or above 4: 0   5: 0   6: 0   8: 0   10: 0
+   0 stars had a score of 4 or more in some zone; 0 scores are void: none
+   cutoffs 0.82 to 0.92 um: highest score that stands 3.1 (before the checks 3.1); standing bar 5.4, bar of this class 5.4; above the standing bar 0, above the bar of the class 0
+   cutoffs 0.92 to 1.04 um: highest score that stands 2.5 (before the checks 2.5); standing bar 5.4, bar of this class 5.4; above the standing bar 0, above the bar of the class 0
+   cutoffs 1.15 to 1.35 um: highest score that stands 4.0 (before the checks 4.0); standing bar 6.1, bar of this class 6.8; above the standing bar 0, above the bar of the class 0
+   cutoffs 1.35 to 1.57 um: highest score that stands 3.7 (before the checks 3.7); standing bar 6.9, bar of this class 6.9; above the standing bar 0, above the bar of the class 0
+   the 12 highest that stand:
+   Gaia DR3                 RP  BP-RP   teff  logg     mJy  img scat% | cut um  cliff%    +- expect%  score | depth at cut-0.02 .. cut+0.02, % | hot star: class, temperature, gravity (Gaia)
+   3708243672099616128   13.95   2.84    nan   nan    17.4  104   4.7 |   1.22   +13.2   2.2    +2.1    4.0 | +11 +12 +13 +13 +12 |  | scatter 4.7 -> 3.2%
+   3711347284185850880   13.52   2.62    nan   nan    23.9   74   4.4 |   1.23   +14.1   2.6    +1.9    3.9 | +11 +14 +14 +14 +9 |  | scatter 4.4 -> 3.4%
+   3740258186524389888   12.31   2.82    nan   nan    70.4   76   4.7 |   1.22   +13.8   2.5    +2.1    3.8 | +11 +13 +14 +14 +13 |  | scatter 4.7 -> 3.7%
+   3741760737883787136   12.74   1.28    nan   nan    27.7   88   4.8 |   1.17    +8.9   2.3    -0.4    3.8 | +9 +9 +9 +9 +9 |  | scatter 4.8 -> 2.7%
+   3928285566911203712   14.17   2.64   3474   4.7    11.1   78   4.2 |   1.49   +12.8   2.8    +1.8    3.7 | -1 +13 +13 +14 +14 |  | scatter 4.2 -> 3.5%
+   3930803242380871424   13.80   3.05    nan   nan    22.5   91   4.3 |   1.18   +12.0   2.2    +1.6    3.7 | +10 +11 +12 +12 +12 |  | scatter 4.3 -> 3.6%
+   3730786718485292160   12.41   2.92    nan   nan    74.0   76   4.4 |   1.20   +13.0   2.3    +2.2    3.7 | +10 +11 +13 +13 +13 |  | scatter 4.4 -> 3.2%
+   3933696194912069376   13.95   2.75    nan   nan    16.9   98   4.4 |   1.22   +11.9   2.1    +2.1    3.6 | +10 +12 +12 +12 +9 |  | scatter 4.4 -> 3.2%
+   3936227889154718464   13.34   3.36    nan   nan    41.7  104   4.1 |   1.23   +11.4   1.9    +1.9    3.6 | +11 +11 +11 +11 +9 |  | scatter 4.1 -> 3.1%
+   3743929799447328000   13.79   3.00    nan   nan    23.7  122   4.3 |   1.21   +10.5   1.6    +2.4    3.4 | +9 +9 +11 +10 +8 |  | scatter 4.3 -> 3.1%
+   3692003885356769536   13.26   2.59    nan   nan    29.3   75   4.1 |   1.18   +10.0   2.0    +1.6    3.3 | +6 +9 +10 +11 +12 |  | scatter 4.1 -> 3.2%
+   3714808374992009472   13.82   3.09    nan   nan    21.0   82   4.2 |   1.22   +11.7   2.4    +2.1    3.3 | +10 +13 +12 +12 +11 |  | scatter 4.2 -> 3.5%
+
+------------------------------ mid ------------------------------
+208 stars failed the scatter rule alone; around its best curve 44 are at or below 4% and are let in
+   set aside by the standing rules: 1 for a change between visits, 1 for a brief change, 8 for a change in Gaia's record; judged: 34
+   their scatter: 4.2% around the curve without a cliff, 3.6% around the best curve (medians)
+   score against the standing look-alikes: median 2.5, highest 4.2; at or above 4: 3   5: 0   6: 0   8: 0   10: 0
+   3 stars had a score of 4 or more in some zone; 0 scores are void: none
+   cutoffs 0.82 to 0.92 um: highest score that stands 3.4 (before the checks 3.4); standing bar 5.4, bar of this class 5.4; above the standing bar 0, above the bar of the class 0
+   cutoffs 0.92 to 1.04 um: highest score that stands 3.7 (before the checks 3.7); standing bar 5.4, bar of this class 5.4; above the standing bar 0, above the bar of the class 0
+   cutoffs 1.15 to 1.35 um: highest score that stands 4.2 (before the checks 4.2); standing bar 6.1, bar of this class 6.8; above the standing bar 0, above the bar of the class 0
+   cutoffs 1.35 to 1.57 um: highest score that stands 3.5 (before the checks 3.5); standing bar 6.9, bar of this class 6.9; above the standing bar 0, above the bar of the class 0
+   the 12 highest that stand:
+   Gaia DR3                 RP  BP-RP   teff  logg     mJy  img scat% | cut um  cliff%    +- expect%  score | depth at cut-0.02 .. cut+0.02, % | hot star: class, temperature, gravity (Gaia)
+   4453325321482271744   13.29   3.28   3012   5.1    42.0  102   4.9 |   1.21   +12.9   2.2    +1.4    4.2 | +11 +13 +13 +13 +11 |  | scatter 4.9 -> 3.6%
+   1200030015877282816   12.30   1.55    nan   nan    52.7  107   4.7 |   1.17    +8.5   1.9    -0.5    4.2 | +9 +8 +8 +8 +8 |  | scatter 4.7 -> 3.2%
+   1194206418179409280   12.90   3.12   3062   5.1    44.5   92   5.4 |   1.23   +14.0   2.7    +1.1    4.1 | +13 +14 +14 +14 +13 |  | scatter 5.4 -> 3.4%
+   4459861505792376960   11.92   0.92   5419   4.1    54.8  109   4.3 |   1.00    +8.5   2.1    +0.6    3.7 | +5 +8 +8 +8 +5 |  | scatter 4.3 -> 4.0%
+   1201870014225231872   12.23   1.60   4100   1.2    53.8   82   4.8 |   0.83   +18.5   5.6    -2.2    3.4 | . +11 +19 +16 +12 |  | scatter 4.8 -> 4.0%
+   4457218245479455744   11.25  -0.29    nan   nan    54.2  122   4.3 |   0.88   +11.1   1.9    +2.7    3.3 | +3 +4 +11 +11 +11 | hot O   nan K g nan | scatter 4.3 -> 3.5%
+   4463080394801979520   13.95   0.89   5482   4.1     7.7   90   4.2 |   1.19    +7.5   2.3    -0.4    3.3 | +5 +6 +8 +8 +4 |  | scatter 4.2 -> 4.0%
+   1199659343019082624   13.35   3.23    nan   nan    37.5   95   4.8 |   1.50   +12.8   2.7    +2.4    3.3 | +6 +7 +13 +14 +14 |  | scatter 4.8 -> 3.6%
+   1195925607692275328   13.32   3.09    nan   nan    39.0  105   4.0 |   1.20    +7.8   2.0    +1.3    2.9 | +7 +8 +8 +9 +8 |  | scatter 4.0 -> 3.4%
+   1201461202059200256   14.14   0.89   5466   4.3     6.0   87   4.1 |   0.88    +8.4   2.5    +1.2    2.7 | +4 +6 +8 +8 +5 |  | scatter 4.1 -> 3.8%
+   1195288131462496640   14.08   1.73   4315   4.6     9.3  104   4.1 |   1.22    +7.4   2.3    +0.5    2.7 | +2 +5 +7 +7 +4 |  | scatter 4.1 -> 3.8%
+   4431130472386759168   13.03   3.19    nan   nan    44.9   95   4.4 |   1.20    +8.6   2.1    +1.3    2.7 | +7 +7 +9 +9 +9 |  | scatter 4.4 -> 3.6%
+
+------------------------------ cap2 ------------------------------
+202 stars failed the scatter rule alone; around its best curve 65 are at or below 4% and are let in
+   set aside by the standing rules: 2 for a change between visits, 2 for a brief change, 7 for a change in Gaia's record; judged: 54
+   their scatter: 4.2% around the curve without a cliff, 3.5% around the best curve (medians)
+   score against the standing look-alikes: median 2.7, highest 4.3; at or above 4: 4   5: 0   6: 0   8: 0   10: 0
+   4 stars had a score of 4 or more in some zone; 0 scores are void: none
+   cutoffs 0.82 to 0.92 um: highest score that stands 4.2 (before the checks 4.2); standing bar 5.4, bar of this class 5.4; above the standing bar 0, above the bar of the class 0
+   cutoffs 0.92 to 1.04 um: highest score that stands 1.8 (before the checks 1.8); standing bar 5.4, bar of this class 5.4; above the standing bar 0, above the bar of the class 0
+   cutoffs 1.15 to 1.35 um: highest score that stands 4.3 (before the checks 4.3); standing bar 6.1, bar of this class 6.8; above the standing bar 0, above the bar of the class 0
+   cutoffs 1.35 to 1.57 um: highest score that stands 3.4 (before the checks 3.4); standing bar 6.9, bar of this class 6.9; above the standing bar 0, above the bar of the class 0
+   the 12 highest that stand:
+   Gaia DR3                 RP  BP-RP   teff  logg     mJy  img scat% | cut um  cliff%    +- expect%  score | depth at cut-0.02 .. cut+0.02, % | hot star: class, temperature, gravity (Gaia)
+   1461557446476463360   11.97   1.33    nan   nan    57.9  121   4.8 |   1.17    +8.6   2.0    -0.5    4.3 | +8 +9 +9 +9 +9 |  | scatter 4.8 -> 3.4%
+   1467644789524975232   13.41   3.45    nan   nan    38.1  107   5.0 |   1.21   +16.2   2.6    +2.8    4.3 | +12 +12 +16 +17 +16 |  | scatter 5.0 -> 3.7%
+   1448473120667166464   12.98   1.25   4565   1.7    21.2   78   4.4 |   0.83   +12.1   3.2    -1.7    4.2 | . +12 +12 +12 +8 |  | scatter 4.4 -> 3.5%
+   1496575414353574656   13.76   2.87    nan   nan    21.8   99   4.9 |   1.20   +13.8   2.1    +2.7    4.0 | +11 +11 +14 +14 +13 |  | scatter 4.9 -> 3.4%
+   1456213167130883328   13.61   2.92    nan   nan    24.1   99   4.5 |   1.21   +13.2   2.0    +2.8    3.8 | +12 +13 +13 +14 +12 |  | scatter 4.5 -> 2.9%
+   1474100194090038784   13.24   1.56   4437   1.3    20.4   95   4.4 |   1.18    +7.5   1.9    -0.4    3.8 | +5 +7 +8 +8 +8 |  | scatter 4.4 -> 3.7%
+   1540420330297176704   14.09   2.98    nan   nan    18.5   93   4.1 |   1.19   +13.0   2.2    +2.4    3.7 | +8 +11 +13 +13 +13 |  | scatter 4.1 -> 3.5%
+   1483119487973123328   12.35   2.95    nan   nan    82.7   90   4.4 |   1.17   +11.2   2.4    +1.6    3.4 | +11 +11 +11 +10 +10 |  | scatter 4.4 -> 3.6%
+   4013559634312673792   12.37   2.76    nan   nan    73.0   91   4.2 |   1.55   +14.9   2.6    +2.9    3.4 | +15 +15 +15 +15 . |  | scatter 4.2 -> 3.1%
+   3956618504090990592   12.23   1.61   4268   1.0    56.0  100   4.4 |   1.17    +6.6   2.0    -0.5    3.4 | +8 +8 +7 +7 +6 |  | scatter 4.4 -> 3.3%
+   4009053835662051712   13.56   2.83    nan   nan    25.9   97   4.1 |   1.25   +11.6   2.4    +1.9    3.4 | +10 +12 +12 +12 +8 |  | scatter 4.1 -> 3.3%
+   3962650253081662208   13.22   2.83    nan   nan    35.8   93   4.4 |   1.20   +11.1   2.0    +2.7    3.3 | +9 +11 +11 +12 +11 |  | scatter 4.4 -> 2.6%
+
+------------------------------ cap3 ------------------------------
+198 stars failed the scatter rule alone; around its best curve 61 are at or below 4% and are let in
+   set aside by the standing rules: 3 for a change between visits, 0 for a brief change, 4 for a change in Gaia's record; judged: 54
+   their scatter: 4.2% around the curve without a cliff, 3.6% around the best curve (medians)
+   score against the standing look-alikes: median 2.7, highest 4.2; at or above 4: 2   5: 0   6: 0   8: 0   10: 0
+   2 stars had a score of 4 or more in some zone; 0 scores are void: none
+   cutoffs 0.82 to 0.92 um: highest score that stands 3.0 (before the checks 3.0); standing bar 5.4, bar of this class 5.4; above the standing bar 0, above the bar of the class 0
+   cutoffs 0.92 to 1.04 um: highest score that stands 1.9 (before the checks 1.9); standing bar 5.4, bar of this class 5.4; above the standing bar 0, above the bar of the class 0
+   cutoffs 1.15 to 1.35 um: highest score that stands 4.2 (before the checks 4.2); standing bar 6.1, bar of this class 6.8; above the standing bar 0, above the bar of the class 0
+   cutoffs 1.35 to 1.57 um: highest score that stands 3.8 (before the checks 3.8); standing bar 6.9, bar of this class 6.9; above the standing bar 0, above the bar of the class 0
+   the 12 highest that stand:
+   Gaia DR3                 RP  BP-RP   teff  logg     mJy  img scat% | cut um  cliff%    +- expect%  score | depth at cut-0.02 .. cut+0.02, % | hot star: class, temperature, gravity (Gaia)
+   729971477692409088    13.69   2.68    nan   nan    20.6   74   4.4 |   1.18   +14.3   2.4    +1.7    4.2 | +9 +9 +14 +14 +14 |  | scatter 4.4 -> 3.4%
+   3995235242243230208   13.57   3.66    nan   nan    36.4   83   5.0 |   1.25   +13.4   2.6    +1.7    4.0 | +12 +12 +13 +13 +11 |  | scatter 5.0 -> 4.0%
+   3975788626759580032   13.67   3.02    nan   nan    26.0   92   4.1 |   1.52   +15.6   2.7    +3.9    3.8 | +13 +16 +16 +16 . |  | scatter 4.1 -> 3.4%
+   3974956227737256320   12.74   3.20    nan   nan    61.9   88   4.4 |   1.20   +13.0   1.9    +2.4    3.8 | +10 +11 +13 +13 +11 |  | scatter 4.4 -> 3.1%
+   3973469378779438592   14.00   3.16   3061   5.1    19.3   80   5.2 |   1.20   +12.9   2.2    +2.4    3.7 | +10 +10 +13 +13 +12 |  | scatter 5.2 -> 3.8%
+   732159230953946880    13.09   3.12    nan   nan    45.7   74   4.3 |   1.54   +14.3   2.7    +3.1    3.4 | +14 +14 +14 +14 . |  | scatter 4.3 -> 3.4%
+   3971186483402443008   14.14   3.43    nan   nan    21.3   98   4.4 |   1.50   +13.8   2.8    +2.9    3.3 | +4 +8 +14 +14 +14 |  | scatter 4.4 -> 3.0%
+   3994296877788575872   13.45   2.86    nan   nan    27.9   97   4.7 |   1.23   +11.2   2.3    +2.1    3.2 | +10 +11 +11 +11 +9 |  | scatter 4.7 -> 3.5%
+   3999976954857976064   14.12   3.46    nan   nan    19.1  101   4.6 |   1.22   +11.8   2.5    +2.4    3.2 | +10 +11 +12 +12 +10 |  | scatter 4.6 -> 3.6%
+   3978254586528389632   12.99   3.13   3066   5.1    46.8   71   4.9 |   1.22   +12.4   2.8    +2.4    3.1 | +9 +12 +12 +12 +12 |  | scatter 4.9 -> 3.9%
+   3984951853586409344   12.11   1.38   4440   1.2    54.5   79   8.2 |   1.17   +11.7   4.0    -0.6    3.1 | +12 +12 +12 +13 +13 |  | scatter 8.2 -> 3.8%
+   3979295072419463680   13.75   3.27    nan   nan    26.8   84   4.4 |   1.50   +14.2   3.1    +2.9    3.1 | +3 +11 +14 +14 +14 |  | scatter 4.4 -> 3.7%
+
+------------------------------ cap4 ------------------------------
+307 stars failed the scatter rule alone; around its best curve 76 are at or below 4% and are let in
+   set aside by the standing rules: 1 for a change between visits, 3 for a brief change, 12 for a change in Gaia's record; judged: 60
+   their scatter: 4.2% around the curve without a cliff, 3.5% around the best curve (medians)
+   score against the standing look-alikes: median 2.7, highest 4.3; at or above 4: 3   5: 0   6: 0   8: 0   10: 0
+   3 stars had a score of 4 or more in some zone; 0 scores are void: none
+   cutoffs 0.82 to 0.92 um: highest score that stands 2.8 (before the checks 2.8); standing bar 5.4, bar of this class 5.4; above the standing bar 0, above the bar of the class 0
+   cutoffs 0.92 to 1.04 um: highest score that stands 2.9 (before the checks 2.9); standing bar 5.4, bar of this class 5.4; above the standing bar 0, above the bar of the class 0
+   cutoffs 1.15 to 1.35 um: highest score that stands 4.1 (before the checks 4.1); standing bar 6.1, bar of this class 6.8; above the standing bar 0, above the bar of the class 0
+   cutoffs 1.35 to 1.57 um: highest score that stands 4.3 (before the checks 4.3); standing bar 6.9, bar of this class 6.9; above the standing bar 0, above the bar of the class 0
+   the 12 highest that stand:
+   Gaia DR3                 RP  BP-RP   teff  logg     mJy  img scat% | cut um  cliff%    +- expect%  score | depth at cut-0.02 .. cut+0.02, % | hot star: class, temperature, gravity (Gaia)
+   1187739984137387264   12.27   2.85   3000   4.1    78.3   96   4.1 |   1.47   +18.6   3.9    +0.1    4.3 | +5 +5 +19 +19 +19 |  | scatter 4.1 -> 3.4%
+   1251558628310990720   13.89   1.55   4406   2.3    11.9  106   4.2 |   1.17    +7.5   1.8    -0.6    4.1 | +9 +8 +7 +7 +7 |  | scatter 4.2 -> 3.7%
+   1227619064717943552   13.84   3.65    nan   nan    32.9  114   5.2 |   1.22   +15.3   2.5    +2.1    4.1 | +13 +15 +15 +15 +14 |  | scatter 5.2 -> 3.5%
+   1450652352713084160   13.59   2.75    nan   nan    22.6   96   4.4 |   1.52   +16.6   3.0    +3.7    3.7 | +8 +8 +17 +17 +11 |  | scatter 4.4 -> 3.7%
+   1267998629248905600   13.91   2.70   3436   4.7    17.8  122   4.1 |   1.52   +15.6   2.6    +3.7    3.7 | +10 +12 +16 +16 +16 |  | scatter 4.1 -> 3.3%
+   1282742358622892288   13.72   3.00   3116   5.0    24.6  104   4.1 |   1.23   +12.5   2.3    +1.9    3.6 | +12 +13 +12 +13 +13 |  | scatter 4.1 -> 3.3%
+   1253605850242418688   13.25   2.70    nan   nan    32.7   97   4.4 |   1.19   +11.6   2.0    +1.9    3.6 | +7 +9 +12 +12 +12 |  | scatter 4.4 -> 3.1%
+   1239215820014900224   13.92   3.55    nan   nan    26.6   94   4.7 |   1.21   +12.5   2.3    +2.3    3.6 | +9 +13 +13 +14 +12 |  | scatter 4.7 -> 3.7%
+   1279246427042297216   14.17   3.31    nan   nan    19.5   95   4.8 |   1.21   +12.3   2.3    +2.3    3.4 | +8 +10 +12 +12 +9 |  | scatter 4.8 -> 3.3%
+   1253321145450315008   13.50   3.12   3093   5.0    29.5   98   5.0 |   1.19   +11.6   2.2    +1.9    3.4 | +8 +8 +12 +12 +12 |  | scatter 5.0 -> 3.8%
+   1181168684174651392   12.44   3.17   3052   5.1    84.1  100   4.1 |   1.25   +10.0   2.0    +1.6    3.3 | +8 +7 +10 +10 +6 |  | scatter 4.1 -> 3.3%
+   1228408823304851968   13.22   3.29    nan   nan    44.8   98   4.2 |   1.19   +10.4   1.9    +1.9    3.2 | +8 +9 +10 +10 +9 |  | scatter 4.2 -> 3.4%
+
+------------------------------ cap5 ------------------------------
+281 stars failed the scatter rule alone; around its best curve 80 are at or below 4% and are let in
+   set aside by the standing rules: 1 for a change between visits, 3 for a brief change, 10 for a change in Gaia's record; judged: 66
+   their scatter: 4.2% around the curve without a cliff, 3.5% around the best curve (medians)
+   score against the standing look-alikes: median 2.5, highest 4.5; at or above 4: 3   5: 0   6: 0   8: 0   10: 0
+   3 stars had a score of 4 or more in some zone; 0 scores are void: none
+   cutoffs 0.82 to 0.92 um: highest score that stands 2.5 (before the checks 2.5); standing bar 5.4, bar of this class 5.4; above the standing bar 0, above the bar of the class 0
+   cutoffs 0.92 to 1.04 um: highest score that stands 2.8 (before the checks 2.8); standing bar 5.4, bar of this class 5.4; above the standing bar 0, above the bar of the class 0
+   cutoffs 1.15 to 1.35 um: highest score that stands 4.5 (before the checks 4.5); standing bar 6.1, bar of this class 6.8; above the standing bar 0, above the bar of the class 0
+   cutoffs 1.35 to 1.57 um: highest score that stands 3.8 (before the checks 3.8); standing bar 6.9, bar of this class 6.9; above the standing bar 0, above the bar of the class 0
+   the 12 highest that stand:
+   Gaia DR3                 RP  BP-RP   teff  logg     mJy  img scat% | cut um  cliff%    +- expect%  score | depth at cut-0.02 .. cut+0.02, % | hot star: class, temperature, gravity (Gaia)
+   3795785344793387008   12.04   1.55   4373   1.1    60.1  104   4.5 |   1.17    +8.1   1.8    -0.5    4.5 | +9 +9 +8 +8 +7 |  | scatter 4.5 -> 3.9%
+   3786550031235785344   14.12   4.15    nan   nan    27.1   83   5.5 |   1.21   +17.2   3.1    +2.0    4.3 | +15 +15 +17 +17 +14 |  | scatter 5.5 -> 3.9%
+   3787705205639834240   13.85   3.22    nan   nan    21.9   83   4.8 |   1.21   +14.5   2.4    +2.0    4.3 | +12 +14 +14 +15 +14 |  | scatter 4.8 -> 3.8%
+   3561220000891316736   12.84   3.27    nan   nan    61.4   96   4.6 |   1.23   +13.2   2.3    +1.7    4.0 | +13 +13 +13 +14 +12 |  | scatter 4.6 -> 3.8%
+   3808301944646071424   13.32   3.04   3097   5.0    36.4   75   4.1 |   1.48   +15.6   3.2    +0.8    3.8 | -3 -3 +16 +16 +16 |  | scatter 4.1 -> 3.3%
+   3813453427208590976   13.91   3.33   2999   5.1    24.7  116   4.6 |   1.21   +11.6   1.8    +2.0    3.8 | +7 +9 +12 +12 +10 |  | scatter 4.6 -> 3.4%
+   3562020926391930112   14.11   3.06   3094   5.1    16.0   99   4.7 |   1.22   +12.0   2.3    +1.9    3.5 | +7 +8 +12 +12 +12 |  | scatter 4.7 -> 3.7%
+   3803094829375222144   13.12   3.33    nan   nan    51.1   72   4.3 |   1.19   +12.8   2.6    +1.6    3.5 | +9 +9 +13 +13 +13 |  | scatter 4.3 -> 3.4%
+   3775062402467979648   11.95   1.31    nan   nan    62.0   93   4.9 |   1.17    +8.9   2.4    -0.5    3.5 | +7 +8 +9 +9 +9 |  | scatter 4.9 -> 3.4%
+   3784855958694603648   12.55   2.96    nan   nan    68.3   81   4.6 |   1.17   +10.6   2.2    +0.9    3.5 | +9 +9 +11 +11 +11 |  | scatter 4.6 -> 3.4%
+   3759794618364919424   13.89   3.49    nan   nan    23.8   91   5.0 |   1.22   +13.1   2.9    +1.9    3.3 | +10 +13 +13 +13 +11 |  | scatter 5.0 -> 3.8%
+   3795298673460008064   13.49   3.07    nan   nan    33.0   87   4.6 |   1.21   +11.4   2.4    +2.0    3.3 | +10 +11 +11 +12 +11 |  | scatter 4.6 -> 3.5%
+
+============================== all patches ==============================
+standing bars (search6, set by kepler): 0.82 to 0.92 um: 5.4, 0.92 to 1.04 um: 5.4, 1.15 to 1.35 um: 6.1, 1.35 to 1.57 um: 6.9
+bars for the stars let in (set by those of kepler, never below the standing bars): 5.4, 5.4, 6.8, 6.9
+patch    kept out   let in   judged     void | highest score by zone       | above the standing bars / above the bars of the class
+kepler      12326     2062     1970        1 |   4.7    4.1    6.3    5.2 | 2 / -
+north         289       88       69        0 |   3.1    2.5    4.0    3.7 | 0 / 0
+mid           208       44       34        0 |   3.4    3.7    4.2    3.5 | 0 / 0
+cap2          202       65       54        0 |   4.2    1.8    4.3    3.4 | 0 / 0
+cap3          198       61       54        0 |   3.0    1.9    4.2    3.8 | 0 / 0
+cap4          307       76       60        0 |   2.8    2.9    4.1    4.3 | 0 / 0
+cap5          281       80       66        0 |   2.5    2.8    4.5    3.8 | 0 / 0
+total: kept out by the scatter rule alone 13811; let in 2476; judged 2307. Standing search: 434176 judged
+
+stars let in that are above the bars of their class, zone by zone (each needs a second look before anything is said about it):
+   patch      Gaia DR3                 RP  BP-RP   teff  logg     mJy  img scat% | cut um  cliff%    +- expect%  score | depth at cut-0.02 .. cut+0.02, % | hot star: class, temperature, gravity (Gaia)
+   none
+
+the stars let in that hold the bars in kepler:
+   Gaia DR3                 RP  BP-RP   teff  logg     mJy  img scat% | cut um  cliff%    +- expect%  score | depth at cut-0.02 .. cut+0.02, % | hot star: class, temperature, gravity (Gaia)
+   2076051435562248192   14.14   0.79   9212   3.5     6.3  127   4.0 |   0.86   +15.3   2.9    +3.0    4.7 | +2 +15 +15 +16 +16 | hot A  9649 K g 4.2 | scatter 4.0 -> 3.5%
+   2078371684276043136   14.20   0.78   6178   4.2     6.6   77   4.0 |   0.96   +12.4   2.8    +0.9    4.1 | +6 +6 +12 +12 +7 |  | scatter 4.0 -> 3.6%
+   2105762202546340992   13.93   3.34    nan   nan    25.9  122   5.1 |   1.24   +16.5   2.1    +1.3    6.3 | +14 +16 +17 +17 +14 |  | scatter 5.1 -> 3.7%
+   2077479224433455744   14.00   0.81   6274   4.1     8.2   81   4.3 |   1.54   +18.3   3.5    -1.0    5.2 | +18 +18 +18 +18 . |  | scatter 4.3 -> 3.8%

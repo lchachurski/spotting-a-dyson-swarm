@@ -1,0 +1,6 @@
+# second plan for the night of 16 to 17 November 2026, started when night.txt is through (it was going twice as fast as estimated):
+# four more patches far from the Milky Way, next to the "north" patch. name, centre (ra, dec in degrees), radius in degrees
+cap2 195.0 34.0 12.0
+cap3 170.0 22.0 12.0
+cap4 220.0 22.0 12.0
+cap5 170.0 -2.0 12.0

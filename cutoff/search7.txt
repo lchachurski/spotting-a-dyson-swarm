@@ -1,0 +1,200 @@
+============================== search7: the stars that the scatter rule kept out, and that a cliff makes steady ==============================
+
+------------------------------ kepler ------------------------------
+12326 stars failed the scatter rule alone; around its best curve 2062 are at or below 4% and are let in
+   set aside by the standing rules: 22 for a change between visits, 9 for a brief change, 61 for a change in Gaia's record; judged: 1970
+   their scatter: 4.1% around the curve without a cliff, 3.9% around the best curve (medians)
+   score against the standing look-alikes: median 2.0, highest 6.3; at or above 4: 14   5: 5   6: 2   8: 0   10: 0
+   14 stars had a score of 4 or more in some zone; 1 scores are void: the star's core does not show it 1
+   cutoffs 0.82 to 0.92 um: highest score that stands 4.7 (before the checks 4.7); standing bar 5.4, bar of this class 5.4; above the standing bar 0, above the bar of the class 0
+   cutoffs 0.92 to 1.04 um: highest score that stands 4.1 (before the checks 4.1); standing bar 5.4, bar of this class 5.4; above the standing bar 0, above the bar of the class 0
+   cutoffs 1.15 to 1.35 um: highest score that stands 6.3 (before the checks 6.3); standing bar 6.1, bar of this class 6.8; above the standing bar 2, above the bar of the class 0
+   cutoffs 1.35 to 1.57 um: highest score that stands 5.2 (before the checks 5.2); standing bar 6.9, bar of this class 6.9; above the standing bar 0, above the bar of the class 0
+   the 12 highest that stand:
+   Gaia DR3                 RP  BP-RP   teff  logg     mJy  img scat% | cut um  cliff%    +- expect%  score | depth at cut-0.02 .. cut+0.02, % | hot star: class, temperature, gravity (Gaia)
+   2105762202546340992   13.93   3.34    nan   nan    25.9  122   5.1 |   1.24   +16.5   2.1    +1.3    6.3 | +14 +16 +17 +17 +14 |  | scatter 5.1 -> 3.7%
+   2105762202548465280   13.94   3.33    nan   nan    25.8  121   5.3 |   1.24   +16.8   2.1    +1.3    6.3 | +15 +17 +17 +17 +14 |  | scatter 5.3 -> 3.8%
+   2131474625559766400   13.90   3.18    nan   nan    23.5  107   4.4 |   1.20   +14.4   1.9    +2.0    5.7 | +12 +13 +14 +14 +14 |  | scatter 4.4 -> 2.9%
+   2086434918439142912   14.03   1.45    nan   nan    10.6   79   4.1 |   1.33   +10.3   1.9    -0.2    5.2 | +2 +8 +10 +10 +10 |  | scatter 4.1 -> 3.2%
+   2077479224433455744   14.00   0.81   6274   4.1     8.2   81   4.3 |   1.54   +18.3   3.5    -1.0    5.2 | +18 +18 +18 +18 . |  | scatter 4.3 -> 3.8%
+   2076051435562248192   14.14   0.79   9212   3.5     6.3  127   4.0 |   0.86   +15.3   2.9    +3.0    4.7 | +2 +15 +15 +16 +16 | hot A  9649 K g 4.2 | scatter 4.0 -> 3.5%
+   2103872176420155136   13.93   0.93   5686   4.4     8.2  102   4.4 |   1.34   +10.6   2.1    +0.7    4.5 | +7 +9 +11 +11 +6 |  | scatter 4.4 -> 3.9%
+   2079880145509596160   14.04   0.88   6121   3.9     7.0   94   4.4 |   1.44   +12.3   2.6    +0.2    4.4 | +9 +12 +12 +12 +11 |  | scatter 4.4 -> 3.9%
+   2131777059976237440   13.39   0.67   6252   4.1    12.1  100   4.0 |   1.37   +10.1   2.1    +1.0    4.3 | +9 +10 +10 +10 +6 |  | scatter 4.0 -> 3.6%
+   2100730871698919552   13.03   1.56   4586   1.7    33.2  112   5.9 |   1.25   +13.4   2.7    +1.0    4.2 | +13 +13 +13 +13 +12 |  | scatter 5.9 -> 3.5%
+   2128336928614738304   13.36   0.79   5791   4.1    13.3   93   4.4 |   1.35   +10.9   2.4    +0.9    4.1 | +7 +11 +11 +11 +7 |  | scatter 4.4 -> 4.0%
+   2051851498174635776   13.01   0.91   5644   4.3    18.5   81   4.1 |   1.36   +14.3   3.3    +0.6    4.1 | +14 +14 +14 +14 +8 |  | scatter 4.1 -> 3.8%
+
+------------------------------ north ------------------------------
+289 stars failed the scatter rule alone; around its best curve 88 are at or below 4% and are let in
+   set aside by the standing rules: 4 for a change between visits, 1 for a brief change, 14 for a change in Gaia's record; judged: 69
+   their scatter: 4.2% around the curve without a cliff, 3.5% around the best curve (medians)
+   score against the standing look-alikes: median 2.5, highest 4.0; at or above 4: 0   5: 0   6: 0   8: 0   10: 0
+   0 stars had a score of 4 or more in some zone; 0 scores are void: none
+   cutoffs 0.82 to 0.92 um: highest score that stands 3.1 (before the checks 3.1); standing bar 5.4, bar of this class 5.4; above the standing bar 0, above the bar of the class 0
+   cutoffs 0.92 to 1.04 um: highest score that stands 2.5 (before the checks 2.5); standing bar 5.4, bar of this class 5.4; above the standing bar 0, above the bar of the class 0
+   cutoffs 1.15 to 1.35 um: highest score that stands 4.0 (before the checks 4.0); standing bar 6.1, bar of this class 6.8; above the standing bar 0, above the bar of the class 0
+   cutoffs 1.35 to 1.57 um: highest score that stands 3.7 (before the checks 3.7); standing bar 6.9, bar of this class 6.9; above the standing bar 0, above the bar of the class 0
+   the 12 highest that stand:
+   Gaia DR3                 RP  BP-RP   teff  logg     mJy  img scat% | cut um  cliff%    +- expect%  score | depth at cut-0.02 .. cut+0.02, % | hot star: class, temperature, gravity (Gaia)
+   3708243672099616128   13.95   2.84    nan   nan    17.4  104   4.7 |   1.22   +13.2   2.2    +2.1    4.0 | +11 +12 +13 +13 +12 |  | scatter 4.7 -> 3.2%
+   3711347284185850880   13.52   2.62    nan   nan    23.9   74   4.4 |   1.23   +14.1   2.6    +1.9    3.9 | +11 +14 +14 +14 +9 |  | scatter 4.4 -> 3.4%
+   3740258186524389888   12.31   2.82    nan   nan    70.4   76   4.7 |   1.22   +13.8   2.5    +2.1    3.8 | +11 +13 +14 +14 +13 |  | scatter 4.7 -> 3.7%
+   3741760737883787136   12.74   1.28    nan   nan    27.7   88   4.8 |   1.17    +8.9   2.3    -0.4    3.8 | +9 +9 +9 +9 +9 |  | scatter 4.8 -> 2.7%
+   3928285566911203712   14.17   2.64   3474   4.7    11.1   78   4.2 |   1.49   +12.8   2.8    +1.8    3.7 | -1 +13 +13 +14 +14 |  | scatter 4.2 -> 3.5%
+   3930803242380871424   13.80   3.05    nan   nan    22.5   91   4.3 |   1.18   +12.0   2.2    +1.6    3.7 | +10 +11 +12 +12 +12 |  | scatter 4.3 -> 3.6%
+   3730786718485292160   12.41   2.92    nan   nan    74.0   76   4.4 |   1.20   +13.0   2.3    +2.2    3.7 | +10 +11 +13 +13 +13 |  | scatter 4.4 -> 3.2%
+   3933696194912069376   13.95   2.75    nan   nan    16.9   98   4.4 |   1.22   +11.9   2.1    +2.1    3.6 | +10 +12 +12 +12 +9 |  | scatter 4.4 -> 3.2%
+   3936227889154718464   13.34   3.36    nan   nan    41.7  104   4.1 |   1.23   +11.4   1.9    +1.9    3.6 | +11 +11 +11 +11 +9 |  | scatter 4.1 -> 3.1%
+   3743929799447328000   13.79   3.00    nan   nan    23.7  122   4.3 |   1.21   +10.5   1.6    +2.4    3.4 | +9 +9 +11 +10 +8 |  | scatter 4.3 -> 3.1%
+   3692003885356769536   13.26   2.59    nan   nan    29.3   75   4.1 |   1.18   +10.0   2.0    +1.6    3.3 | +6 +9 +10 +11 +12 |  | scatter 4.1 -> 3.2%
+   3714808374992009472   13.82   3.09    nan   nan    21.0   82   4.2 |   1.22   +11.7   2.4    +2.1    3.3 | +10 +13 +12 +12 +11 |  | scatter 4.2 -> 3.5%
+
+------------------------------ mid ------------------------------
+208 stars failed the scatter rule alone; around its best curve 44 are at or below 4% and are let in
+   set aside by the standing rules: 1 for a change between visits, 1 for a brief change, 8 for a change in Gaia's record; judged: 34
+   their scatter: 4.2% around the curve without a cliff, 3.6% around the best curve (medians)
+   score against the standing look-alikes: median 2.5, highest 4.2; at or above 4: 3   5: 0   6: 0   8: 0   10: 0
+   3 stars had a score of 4 or more in some zone; 0 scores are void: none
+   cutoffs 0.82 to 0.92 um: highest score that stands 3.4 (before the checks 3.4); standing bar 5.4, bar of this class 5.4; above the standing bar 0, above the bar of the class 0
+   cutoffs 0.92 to 1.04 um: highest score that stands 3.7 (before the checks 3.7); standing bar 5.4, bar of this class 5.4; above the standing bar 0, above the bar of the class 0
+   cutoffs 1.15 to 1.35 um: highest score that stands 4.2 (before the checks 4.2); standing bar 6.1, bar of this class 6.8; above the standing bar 0, above the bar of the class 0
+   cutoffs 1.35 to 1.57 um: highest score that stands 3.5 (before the checks 3.5); standing bar 6.9, bar of this class 6.9; above the standing bar 0, above the bar of the class 0
+   the 12 highest that stand:
+   Gaia DR3                 RP  BP-RP   teff  logg     mJy  img scat% | cut um  cliff%    +- expect%  score | depth at cut-0.02 .. cut+0.02, % | hot star: class, temperature, gravity (Gaia)
+   4453325321482271744   13.29   3.28   3012   5.1    42.0  102   4.9 |   1.21   +12.9   2.2    +1.4    4.2 | +11 +13 +13 +13 +11 |  | scatter 4.9 -> 3.6%
+   1200030015877282816   12.30   1.55    nan   nan    52.7  107   4.7 |   1.17    +8.5   1.9    -0.5    4.2 | +9 +8 +8 +8 +8 |  | scatter 4.7 -> 3.2%
+   1194206418179409280   12.90   3.12   3062   5.1    44.5   92   5.4 |   1.23   +14.0   2.7    +1.1    4.1 | +13 +14 +14 +14 +13 |  | scatter 5.4 -> 3.4%
+   4459861505792376960   11.92   0.92   5419   4.1    54.8  109   4.3 |   1.00    +8.5   2.1    +0.6    3.7 | +5 +8 +8 +8 +5 |  | scatter 4.3 -> 4.0%
+   1201870014225231872   12.23   1.60   4100   1.2    53.8   82   4.8 |   0.83   +18.5   5.6    -2.2    3.4 | . +11 +19 +16 +12 |  | scatter 4.8 -> 4.0%
+   4457218245479455744   11.25  -0.29    nan   nan    54.2  122   4.3 |   0.88   +11.1   1.9    +2.7    3.3 | +3 +4 +11 +11 +11 | hot O   nan K g nan | scatter 4.3 -> 3.5%
+   4463080394801979520   13.95   0.89   5482   4.1     7.7   90   4.2 |   1.19    +7.5   2.3    -0.4    3.3 | +5 +6 +8 +8 +4 |  | scatter 4.2 -> 4.0%
+   1199659343019082624   13.35   3.23    nan   nan    37.5   95   4.8 |   1.50   +12.8   2.7    +2.4    3.3 | +6 +7 +13 +14 +14 |  | scatter 4.8 -> 3.6%
+   1195925607692275328   13.32   3.09    nan   nan    39.0  105   4.0 |   1.20    +7.8   2.0    +1.3    2.9 | +7 +8 +8 +9 +8 |  | scatter 4.0 -> 3.4%
+   1201461202059200256   14.14   0.89   5466   4.3     6.0   87   4.1 |   0.88    +8.4   2.5    +1.2    2.7 | +4 +6 +8 +8 +5 |  | scatter 4.1 -> 3.8%
+   1195288131462496640   14.08   1.73   4315   4.6     9.3  104   4.1 |   1.22    +7.4   2.3    +0.5    2.7 | +2 +5 +7 +7 +4 |  | scatter 4.1 -> 3.8%
+   4431130472386759168   13.03   3.19    nan   nan    44.9   95   4.4 |   1.20    +8.6   2.1    +1.3    2.7 | +7 +7 +9 +9 +9 |  | scatter 4.4 -> 3.6%
+
+------------------------------ cap2 ------------------------------
+202 stars failed the scatter rule alone; around its best curve 65 are at or below 4% and are let in
+   set aside by the standing rules: 2 for a change between visits, 2 for a brief change, 7 for a change in Gaia's record; judged: 54
+   their scatter: 4.2% around the curve without a cliff, 3.5% around the best curve (medians)
+   score against the standing look-alikes: median 2.7, highest 4.3; at or above 4: 4   5: 0   6: 0   8: 0   10: 0
+   4 stars had a score of 4 or more in some zone; 0 scores are void: none
+   cutoffs 0.82 to 0.92 um: highest score that stands 4.2 (before the checks 4.2); standing bar 5.4, bar of this class 5.4; above the standing bar 0, above the bar of the class 0
+   cutoffs 0.92 to 1.04 um: highest score that stands 1.8 (before the checks 1.8); standing bar 5.4, bar of this class 5.4; above the standing bar 0, above the bar of the class 0
+   cutoffs 1.15 to 1.35 um: highest score that stands 4.3 (before the checks 4.3); standing bar 6.1, bar of this class 6.8; above the standing bar 0, above the bar of the class 0
+   cutoffs 1.35 to 1.57 um: highest score that stands 3.4 (before the checks 3.4); standing bar 6.9, bar of this class 6.9; above the standing bar 0, above the bar of the class 0
+   the 12 highest that stand:
+   Gaia DR3                 RP  BP-RP   teff  logg     mJy  img scat% | cut um  cliff%    +- expect%  score | depth at cut-0.02 .. cut+0.02, % | hot star: class, temperature, gravity (Gaia)
+   1461557446476463360   11.97   1.33    nan   nan    57.9  121   4.8 |   1.17    +8.6   2.0    -0.5    4.3 | +8 +9 +9 +9 +9 |  | scatter 4.8 -> 3.4%
+   1467644789524975232   13.41   3.45    nan   nan    38.1  107   5.0 |   1.21   +16.2   2.6    +2.8    4.3 | +12 +12 +16 +17 +16 |  | scatter 5.0 -> 3.7%
+   1448473120667166464   12.98   1.25   4565   1.7    21.2   78   4.4 |   0.83   +12.1   3.2    -1.7    4.2 | . +12 +12 +12 +8 |  | scatter 4.4 -> 3.5%
+   1496575414353574656   13.76   2.87    nan   nan    21.8   99   4.9 |   1.20   +13.8   2.1    +2.7    4.0 | +11 +11 +14 +14 +13 |  | scatter 4.9 -> 3.4%
+   1456213167130883328   13.61   2.92    nan   nan    24.1   99   4.5 |   1.21   +13.2   2.0    +2.8    3.8 | +12 +13 +13 +14 +12 |  | scatter 4.5 -> 2.9%
+   1474100194090038784   13.24   1.56   4437   1.3    20.4   95   4.4 |   1.18    +7.5   1.9    -0.4    3.8 | +5 +7 +8 +8 +8 |  | scatter 4.4 -> 3.7%
+   1540420330297176704   14.09   2.98    nan   nan    18.5   93   4.1 |   1.19   +13.0   2.2    +2.4    3.7 | +8 +11 +13 +13 +13 |  | scatter 4.1 -> 3.5%
+   1483119487973123328   12.35   2.95    nan   nan    82.7   90   4.4 |   1.17   +11.2   2.4    +1.6    3.4 | +11 +11 +11 +10 +10 |  | scatter 4.4 -> 3.6%
+   4013559634312673792   12.37   2.76    nan   nan    73.0   91   4.2 |   1.55   +14.9   2.6    +2.9    3.4 | +15 +15 +15 +15 . |  | scatter 4.2 -> 3.1%
+   3956618504090990592   12.23   1.61   4268   1.0    56.0  100   4.4 |   1.17    +6.6   2.0    -0.5    3.4 | +8 +8 +7 +7 +6 |  | scatter 4.4 -> 3.3%
+   4009053835662051712   13.56   2.83    nan   nan    25.9   97   4.1 |   1.25   +11.6   2.4    +1.9    3.4 | +10 +12 +12 +12 +8 |  | scatter 4.1 -> 3.3%
+   3962650253081662208   13.22   2.83    nan   nan    35.8   93   4.4 |   1.20   +11.1   2.0    +2.7    3.3 | +9 +11 +11 +12 +11 |  | scatter 4.4 -> 2.6%
+
+------------------------------ cap3 ------------------------------
+198 stars failed the scatter rule alone; around its best curve 61 are at or below 4% and are let in
+   set aside by the standing rules: 3 for a change between visits, 0 for a brief change, 4 for a change in Gaia's record; judged: 54
+   their scatter: 4.2% around the curve without a cliff, 3.6% around the best curve (medians)
+   score against the standing look-alikes: median 2.7, highest 4.2; at or above 4: 2   5: 0   6: 0   8: 0   10: 0
+   2 stars had a score of 4 or more in some zone; 0 scores are void: none
+   cutoffs 0.82 to 0.92 um: highest score that stands 3.0 (before the checks 3.0); standing bar 5.4, bar of this class 5.4; above the standing bar 0, above the bar of the class 0
+   cutoffs 0.92 to 1.04 um: highest score that stands 1.9 (before the checks 1.9); standing bar 5.4, bar of this class 5.4; above the standing bar 0, above the bar of the class 0
+   cutoffs 1.15 to 1.35 um: highest score that stands 4.2 (before the checks 4.2); standing bar 6.1, bar of this class 6.8; above the standing bar 0, above the bar of the class 0
+   cutoffs 1.35 to 1.57 um: highest score that stands 3.8 (before the checks 3.8); standing bar 6.9, bar of this class 6.9; above the standing bar 0, above the bar of the class 0
+   the 12 highest that stand:
+   Gaia DR3                 RP  BP-RP   teff  logg     mJy  img scat% | cut um  cliff%    +- expect%  score | depth at cut-0.02 .. cut+0.02, % | hot star: class, temperature, gravity (Gaia)
+   729971477692409088    13.69   2.68    nan   nan    20.6   74   4.4 |   1.18   +14.3   2.4    +1.7    4.2 | +9 +9 +14 +14 +14 |  | scatter 4.4 -> 3.4%
+   3995235242243230208   13.57   3.66    nan   nan    36.4   83   5.0 |   1.25   +13.4   2.6    +1.7    4.0 | +12 +12 +13 +13 +11 |  | scatter 5.0 -> 4.0%
+   3975788626759580032   13.67   3.02    nan   nan    26.0   92   4.1 |   1.52   +15.6   2.7    +3.9    3.8 | +13 +16 +16 +16 . |  | scatter 4.1 -> 3.4%
+   3974956227737256320   12.74   3.20    nan   nan    61.9   88   4.4 |   1.20   +13.0   1.9    +2.4    3.8 | +10 +11 +13 +13 +11 |  | scatter 4.4 -> 3.1%
+   3973469378779438592   14.00   3.16   3061   5.1    19.3   80   5.2 |   1.20   +12.9   2.2    +2.4    3.7 | +10 +10 +13 +13 +12 |  | scatter 5.2 -> 3.8%
+   732159230953946880    13.09   3.12    nan   nan    45.7   74   4.3 |   1.54   +14.3   2.7    +3.1    3.4 | +14 +14 +14 +14 . |  | scatter 4.3 -> 3.4%
+   3971186483402443008   14.14   3.43    nan   nan    21.3   98   4.4 |   1.50   +13.8   2.8    +2.9    3.3 | +4 +8 +14 +14 +14 |  | scatter 4.4 -> 3.0%
+   3994296877788575872   13.45   2.86    nan   nan    27.9   97   4.7 |   1.23   +11.2   2.3    +2.1    3.2 | +10 +11 +11 +11 +9 |  | scatter 4.7 -> 3.5%
+   3999976954857976064   14.12   3.46    nan   nan    19.1  101   4.6 |   1.22   +11.8   2.5    +2.4    3.2 | +10 +11 +12 +12 +10 |  | scatter 4.6 -> 3.6%
+   3978254586528389632   12.99   3.13   3066   5.1    46.8   71   4.9 |   1.22   +12.4   2.8    +2.4    3.1 | +9 +12 +12 +12 +12 |  | scatter 4.9 -> 3.9%
+   3984951853586409344   12.11   1.38   4440   1.2    54.5   79   8.2 |   1.17   +11.7   4.0    -0.6    3.1 | +12 +12 +12 +13 +13 |  | scatter 8.2 -> 3.8%
+   3979295072419463680   13.75   3.27    nan   nan    26.8   84   4.4 |   1.50   +14.2   3.1    +2.9    3.1 | +3 +11 +14 +14 +14 |  | scatter 4.4 -> 3.7%
+
+------------------------------ cap4 ------------------------------
+307 stars failed the scatter rule alone; around its best curve 76 are at or below 4% and are let in
+   set aside by the standing rules: 1 for a change between visits, 3 for a brief change, 12 for a change in Gaia's record; judged: 60
+   their scatter: 4.2% around the curve without a cliff, 3.5% around the best curve (medians)
+   score against the standing look-alikes: median 2.7, highest 4.3; at or above 4: 3   5: 0   6: 0   8: 0   10: 0
+   3 stars had a score of 4 or more in some zone; 0 scores are void: none
+   cutoffs 0.82 to 0.92 um: highest score that stands 2.8 (before the checks 2.8); standing bar 5.4, bar of this class 5.4; above the standing bar 0, above the bar of the class 0
+   cutoffs 0.92 to 1.04 um: highest score that stands 2.9 (before the checks 2.9); standing bar 5.4, bar of this class 5.4; above the standing bar 0, above the bar of the class 0
+   cutoffs 1.15 to 1.35 um: highest score that stands 4.1 (before the checks 4.1); standing bar 6.1, bar of this class 6.8; above the standing bar 0, above the bar of the class 0
+   cutoffs 1.35 to 1.57 um: highest score that stands 4.3 (before the checks 4.3); standing bar 6.9, bar of this class 6.9; above the standing bar 0, above the bar of the class 0
+   the 12 highest that stand:
+   Gaia DR3                 RP  BP-RP   teff  logg     mJy  img scat% | cut um  cliff%    +- expect%  score | depth at cut-0.02 .. cut+0.02, % | hot star: class, temperature, gravity (Gaia)
+   1187739984137387264   12.27   2.85   3000   4.1    78.3   96   4.1 |   1.47   +18.6   3.9    +0.1    4.3 | +5 +5 +19 +19 +19 |  | scatter 4.1 -> 3.4%
+   1251558628310990720   13.89   1.55   4406   2.3    11.9  106   4.2 |   1.17    +7.5   1.8    -0.6    4.1 | +9 +8 +7 +7 +7 |  | scatter 4.2 -> 3.7%
+   1227619064717943552   13.84   3.65    nan   nan    32.9  114   5.2 |   1.22   +15.3   2.5    +2.1    4.1 | +13 +15 +15 +15 +14 |  | scatter 5.2 -> 3.5%
+   1450652352713084160   13.59   2.75    nan   nan    22.6   96   4.4 |   1.52   +16.6   3.0    +3.7    3.7 | +8 +8 +17 +17 +11 |  | scatter 4.4 -> 3.7%
+   1267998629248905600   13.91   2.70   3436   4.7    17.8  122   4.1 |   1.52   +15.6   2.6    +3.7    3.7 | +10 +12 +16 +16 +16 |  | scatter 4.1 -> 3.3%
+   1282742358622892288   13.72   3.00   3116   5.0    24.6  104   4.1 |   1.23   +12.5   2.3    +1.9    3.6 | +12 +13 +12 +13 +13 |  | scatter 4.1 -> 3.3%
+   1253605850242418688   13.25   2.70    nan   nan    32.7   97   4.4 |   1.19   +11.6   2.0    +1.9    3.6 | +7 +9 +12 +12 +12 |  | scatter 4.4 -> 3.1%
+   1239215820014900224   13.92   3.55    nan   nan    26.6   94   4.7 |   1.21   +12.5   2.3    +2.3    3.6 | +9 +13 +13 +14 +12 |  | scatter 4.7 -> 3.7%
+   1279246427042297216   14.17   3.31    nan   nan    19.5   95   4.8 |   1.21   +12.3   2.3    +2.3    3.4 | +8 +10 +12 +12 +9 |  | scatter 4.8 -> 3.3%
+   1253321145450315008   13.50   3.12   3093   5.0    29.5   98   5.0 |   1.19   +11.6   2.2    +1.9    3.4 | +8 +8 +12 +12 +12 |  | scatter 5.0 -> 3.8%
+   1181168684174651392   12.44   3.17   3052   5.1    84.1  100   4.1 |   1.25   +10.0   2.0    +1.6    3.3 | +8 +7 +10 +10 +6 |  | scatter 4.1 -> 3.3%
+   1228408823304851968   13.22   3.29    nan   nan    44.8   98   4.2 |   1.19   +10.4   1.9    +1.9    3.2 | +8 +9 +10 +10 +9 |  | scatter 4.2 -> 3.4%
+
+------------------------------ cap5 ------------------------------
+281 stars failed the scatter rule alone; around its best curve 80 are at or below 4% and are let in
+   set aside by the standing rules: 1 for a change between visits, 3 for a brief change, 10 for a change in Gaia's record; judged: 66
+   their scatter: 4.2% around the curve without a cliff, 3.5% around the best curve (medians)
+   score against the standing look-alikes: median 2.5, highest 4.5; at or above 4: 3   5: 0   6: 0   8: 0   10: 0
+   3 stars had a score of 4 or more in some zone; 0 scores are void: none
+   cutoffs 0.82 to 0.92 um: highest score that stands 2.5 (before the checks 2.5); standing bar 5.4, bar of this class 5.4; above the standing bar 0, above the bar of the class 0
+   cutoffs 0.92 to 1.04 um: highest score that stands 2.8 (before the checks 2.8); standing bar 5.4, bar of this class 5.4; above the standing bar 0, above the bar of the class 0
+   cutoffs 1.15 to 1.35 um: highest score that stands 4.5 (before the checks 4.5); standing bar 6.1, bar of this class 6.8; above the standing bar 0, above the bar of the class 0
+   cutoffs 1.35 to 1.57 um: highest score that stands 3.8 (before the checks 3.8); standing bar 6.9, bar of this class 6.9; above the standing bar 0, above the bar of the class 0
+   the 12 highest that stand:
+   Gaia DR3                 RP  BP-RP   teff  logg     mJy  img scat% | cut um  cliff%    +- expect%  score | depth at cut-0.02 .. cut+0.02, % | hot star: class, temperature, gravity (Gaia)
+   3795785344793387008   12.04   1.55   4373   1.1    60.1  104   4.5 |   1.17    +8.1   1.8    -0.5    4.5 | +9 +9 +8 +8 +7 |  | scatter 4.5 -> 3.9%
+   3786550031235785344   14.12   4.15    nan   nan    27.1   83   5.5 |   1.21   +17.2   3.1    +2.0    4.3 | +15 +15 +17 +17 +14 |  | scatter 5.5 -> 3.9%
+   3787705205639834240   13.85   3.22    nan   nan    21.9   83   4.8 |   1.21   +14.5   2.4    +2.0    4.3 | +12 +14 +14 +15 +14 |  | scatter 4.8 -> 3.8%
+   3561220000891316736   12.84   3.27    nan   nan    61.4   96   4.6 |   1.23   +13.2   2.3    +1.7    4.0 | +13 +13 +13 +14 +12 |  | scatter 4.6 -> 3.8%
+   3808301944646071424   13.32   3.04   3097   5.0    36.4   75   4.1 |   1.48   +15.6   3.2    +0.8    3.8 | -3 -3 +16 +16 +16 |  | scatter 4.1 -> 3.3%
+   3813453427208590976   13.91   3.33   2999   5.1    24.7  116   4.6 |   1.21   +11.6   1.8    +2.0    3.8 | +7 +9 +12 +12 +10 |  | scatter 4.6 -> 3.4%
+   3562020926391930112   14.11   3.06   3094   5.1    16.0   99   4.7 |   1.22   +12.0   2.3    +1.9    3.5 | +7 +8 +12 +12 +12 |  | scatter 4.7 -> 3.7%
+   3803094829375222144   13.12   3.33    nan   nan    51.1   72   4.3 |   1.19   +12.8   2.6    +1.6    3.5 | +9 +9 +13 +13 +13 |  | scatter 4.3 -> 3.4%
+   3775062402467979648   11.95   1.31    nan   nan    62.0   93   4.9 |   1.17    +8.9   2.4    -0.5    3.5 | +7 +8 +9 +9 +9 |  | scatter 4.9 -> 3.4%
+   3784855958694603648   12.55   2.96    nan   nan    68.3   81   4.6 |   1.17   +10.6   2.2    +0.9    3.5 | +9 +9 +11 +11 +11 |  | scatter 4.6 -> 3.4%
+   3759794618364919424   13.89   3.49    nan   nan    23.8   91   5.0 |   1.22   +13.1   2.9    +1.9    3.3 | +10 +13 +13 +13 +11 |  | scatter 5.0 -> 3.8%
+   3795298673460008064   13.49   3.07    nan   nan    33.0   87   4.6 |   1.21   +11.4   2.4    +2.0    3.3 | +10 +11 +11 +12 +11 |  | scatter 4.6 -> 3.5%
+
+============================== all patches ==============================
+standing bars (search6, set by kepler): 0.82 to 0.92 um: 5.4, 0.92 to 1.04 um: 5.4, 1.15 to 1.35 um: 6.1, 1.35 to 1.57 um: 6.9
+bars for the stars let in (set by those of kepler, never below the standing bars): 5.4, 5.4, 6.8, 6.9
+patch    kept out   let in   judged     void | highest score by zone       | above the standing bars / above the bars of the class
+kepler      12326     2062     1970        1 |   4.7    4.1    6.3    5.2 | 2 / -
+north         289       88       69        0 |   3.1    2.5    4.0    3.7 | 0 / 0
+mid           208       44       34        0 |   3.4    3.7    4.2    3.5 | 0 / 0
+cap2          202       65       54        0 |   4.2    1.8    4.3    3.4 | 0 / 0
+cap3          198       61       54        0 |   3.0    1.9    4.2    3.8 | 0 / 0
+cap4          307       76       60        0 |   2.8    2.9    4.1    4.3 | 0 / 0
+cap5          281       80       66        0 |   2.5    2.8    4.5    3.8 | 0 / 0
+total: kept out by the scatter rule alone 13811; let in 2476; judged 2307. Standing search: 434176 judged
+
+stars let in that are above the bars of their class, zone by zone (each needs a second look before anything is said about it):
+   patch      Gaia DR3                 RP  BP-RP   teff  logg     mJy  img scat% | cut um  cliff%    +- expect%  score | depth at cut-0.02 .. cut+0.02, % | hot star: class, temperature, gravity (Gaia)
+   none
+
+the stars let in that hold the bars in kepler:
+   Gaia DR3                 RP  BP-RP   teff  logg     mJy  img scat% | cut um  cliff%    +- expect%  score | depth at cut-0.02 .. cut+0.02, % | hot star: class, temperature, gravity (Gaia)
+   2076051435562248192   14.14   0.79   9212   3.5     6.3  127   4.0 |   0.86   +15.3   2.9    +3.0    4.7 | +2 +15 +15 +16 +16 | hot A  9649 K g 4.2 | scatter 4.0 -> 3.5%
+   2078371684276043136   14.20   0.78   6178   4.2     6.6   77   4.0 |   0.96   +12.4   2.8    +0.9    4.1 | +6 +6 +12 +12 +7 |  | scatter 4.0 -> 3.6%
+   2105762202546340992   13.93   3.34    nan   nan    25.9  122   5.1 |   1.24   +16.5   2.1    +1.3    6.3 | +14 +16 +17 +17 +14 |  | scatter 5.1 -> 3.7%
+   2077479224433455744   14.00   0.81   6274   4.1     8.2   81   4.3 |   1.54   +18.3   3.5    -1.0    5.2 | +18 +18 +18 +18 . |  | scatter 4.3 -> 3.8%

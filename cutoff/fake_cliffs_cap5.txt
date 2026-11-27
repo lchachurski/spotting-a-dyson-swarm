@@ -1,0 +1,25 @@
+3000 real stars; bar to clear in each zone of cutoffs: 0.82 to 0.92 um: 8.4, 0.92 to 1.04 um: 5.2, 1.15 to 1.35 um: 5.4, 1.35 to 1.57 um: 6.0
+
+share of all stars (3000) in which a sharp fake cliff is found, by cutoff (columns) and share of light hidden (rows)
+   hidden   0.90 um  0.98 um  1.20 um  1.30 um  1.45 um
+     5%         0%       4%       1%       1%       0% 
+     8%         3%      43%      30%      23%       8% 
+    10%        18%      73%      65%      56%      32% 
+    15%        69%      98%      98%      97%      90% 
+    20%        94%     100%     100%      99%      97% 
+
+share of stars of 20 mJy and more (1221) in which a sharp fake cliff is found, by cutoff (columns) and share of light hidden (rows)
+   hidden   0.90 um  0.98 um  1.20 um  1.30 um  1.45 um
+     5%         0%       9%       1%       1%       0% 
+     8%         7%      67%      46%      34%      14% 
+    10%        33%      89%      80%      73%      45% 
+    15%        87%      99%      99%      98%      94% 
+    20%        97%     100%     100%      99%      97% 
+
+share of stars fainter than 20 mJy (1779) in which a sharp fake cliff is found, by cutoff (columns) and share of light hidden (rows)
+   hidden   0.90 um  0.98 um  1.20 um  1.30 um  1.45 um
+     5%         0%       1%       0%       0%       0% 
+     8%         1%      28%      19%      15%       4% 
+    10%         7%      62%      54%      44%      22% 
+    15%        57%      97%      98%      96%      88% 
+    20%        91%     100%     100%      99%      98% 

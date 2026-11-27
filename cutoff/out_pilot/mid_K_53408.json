@@ -1,0 +1,21 @@
+{
+ "name": "mid_K_53408",
+ "ra": 240.241674,
+ "dec": 15.545373,
+ "pm_mas_yr": [
+  -2.08,
+  0.42
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 151,
+ "images_measured": 149,
+ "not_measured": {
+  "star too close to the edge": 2
+ },
+ "megabytes": 62.7,
+ "seconds": 59.7
+}

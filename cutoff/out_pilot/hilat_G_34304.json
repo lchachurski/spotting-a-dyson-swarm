@@ -1,0 +1,21 @@
+{
+ "name": "hilat_G_34304",
+ "ra": 190.675022,
+ "dec": 4.328537,
+ "pm_mas_yr": [
+  -23.72,
+  4.79
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 117,
+ "images_measured": 114,
+ "not_measured": {
+  "star too close to the edge": 3
+ },
+ "megabytes": 47.7,
+ "seconds": 57.8
+}

@@ -1,0 +1,21 @@
+{
+ "name": "hilat_G_83040",
+ "ra": 189.194863,
+ "dec": 4.590011,
+ "pm_mas_yr": [
+  -9.15,
+  -13.33
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 115,
+ "images_measured": 113,
+ "not_measured": {
+  "star too close to the edge": 2
+ },
+ "megabytes": 47.6,
+ "seconds": 58.6
+}

@@ -1,0 +1,21 @@
+{
+ "name": "hilat_G_47712",
+ "ra": 190.282173,
+ "dec": 5.675298,
+ "pm_mas_yr": [
+  -29.78,
+  -15.88
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 117,
+ "images_measured": 116,
+ "not_measured": {
+  "star too close to the edge": 1
+ },
+ "megabytes": 48.8,
+ "seconds": 57.7
+}

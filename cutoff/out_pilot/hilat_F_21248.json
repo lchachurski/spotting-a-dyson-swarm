@@ -1,0 +1,19 @@
+{
+ "name": "hilat_F_21248",
+ "ra": 190.89568,
+ "dec": 5.09534,
+ "pm_mas_yr": [
+  7.66,
+  -8.27
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 129,
+ "images_measured": 129,
+ "not_measured": {},
+ "megabytes": 54.3,
+ "seconds": 67.6
+}

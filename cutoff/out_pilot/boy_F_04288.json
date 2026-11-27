@@ -1,0 +1,21 @@
+{
+ "name": "boy_F_04288",
+ "ra": 301.823742,
+ "dec": 44.346126,
+ "pm_mas_yr": [
+  2.02,
+  -1.5
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 156,
+ "images_measured": 153,
+ "not_measured": {
+  "star too close to the edge": 3
+ },
+ "megabytes": 59.7,
+ "seconds": 58.9
+}

@@ -1,0 +1,21 @@
+{
+ "name": "mid_faint_79456",
+ "ra": 239.588887,
+ "dec": 14.606571,
+ "pm_mas_yr": [
+  -49.18,
+  -24.72
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 142,
+ "images_measured": 141,
+ "not_measured": {
+  "star too close to the edge": 1
+ },
+ "megabytes": 58.7,
+ "seconds": 58.0
+}

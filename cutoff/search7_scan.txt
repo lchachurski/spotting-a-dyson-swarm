@@ -1,0 +1,7 @@
+kepler: 12326 stars kept out by the scatter rule alone, 23 s; scatter around the best curve at or below 4%: 2062
+north: 289 stars kept out by the scatter rule alone, 2 s; scatter around the best curve at or below 4%: 88
+mid: 208 stars kept out by the scatter rule alone, 1 s; scatter around the best curve at or below 4%: 44
+cap2: 202 stars kept out by the scatter rule alone, 1 s; scatter around the best curve at or below 4%: 65
+cap3: 198 stars kept out by the scatter rule alone, 1 s; scatter around the best curve at or below 4%: 61
+cap4: 307 stars kept out by the scatter rule alone, 1 s; scatter around the best curve at or below 4%: 76
+cap5: 281 stars kept out by the scatter rule alone, 1 s; scatter around the best curve at or below 4%: 80

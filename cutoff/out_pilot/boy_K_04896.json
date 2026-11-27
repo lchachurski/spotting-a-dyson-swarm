@@ -1,0 +1,21 @@
+{
+ "name": "boy_K_04896",
+ "ra": 301.683426,
+ "dec": 44.283452,
+ "pm_mas_yr": [
+  3.72,
+  0.12
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 153,
+ "images_measured": 152,
+ "not_measured": {
+  "star too close to the edge": 1
+ },
+ "megabytes": 59.5,
+ "seconds": 58.3
+}

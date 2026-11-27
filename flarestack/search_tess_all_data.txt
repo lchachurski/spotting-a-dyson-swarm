@@ -1,0 +1,23 @@
+2678 stars searched; same-phase noise curves available for 2527
+score with real flares    (median / 90% / 99% / highest): 0.6 / 3.1 / 6.0 / 14.4
+score from chance alone   (median / 90% / 99% / highest): -0.3 / 1.3 / 3.0 / 6.2
+threshold 6.7: 33 stars score above it
+   what became of them (per window set): not the same every time: 13, too few flares: 10, not level: 5, not repeatable: 3, candidate: 2
+   candidates left: 2
+   tess 388081074  long  score 14.44  step    384 ppm to  7.50 h  n=16  level  1.49 | smaller flares -0.19 (     0 ppm), bigger  6.11 (   637 ppm) | rotation 106.33 h -> not the same every time
+   tess 157835109  long  score 12.90  step   4654 ppm to 10.50 h  n=9   level  0.74 | smaller flares       (       ppm), bigger       (       ppm) | rotation  18.28 h -> too few flares
+   tess 404012623  long  score 10.72  step   2856 ppm to  5.50 h  n=10  level  0.86 | smaller flares       (       ppm), bigger       (       ppm) | rotation  15.48 h -> too few flares
+   tess 277798746  long  score 10.60  step  89297 ppm to  3.50 h  n=26  level  1.41 | smaller flares  4.87 ( 82182 ppm), bigger   1.8 ( 53815 ppm) | rotation   4.76 h -> not the same every time
+   tess 450060052  long  score 10.25  step    783 ppm to  6.00 h  n=10  level  1.26 | smaller flares       (       ppm), bigger       (       ppm) | rotation 155.78 h -> too few flares
+   tess 250602194  long  score  9.50  step    432 ppm to 10.50 h  n=10  level  1.12 | smaller flares       (       ppm), bigger       (       ppm) | rotation  18.09 h -> too few flares
+   tess 422692632  long  score  9.39  step   1237 ppm to  8.50 h  n=17  level  2.25 | smaller flares  1.02 (   489 ppm), bigger  4.68 (  1980 ppm) | rotation 134.65 h -> not level
+   tess 337359464  long  score  9.34  step   1718 ppm to 10.50 h  n=17  level  1.73 | smaller flares  0.48 (   862 ppm), bigger  4.76 (  5256 ppm) | rotation 159.02 h -> not the same every time
+smallest fake step found again, by how long it lasts after the flare peak (number of stars):
+    1.5 h: <=0.05%: 0, <=0.1%: 0, <=0.2%: 0, <=0.5%: 0, <=1%: 0, never: 1999, of 1999 stars with at least 12 usable flares
+    2.0 h: <=0.05%: 14, <=0.1%: 44, <=0.2%: 112, <=0.5%: 275, <=1%: 369, never: 1576, of 1999 stars with at least 12 usable flares
+    2.5 h: <=0.05%: 64, <=0.1%: 262, <=0.2%: 648, <=0.5%: 1236, <=1%: 1517, never: 383, of 1999 stars with at least 12 usable flares
+    3.0 h: <=0.05%: 136, <=0.1%: 437, <=0.2%: 945, <=0.5%: 1582, <=1%: 1834, never: 88, of 1999 stars with at least 12 usable flares
+    4.0 h: <=0.05%: 39, <=0.1%: 185, <=0.2%: 587, <=0.5%: 1223, <=1%: 1459, never: 69, of 1622 stars with at least 12 usable flares
+    6.0 h: <=0.05%: 73, <=0.1%: 287, <=0.2%: 764, <=0.5%: 1308, <=1%: 1480, never: 83, of 1622 stars with at least 12 usable flares
+    8.0 h: <=0.05%: 88, <=0.1%: 341, <=0.2%: 839, <=0.5%: 1342, <=1%: 1472, never: 105, of 1622 stars with at least 12 usable flares
+   10.0 h: <=0.05%: 94, <=0.1%: 338, <=0.2%: 827, <=0.5%: 1332, <=1%: 1455, never: 130, of 1622 stars with at least 12 usable flares

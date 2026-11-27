@@ -1,0 +1,42 @@
+3000 real stars; bar to clear in each zone of cutoffs (the higher of the patch's own and the common one): 0.82 to 0.92 um: 5.6, 0.92 to 1.04 um: 6.1, 1.15 to 1.35 um: 6.1, 1.35 to 1.57 um: 6.9
+   the patch's own bars: 5.6, 5.0, 5.8, 5.9
+
+share of all stars (3000) in which a sharp fake cliff is found, by cutoff (columns) and share of light hidden (rows)
+   hidden   0.90 um  0.98 um  1.20 um  1.30 um  1.45 um
+     5%         3%       2%       1%       0%       0% 
+     8%        40%      36%      27%      18%       2% 
+    10%        70%      68%      65%      55%      19% 
+    15%        97%      98%      99%      98%      89% 
+    20%        99%     100%     100%     100%      99% 
+
+share of stars of 20 mJy and more (1199) in which a sharp fake cliff is found, by cutoff (columns) and share of light hidden (rows)
+   hidden   0.90 um  0.98 um  1.20 um  1.30 um  1.45 um
+     5%         6%       3%       1%       1%       0% 
+     8%        57%      56%      40%      27%       4% 
+    10%        82%      86%      78%      72%      29% 
+    15%        97%      98%      98%      99%      94% 
+    20%        99%     100%     100%     100%      98% 
+
+share of stars fainter than 20 mJy (1801) in which a sharp fake cliff is found, by cutoff (columns) and share of light hidden (rows)
+   hidden   0.90 um  0.98 um  1.20 um  1.30 um  1.45 um
+     5%         1%       1%       0%       0%       0% 
+     8%        28%      22%      19%      12%       1% 
+    10%        62%      56%      56%      44%      13% 
+    15%        97%      97%      99%      97%      86% 
+    20%       100%     100%     100%     100%      99% 
+
+the same for all stars with the patch's own bars alone, as in tests 02 and 03
+   hidden   0.90 um  0.98 um  1.20 um  1.30 um  1.45 um
+     5%         3%       8%       1%       1%       0% 
+     8%        40%      58%      34%      24%      14% 
+    10%        70%      84%      71%      62%      48% 
+    15%        97%      99%      99%      98%      97% 
+    20%        99%     100%     100%     100%      99% 
+
+share of all stars whose fake cliff the rule against brief changes set aside (these count as not found above)
+   hidden   0.90 um  0.98 um  1.20 um  1.30 um  1.45 um
+     5%       0.0%     0.0%     0.0%     0.0%     0.0% 
+     8%       0.0%     0.0%     0.0%     0.0%     0.1% 
+    10%       0.0%     0.0%     0.0%     0.0%     0.1% 
+    15%       0.0%     0.0%     0.0%     0.0%     0.3% 
+    20%       0.0%     0.0%     0.1%     0.0%     0.7% 

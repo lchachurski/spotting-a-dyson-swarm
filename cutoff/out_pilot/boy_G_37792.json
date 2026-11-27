@@ -1,0 +1,19 @@
+{
+ "name": "boy_G_37792",
+ "ra": 301.462441,
+ "dec": 44.695276,
+ "pm_mas_yr": [
+  -8.86,
+  -8.47
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 150,
+ "images_measured": 150,
+ "not_measured": {},
+ "megabytes": 58.8,
+ "seconds": 58.8
+}

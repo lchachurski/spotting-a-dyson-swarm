@@ -1,0 +1,21 @@
+{
+ "name": "boy_faint_10240",
+ "ra": 301.776536,
+ "dec": 44.802438,
+ "pm_mas_yr": [
+  2.7,
+  2.5
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 172,
+ "images_measured": 165,
+ "not_measured": {
+  "star too close to the edge": 7
+ },
+ "megabytes": 64.6,
+ "seconds": 73.2
+}

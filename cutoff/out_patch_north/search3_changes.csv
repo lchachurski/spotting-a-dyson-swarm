@@ -1,0 +1,3 @@
+source_id,ra,dec,rp,bp_rp,mjy,scatter_pct,kind,change_pct,err_pct,other_detector_pct,other_err_pct,mjd_a,mjd_b
+3704333362074167296,194.234052,3.377958,12.388,1.095,35.59,2.77,detector 1 only,-5.83,1.02,-0.21,0.85,60839.4,61201.0
+3737423164512120320,195.505139,13.150471,13.977,0.927,7.15,3.53,detector 1 only,-8.46,1.06,0.71,1.26,60835.9,61199.6

@@ -1,0 +1,21 @@
+{
+ "name": "mid_G_10336",
+ "ra": 239.965316,
+ "dec": 14.559068,
+ "pm_mas_yr": [
+  -0.23,
+  -1.31
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 139,
+ "images_measured": 136,
+ "not_measured": {
+  "star too close to the edge": 3
+ },
+ "megabytes": 56.8,
+ "seconds": 62.4
+}

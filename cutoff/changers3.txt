@@ -1,0 +1,103 @@
+83 stars. Change in the detector that changed (c1) and in its partner at 2.4 to 4.4 micrometres, same exposures (c4), percent
+
+===== changed in detector 1 alone; partner is detector 4 =====
+patch   Gaia DR3              mJy  BP-RP |    c1  +-  |    c4  +-   pairs  c4/c1 | partner mJy | Gaia                        | verdict
+cap4    1253683297092721536   7.6  0.95 |  -8.4 1.4 |  -1.4 1.6     16  +0.17 |    2.9      | not listed                  | cannot tell
+kepler  2129939398090453504   9.0  1.23 |  +8.3 0.6 |  -1.4 1.3     27  -0.16 |    4.4      | not listed                  | cannot tell
+north   3737423164512120320   7.2  0.93 |  -8.1 1.1 |  -5.4 1.9     15  +0.66 |    2.9      | not listed                  | cannot tell
+mid     1204063643003896832  12.3  1.40 |  -8.0 1.0 |  -1.9 1.1     18  +0.24 |    6.7      | variable, range 0.230, RS   | cannot tell
+kepler  2100681874711961088  21.1  1.54 |  +7.9 1.0 |  +3.5 1.6     12  +0.44 |   10.7      | variable, range 0.215, RS   | cannot tell
+kepler  2080586753529546496  10.5  1.04 |  -7.7 0.8 |  +1.9 1.6     12  -0.25 |    3.9      | not listed                  | cannot tell
+mid     1191376515769335424  41.5  1.27 |  +7.1 1.2 |  +2.3 1.2     15  +0.33 |   19.8      | variable, range 0.070, RS   | cannot tell
+kepler  2072598320537768448  64.9  2.30 |  -7.0 1.1 |  -1.9 0.8     10  +0.27 |   65.6      | not listed                  | cannot tell
+cap2    1463836768440988928  51.1  1.21 |  +6.9 1.0 |  +2.9 1.2     16  +0.42 |   26.5      | variable, range 0.209, RS   | cannot tell
+kepler  2078481738523281152  16.9  1.61 |  +6.9 1.8 |  +3.7 1.5     11  +0.53 |    9.9      | not listed                  | cannot tell
+kepler  2136005987856712960  13.7  0.93 |  -6.8 1.1 |  -3.0 1.0     19  +0.44 |    5.4      | not listed                  | cannot tell
+kepler  2135320682876513024   7.3  0.74 |  -6.8 1.5 |  -2.2 1.5     20  +0.32 |    2.3      | not listed                  | cannot tell
+kepler  2078658003980800384  46.2  1.73 |  -6.8 1.2 |  -1.8 0.7     14  +0.26 |   26.4      | not listed                  | cannot tell
+kepler  2098787656698545408   7.5  0.95 |  -6.5 0.8 |  -2.4 1.9     15  +0.37 |    2.6      | not listed                  | cannot tell
+kepler  2119158858377208576  25.6  0.74 |  -6.4 1.0 |  -2.2 2.0     15  +0.34 |    8.6      | not listed                  | cannot tell
+kepler  2079199032419201152  54.0  2.22 |  -6.2 1.3 |  -2.0 1.0     13  +0.32 |   47.2      | not listed                  | cannot tell
+kepler  2086157051234734464  12.2  1.88 |  -6.1 0.9 |  -1.8 0.8     26  +0.30 |    9.2      | not listed                  | cannot tell
+kepler  2104703579008263680   7.8  0.80 |  -5.9 0.9 |  -3.5 1.9     22  +0.59 |    2.7      | not listed                  | cannot tell
+kepler  2101151160021496576  11.1  1.05 |  -5.9 1.1 |  -3.3 1.1     21  +0.56 |    4.8      | variable, range 0.087, RS   | cannot tell
+kepler  2103482468265798400   6.9  0.88 |  -5.8 0.8 |  -0.3 4.5     16  +0.06 |    2.4      | not listed                  | cannot tell
+kepler  2086873176901310336   9.5  0.82 |  +5.8 0.9 |  +3.2 1.6     18  +0.56 |    3.0      | not listed                  | cannot tell
+kepler  2082216401563114624  20.7  1.88 |  -5.8 1.3 |  -1.4 1.2     15  +0.23 |   13.6      | not listed                  | cannot tell
+cap4    1282914775789867648  32.3  1.98 |  -5.8 0.7 |  +0.3 1.0     15  -0.05 |   20.8      | variable, range 0.228, LPV  | cannot tell
+cap5    3784528132431813120  71.5  1.15 |  -5.7 1.3 |  -2.0 0.9     17  +0.36 |   31.7      | not listed                  | cannot tell
+kepler  2136158094118891008  31.9  1.01 |  +5.6 0.6 |  +0.6 1.0     16  +0.11 |   12.3      | variable, range 0.089, RS   | cannot tell
+cap4    1270988441885267712  30.2  0.98 |  +5.6 0.9 |  +2.1 1.0     15  +0.38 |   11.9      | variable, range 0.154, RS   | cannot tell
+kepler  2082159570556785536  10.6  1.57 |  -5.4 1.1 |  -1.3 0.7     28  +0.24 |    5.2      | not listed                  | cannot tell
+kepler  2081885242406617216  11.3  0.95 |  -5.4 0.9 |  -3.6 1.9     26  +0.67 |    3.5      | not listed                  | cannot tell
+kepler  2135483513675882368  10.8  1.39 |  -5.2 0.9 |  -1.8 1.2     20  +0.36 |    5.1      | not listed                  | cannot tell
+kepler  2086230374917588736   9.6  1.66 |  -5.1 0.8 |  -0.2 0.6      5  +0.03 |    6.3      | not listed                  | cannot tell
+cap2    1469875969199408256  54.6  0.86 |  -5.1 1.0 |  -2.0 1.5     18  +0.40 |   20.6      | not listed                  | cannot tell
+north   3704333362074167296  35.6  1.09 |  -5.0 0.9 |  -2.8 1.4     17  +0.56 |   15.4      | variable, range 0.079, RS   | cannot tell
+kepler  2075373968911805184  69.7  1.61 |  -5.0 0.6 |  -2.7 1.0     17  +0.54 |   42.2      | variable, range 0.173, RS   | cannot tell
+kepler  2104019373539693056  11.7  0.98 |  -4.9 0.5 |  -4.0 1.6     17  +0.81 |    4.6      | variable, range 0.043, SOLAR_LIKE | cannot tell
+kepler  2087778727808226816  11.6  1.01 |  -4.9 0.8 |  -0.6 1.0     18  +0.12 |    5.0      | not listed                  | cannot tell
+kepler  2080282635485293696  17.2  1.10 |  -4.8 0.8 |  +0.4 0.9     15  -0.08 |    7.6      | not listed                  | cannot tell
+cap2    1524750399816223360  29.2  1.08 |  -4.3 0.5 |  -1.8 0.6     16  +0.43 |   12.4      | variable, range 0.087, RS   | cannot tell
+cap5    3564222217389742336  18.1  1.01 |  -4.2 0.9 |  -0.3 1.1     18  +0.08 |    7.3      | variable, range 0.102, RS   | cannot tell
+kepler  2100770728995973888  18.1  0.92 |  +4.0 0.5 |  +0.4 1.0     13  +0.10 |    5.8      | not listed                  | cannot tell
+kepler  2132278059321620224  13.4  0.87 |  +3.8 0.5 |  -0.4 1.1     19  -0.10 |    5.4      | not listed                  | cannot tell
+mid     4466621440717808256   8.1  0.84 |  +3.5 0.4 |  +2.2 1.1     19  +0.63 |    2.7      | not listed                  | cannot tell
+kepler  2135727261658945408  22.1  1.04 |  +2.5 0.9 |  +1.9 1.1     17  +0.79 |    8.8      | variable, range 0.024, SOLAR_LIKE | cannot tell
+kepler  2128391904194842112  12.6  1.28 |  +8.5 1.6 |     .   .      .      . |      .      | not listed                  | no partner images
+kepler  2119048769776174720  10.5  1.22 |  -5.9 0.7 |     .   .      .      . |      .      | not listed                  | no partner images
+kepler  2119872888099776640  10.4  0.76 |  -5.6 1.0 |     .   .      .      . |      .      | not listed                  | no partner images
+kepler  2118997814283861760  26.1  1.28 |  -5.3 0.9 |     .   .      .      . |      .      | not listed                  | no partner images
+cap5    3792041610780256256  17.4  1.69 |  -4.9 0.7 |     .   .      .      . |      .      | not listed                  | no partner images
+kepler  2104734365333162752   6.3  0.76 |  +4.8 1.0 |     .   .      .      . |      .      | not listed                  | no partner images
+kepler  2104810059836958208  10.6  0.73 |  -4.8 0.6 |     .   .      .      . |      .      | not listed                  | no partner images
+cap5    3757697987129548800  21.9  1.27 |  +8.0 1.1 |  +5.7 0.7     15  +0.72 |    9.3      | variable, range 0.210, RS   | the star changed
+kepler  2106299417056463104  42.3  1.35 |  -7.8 0.8 |  -3.4 0.8     19  +0.43 |   21.3      | not listed                  | the star changed
+kepler  2085388526969321728  15.6  1.95 |  -7.7 1.1 |  -3.9 1.0     14  +0.50 |   11.0      | not listed                  | the star changed
+cap4    1269052854741374208  20.2  1.23 |  +7.7 0.7 |  +3.1 0.7     20  +0.40 |   10.5      | variable, range 0.221, RS   | the star changed
+kepler  2135536839990485248  21.9  1.46 |  -7.4 1.6 |  -5.4 1.4     14  +0.72 |   12.7      | not listed                  | the star changed
+kepler  2130736440941345536  44.7  1.69 |  +7.0 0.8 |  +3.1 0.9     38  +0.45 |   24.4      | variable, range 0.239, LPV  | the star changed
+kepler  2078676111563172608  12.9  0.78 |  -6.8 0.5 |  -5.3 1.1     16  +0.77 |    4.0      | not listed                  | the star changed
+kepler  2132229646450163328  16.7  0.71 |  -6.5 0.9 |  -9.8 0.7     22  +1.49 |    6.0      | not listed                  | the star changed
+kepler  2136018563521128960  30.6  1.04 |  -6.5 0.6 |  -6.1 1.0     31  +0.95 |   12.8      | variable, range 0.029, SOLAR_LIKE | the star changed
+kepler  2128725502895437056  47.7  1.80 |  -6.5 0.5 |  -5.6 0.5     33  +0.87 |   34.7      | variable, range 0.144, LPV  | the star changed
+kepler  2087373901367525760  38.9  0.84 |  -6.4 0.6 |  -5.1 1.0     14  +0.80 |   13.6      | not listed                  | the star changed
+kepler  2082730010933138688  72.1  1.60 |  +6.4 0.7 |  +3.5 1.1     15  +0.55 |   44.8      | not listed                  | the star changed
+kepler  2051105342096702080  25.0  1.54 |  +6.3 0.9 |  +4.2 1.2     16  +0.67 |   11.3      | not listed                  | the star changed
+kepler  2144069771772828928   6.2  0.79 |  -5.7 1.6 |  -6.7 1.4      8  +1.18 |    2.2      | not listed                  | the star changed
+kepler  2074413408070960256  11.7  1.01 |  -5.5 1.8 |  -9.9 1.6      6  +1.79 |    4.4      | not listed                  | the star changed
+kepler  2087255944386614912   8.6  1.01 |  -5.5 0.6 | -10.1 1.3     18  +1.86 |    3.3      | not listed                  | the star changed
+kepler  2077196856105070464  22.0  0.61 |  -5.3 1.0 |  -6.9 1.3     10  +1.30 |    5.7      | variable, range 0.029, DSCT|GDOR|SXPHE | the star changed
+kepler  2136083950103482368  17.6  1.18 |  -5.1 0.9 |  -4.2 0.7     22  +0.83 |    8.7      | not listed                  | the star changed
+kepler  2079380108240343424  14.1  1.19 |  -5.1 0.7 |  -5.2 1.2     13  +1.01 |    6.3      | not listed                  | the star changed
+kepler  2080137018914123136  15.6  0.94 |  -5.1 0.9 |  -3.3 1.1      9  +0.66 |    6.3      | not listed                  | the star changed
+kepler  2085753461748844032  12.3  1.08 |  +4.8 0.6 |  +4.6 1.4     12  +0.96 |    4.6      | variable, range 0.038, SOLAR_LIKE | the star changed
+kepler  2101049523915643136  18.4  0.90 |  -4.7 0.5 |  -4.3 1.0     22  +0.91 |    7.6      | not listed                  | the star changed
+kepler  2099715541430628224  63.4  1.26 |  +4.6 0.6 |  +4.9 1.3     11  +1.07 |   31.1      | variable, range 0.172, RS   | the star changed
+
+===== changed in detector 2 alone; partner is detector 5 =====
+patch   Gaia DR3              mJy  BP-RP |    c1  +-  |    c4  +-   pairs  c4/c1 | partner mJy | Gaia                        | verdict
+kepler  2106684005608715264   6.5  0.80 |  +8.7 1.2 |  -6.5 5.2     13  -0.75 |    1.3      | not listed                  | cannot tell
+kepler  2128256286308178432  12.4  0.85 |  +8.2 1.0 |  +3.2 2.5     14  +0.38 |    2.4      | not listed                  | cannot tell
+kepler  2087115928453933952   6.2  0.77 |  -7.7 1.1 |  +2.7 4.8     14  -0.35 |    1.1      | not listed                  | cannot tell
+kepler  2106569965636548992  17.8  1.26 |  +7.1 1.2 |  +5.4 1.9     15  +0.76 |    4.9      | variable, range 0.174, RS   | cannot tell
+kepler  2052117305114743808  17.3  1.88 |  +6.4 0.8 |  +3.5 1.8     12  +0.56 |    6.0      | not listed                  | cannot tell
+kepler  2076107240083801472  31.4  1.85 |  -5.8 0.7 |  -1.1 1.3     22  +0.20 |   12.5      | not listed                  | cannot tell
+kepler  2075390976982609024  15.9  1.10 |  -5.2 1.1 |  -6.5 2.4     17  +1.23 |    4.0      | not listed                  | cannot tell
+kepler  2086641832783448320  12.9  0.78 |  +4.2 0.8 |  +2.0 2.8     21  +0.46 |    2.6      | not listed                  | cannot tell
+cap2    1471856159577651456   9.6  1.42 |  +4.0 0.6 |  -4.6 3.3     16  -1.15 |    2.9      | not listed                  | cannot tell
+kepler  2072992422420641792  30.7  0.82 |  -7.0 1.6 | -26.2 1.8     14  +3.73 |    7.7      | not listed                  | the star changed
+kepler  2081811128449586944  41.9  0.55 |  -6.9 1.2 | -14.0 2.6     15  +2.04 |   10.7      | not listed                  | the star changed
+
+tally (detector, Gaia, verdict): number
+   detector 1, Gaia variable,     cannot tell                         14
+   detector 1, Gaia variable,     the star changed                     8
+   detector 1, not listed by Gaia, cannot tell                         28
+   detector 1, not listed by Gaia, no partner images                    7
+   detector 1, not listed by Gaia, the star changed                    15
+   detector 2, Gaia variable,     cannot tell                          1
+   detector 2, not listed by Gaia, cannot tell                          8
+   detector 2, not listed by Gaia, the star changed                     2
+
+detector 1 changers with partner images: 65; c4/c1: median 0.44, 16th to 84th percentile 0.13 to 0.86
+   listed as variable by Gaia (22): median c4/c1 0.49; not listed (43): median 0.43

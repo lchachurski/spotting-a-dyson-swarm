@@ -1,0 +1,6 @@
+source_id,ra,dec,rp,bp_rp,mjy,images,zone_from_um,zone_to_um,cutoff_um,score,cliff_pct,why_void,images_bluer,images_redder,jump_next_to_cutoff_pct,jump_err_pct,core_cliff_pct,core_cliff_err_pct
+3929660643641204096,194.507992,13.570799,11.605,0.881,61.5,81,1.15,1.35,1.33,6.11,9.73,the images next to the cutoff do not show it,7,6,2.58,1.01,7.81,1.36
+3701823177027740032,185.564645,3.717971,13.15,1.143,17.41,72,1.15,1.35,1.3,5.34,11.47,the images next to the cutoff do not show it,8,4,2.11,1.79,11.23,1.9
+3706540769106248960,188.062965,2.911496,12.403,0.771,28.5,74,1.15,1.35,1.17,5.18,6.11,the images next to the cutoff do not show it,7,7,0.44,1.05,7.63,1.45
+3738731304175657344,204.836131,11.830855,12.74,1.049,23.44,70,1.15,1.35,1.34,4.33,7.78,the images next to the cutoff do not show it,7,6,1.25,1.2,2.92,1.47
+3738731304175657344,204.836131,11.830855,12.74,1.049,23.44,70,1.35,1.57,1.35,4.29,7.8,the images next to the cutoff do not show it,7,6,1.25,1.2,2.92,1.47

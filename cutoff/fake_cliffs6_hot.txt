@@ -1,0 +1,25 @@
+3329 hot stars (by colour or by Gaia's class) of kepler, north, mid, cap2, cap3, cap4, cap5; each judged against the trend of the hot stars with temperature and gravity where it has both
+
+share of them in which a sharp fake cliff is found; bar: the higher of the patch's own and the common one
+   hidden   0.86 um  0.90 um  0.98 um  1.20 um  1.45 um
+     5%         1%       1%       1%       2%       0% 
+     8%        13%      17%      19%      32%       9% 
+    10%        32%      34%      55%      63%      27% 
+    15%        87%      84%      93%      96%      71% 
+    20%        98%      99%      95%      99%      90% 
+
+the same with each patch's own bars alone
+   hidden   0.86 um  0.90 um  0.98 um  1.20 um  1.45 um
+     5%         1%       1%       1%       3%       1% 
+     8%        13%      18%      22%      36%      15% 
+    10%        34%      35%      59%      67%      35% 
+    15%        87%      85%      93%      97%      77% 
+    20%        98%      99%      95%      99%      93% 
+
+share of them whose fake cliff cleared the bar and was then made void by the two checks (these count as not found above)
+   hidden   0.86 um  0.90 um  0.98 um  1.20 um  1.45 um
+     5%       0.0%     0.0%     0.0%     0.0%     0.0% 
+     8%       0.0%     0.0%     0.3%     0.1%     0.0% 
+    10%       0.0%     0.0%     1.4%     0.2%     0.2% 
+    15%       0.0%     0.0%     4.0%     0.3%     0.5% 
+    20%       0.0%     0.0%     4.7%     0.3%     1.0% 

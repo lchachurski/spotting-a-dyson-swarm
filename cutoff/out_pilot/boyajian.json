@@ -1,0 +1,21 @@
+{
+ "name": "boyajian",
+ "ra": 301.5644,
+ "dec": 44.4568,
+ "pm_mas_yr": [
+  -10.4,
+  -10.3
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 153,
+ "images_measured": 150,
+ "not_measured": {
+  "star too close to the edge": 3
+ },
+ "megabytes": 58.6,
+ "seconds": 70.9
+}

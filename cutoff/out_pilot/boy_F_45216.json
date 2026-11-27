@@ -1,0 +1,21 @@
+{
+ "name": "boy_F_45216",
+ "ra": 301.740039,
+ "dec": 44.760343,
+ "pm_mas_yr": [
+  6.95,
+  -3.26
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 167,
+ "images_measured": 166,
+ "not_measured": {
+  "star too close to the edge": 1
+ },
+ "megabytes": 64.6,
+ "seconds": 75.1
+}

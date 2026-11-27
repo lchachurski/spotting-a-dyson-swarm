@@ -1,0 +1,21 @@
+{
+ "name": "mid_G_95360",
+ "ra": 240.549185,
+ "dec": 14.464563,
+ "pm_mas_yr": [
+  -35.83,
+  28.62
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 131,
+ "images_measured": 127,
+ "not_measured": {
+  "star too close to the edge": 4
+ },
+ "megabytes": 53.7,
+ "seconds": 56.5
+}

@@ -1,0 +1,19 @@
+{
+ "name": "hilat_G_13568",
+ "ra": 190.333289,
+ "dec": 4.784773,
+ "pm_mas_yr": [
+  33.3,
+  -29.47
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 115,
+ "images_measured": 115,
+ "not_measured": {},
+ "megabytes": 48.2,
+ "seconds": 65.4
+}

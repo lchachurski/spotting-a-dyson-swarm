@@ -1,0 +1,49 @@
+3000 real stars of cap2; bars by cutoff: 5.6, 5.4, 6.1, 6.1, 6.9; for stars let in by rule 9: 5.6, 5.4, 6.8, 6.8, 6.9
+
+1. share in which a sharp fake cliff is found, as printed in test 07 (scatter rule and change-between-visits rule not applied to the faked star)
+   hidden   0.90 um  0.98 um  1.20 um  1.30 um  1.45 um
+     5%         3%       5%       1%       0%       0% 
+     8%        40%      50%      27%      18%       2% 
+    10%        70%      78%      65%      55%      19% 
+    15%        97%      97%      98%      98%      89% 
+    20%        99%      96%     100%     100%      98% 
+
+2. the search as it stood in tests 02 to 07: both rules applied
+   hidden   0.90 um  0.98 um  1.20 um  1.30 um  1.45 um
+     5%         3%       5%       1%       0%       0% 
+     8%        40%      50%      27%      18%       2% 
+    10%        70%      78%      64%      55%      19% 
+    15%        88%      88%      70%      81%      82% 
+    20%        45%      38%      36%      38%      83% 
+
+3. the search with rule 9: a star over the scatter limit is let in if a cliff brings its scatter back to 4% or less, and must clear the bar of the stars let in
+   hidden   0.90 um  0.98 um  1.20 um  1.30 um  1.45 um
+     5%         3%       5%       1%       0%       0% 
+     8%        40%      50%      27%      18%       2% 
+    10%        70%      78%      65%      55%      19% 
+    15%        97%      96%      97%      97%      89% 
+    20%        99%      96%     100%     100%      98% 
+
+share of the faked stars whose scatter around the curve without a cliff is above 4% (the rule as it stood threw these out)
+   hidden   0.90 um  0.98 um  1.20 um  1.30 um  1.45 um
+     5%       0.1%     0.0%     0.4%     0.1%     0.0% 
+     8%       0.1%     0.1%     1.0%     0.2%     0.1% 
+    10%       0.5%     0.4%     2.1%     0.3%     0.3% 
+    15%       8.8%     9.2%    28.9%    17.4%     7.9% 
+    20%      54.6%    60.0%    63.9%    62.2%    15.1% 
+
+of all faked stars: over the limit and brought back to 4% or less by the cliff fit
+   hidden   0.90 um  0.98 um  1.20 um  1.30 um  1.45 um
+     5%       0.1%     0.0%     0.4%     0.1%     0.0% 
+     8%       0.1%     0.1%     0.9%     0.2%     0.1% 
+    10%       0.5%     0.4%     2.1%     0.3%     0.3% 
+    15%       8.8%     9.2%    28.9%    17.4%     7.8% 
+    20%      54.6%    60.0%    63.8%    62.2%    15.1% 
+
+share of the faked stars that the rule against changes between visits sets aside
+   hidden   0.90 um  0.98 um  1.20 um  1.30 um  1.45 um
+     5%       0.0%     0.0%     0.0%     0.0%     0.0% 
+     8%       0.0%     0.0%     0.0%     0.0%     0.0% 
+    10%       0.0%     0.0%     0.0%     0.0%     0.0% 
+    15%       0.0%     0.0%     0.0%     0.0%     0.0% 
+    20%       0.0%     0.0%     0.0%     0.0%     0.0% 

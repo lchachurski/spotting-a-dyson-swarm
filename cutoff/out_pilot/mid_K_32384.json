@@ -1,0 +1,19 @@
+{
+ "name": "mid_K_32384",
+ "ra": 239.41931,
+ "dec": 15.092631,
+ "pm_mas_yr": [
+  -56.67,
+  52.1
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 137,
+ "images_measured": 137,
+ "not_measured": {},
+ "megabytes": 57.9,
+ "seconds": 57.2
+}

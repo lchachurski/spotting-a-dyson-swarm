@@ -1,0 +1,19 @@
+{
+ "name": "boy_K_95264",
+ "ra": 301.847401,
+ "dec": 44.269778,
+ "pm_mas_yr": [
+  -2.02,
+  -3.99
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 152,
+ "images_measured": 152,
+ "not_measured": {},
+ "megabytes": 59.6,
+ "seconds": 62.5
+}

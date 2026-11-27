@@ -1,0 +1,19 @@
+{
+ "name": "mid_M_83776",
+ "ra": 239.47107,
+ "dec": 15.002383,
+ "pm_mas_yr": [
+  -32.27,
+  31.14
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 136,
+ "images_measured": 136,
+ "not_measured": {},
+ "megabytes": 57.0,
+ "seconds": 61.0
+}

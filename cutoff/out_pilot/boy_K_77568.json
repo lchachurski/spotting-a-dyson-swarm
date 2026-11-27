@@ -1,0 +1,21 @@
+{
+ "name": "boy_K_77568",
+ "ra": 301.076567,
+ "dec": 44.497484,
+ "pm_mas_yr": [
+  -1.11,
+  -8.31
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 155,
+ "images_measured": 150,
+ "not_measured": {
+  "star too close to the edge": 5
+ },
+ "megabytes": 59.0,
+ "seconds": 58.3
+}

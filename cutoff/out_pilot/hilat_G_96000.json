@@ -1,0 +1,21 @@
+{
+ "name": "hilat_G_96000",
+ "ra": 190.690551,
+ "dec": 5.141325,
+ "pm_mas_yr": [
+  -4.62,
+  -8.97
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 133,
+ "images_measured": 131,
+ "not_measured": {
+  "star too close to the edge": 2
+ },
+ "megabytes": 55.3,
+ "seconds": 63.7
+}

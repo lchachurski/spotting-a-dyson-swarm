@@ -1,0 +1,47 @@
+59247 stars scanned; 51663 bright and steady enough (6 to 110 mJy); 43629 clean after dropping crowded ones (7x7 over 5x5 above 1.021)
+
+changes between visits: 43086 clean stars with two visits or more
+   changed by 3% or more and 5 times the uncertainty in either detector: 21 stars (0.05%). They are left out of the cliff ranking below, because a star that
+   changes between visits shows false cliffs: its colours were photographed at different times.
+   detector 1 (bluer than 1.1 um) changed by 4% or more: 9; detector 2 by 4% or more: 3
+   detector 1 changed and detector 2 held still (at most half as much, allowing for its uncertainty): 0
+   the mirror case, detector 2 changed and detector 1 held still: 0
+   detector 1 only, the most significant:
+   detector 2 only, the most significant:
+
+cliffs: 43608 stars judged. A typical star can be judged at 57 of the 75 cutoffs. Uncertainty of a cliff in one star: 1.6% at the median
+score against look-alikes: median 1.7, 99% of stars below 3.4, 99.9% below 4.4, highest 8.2
+   at or above 4: 110   5: 22   6: 7   7: 3   8: 2
+   cutoffs 0.82 to 0.92 um: highest score 7.3, so the bar there is 7.8; stars at or above 5: 18
+   cutoffs 0.92 to 1.04 um: highest score 4.6, so the bar there is 5.1; stars at or above 5: 0
+   cutoffs 1.15 to 1.35 um: highest score 8.2, so the bar there is 8.7; stars at or above 5: 2
+   cutoffs 1.35 to 1.57 um: highest score 8.2, so the bar there is 8.7; stars at or above 5: 3
+   the other side (blue side brighter, which no swarm gives): at or below -5: 48   -6: 25   -7: 19; of the -6 ones, 12 sit outside 0.92 to 1.04 um, next to the join
+
+the 25 highest:
+   Gaia DR3                 RP  BP-RP   teff  logg     mJy  img scat% | cut um  cliff%    +-  group%  score | depth at cut-0.02 .. cut+0.02, %
+   3992212165087337472   11.42   0.70   6017   4.0    66.3   80   2.8 |   1.17   +16.4   2.0    -1.1    8.2 | +18 -1 +16 +16 +0
+   3982980974697858048   12.26   0.88   5522   4.2    33.4   73   1.9 |   1.34   +26.2   3.0    +0.8    8.2 | +27 +26 +26 +26 +0
+   723260574112947072    12.57  -0.03    nan   nan    15.9   96   2.9 |   0.86    +8.8   1.2    -0.2    7.3 | +2 +9 +9 +9 +8
+   4021663924066934400   13.31   0.05    nan   nan     8.9   85   3.7 |   0.86   +10.6   1.5    -0.2    6.9 | +3 +7 +11 +11 +10
+   761129163322408064    11.42   0.16    nan   nan    54.5   74   2.2 |   0.86    +9.1   1.3    -0.2    6.7 | +5 +5 +9 +9 +6
+   3999729938403275392   12.39   0.02   9320   3.5    20.3   91   2.8 |   0.87    +8.6   1.1    +0.4    6.6 | +5 +8 +9 +8 +8
+   3975200765996286336   11.98   0.06    nan   nan    32.2  105   2.7 |   0.87    +7.5   1.0    +0.4    6.4 | +6 +6 +8 +7 +6
+   3999796085195420800   13.00   0.20   7998   3.2    13.9  101   2.4 |   0.86    +6.5   1.1    -0.2    6.0 | +2 +3 +6 +7 +6
+   4021117363708496512   11.89   0.16    nan   nan    36.4   93   2.7 |   0.86    +6.5   1.1    -0.2    5.7 | -0 +6 +7 +7 +7
+   731604007646137088    13.47   0.06    nan   nan     8.1   71   2.7 |   0.87    +8.9   1.4    +0.4    5.7 | +7 +8 +9 +9 +8
+   724149735422162816    10.75   0.03    nan   nan    89.1   71   2.6 |   0.86   +10.2   1.7    -0.2    5.7 | . +3 +10 +10 +7
+   730849025410246656    11.75  -0.04    nan   nan    33.8   99   2.6 |   0.87    +7.5   1.0    +0.4    5.6 | +3 +3 +7 +7 +7
+   3969966192999200640   12.66  -0.03   9974   3.8    16.2   81   3.3 |   0.88    +9.0   1.5    +0.8    5.4 | +8 +9 +9 +9 +9
+   3969007491874219008   12.92  -0.01    nan   nan    12.6   77   3.0 |   0.85    +8.5   1.9    -1.2    5.4 | -2 +8 +9 +9 +9
+   4021207287439330944   12.38   0.16    nan   nan    22.5   85   2.2 |   0.85    +5.5   1.2    -1.2    5.4 | +1 +1 +6 +6 +6
+   3966735557254031360   13.02   0.99    nan   nan    17.9   77   2.8 |   1.47   +13.2   2.0    +0.3    5.3 | -1 +13 +13 +13 +11
+   3997389460400136320   13.27   0.16    nan   nan    11.9   96   2.5 |   0.86    +5.7   1.1    -0.2    5.3 | +2 +4 +6 +6 +6
+   4020039537371617536   13.05   0.16    nan   nan    13.3   99   2.7 |   0.86    +6.1   1.2    -0.2    5.3 | +2 +4 +6 +7 +6
+   3993574601728121344   12.54   0.08    nan   nan    17.4   83   2.7 |   0.86    +7.2   1.4    -0.2    5.1 | +2 +6 +7 +7 +7
+   4017422218660714496   12.92   0.24   7673   2.9    14.8   86   2.4 |   0.85    +5.6   1.2    -1.2    5.1 | -0 +1 +6 +6 +6
+   3966859488534896128   11.37   0.85    nan   nan    74.5   86   2.5 |   1.42    +8.9   1.5    +0.5    5.0 | +8 +9 +9 +9 +9
+   3999948436275238144   12.96   0.01    nan   nan    11.4  110   2.8 |   0.87    +7.3   1.3    +0.4    5.0 | +5 +6 +7 +7 +6
+   3976960087679430656   13.71   0.84   5589   4.1     8.8   80   3.0 |   1.27   +10.2   1.8    -0.0    5.0 | +3 +10 +10 +10 +6
+   723741743593293696    12.08   0.03    nan   nan    27.6   74   2.6 |   0.88    +7.0   1.2    +0.8    5.0 | +5 +6 +7 +7 +5
+   4019075811134094464   13.95   2.46   3543   4.4    15.3   87   3.4 |   1.31   +14.8   2.6    -2.4    5.0 | +4 -5 +15 +15 -5

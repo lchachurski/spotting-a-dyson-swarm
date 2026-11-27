@@ -1,0 +1,21 @@
+{
+ "name": "boy_K_31648",
+ "ra": 301.629731,
+ "dec": 44.588687,
+ "pm_mas_yr": [
+  -2.79,
+  -2.54
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 153,
+ "images_measured": 149,
+ "not_measured": {
+  "star too close to the edge": 4
+ },
+ "megabytes": 58.4,
+ "seconds": 77.2
+}

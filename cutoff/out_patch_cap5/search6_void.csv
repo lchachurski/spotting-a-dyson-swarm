@@ -1,0 +1,3 @@
+source_id,ra,dec,rp,bp_rp,mjy,images,zone_from_um,zone_to_um,cutoff_um,score,cliff_pct,why_void,images_bluer,images_redder,jump_next_to_cutoff_pct,jump_err_pct,core_cliff_pct,core_cliff_err_pct
+3812913605650613504,173.206628,4.116775,12.592,1.86,36.11,113,1.35,1.57,1.45,5.19,8.18,the images next to the cutoff do not show it,9,6,1.09,1.4,8.15,1.46
+3594240568456903040,179.141843,-8.315233,13.8,1.214,10.24,79,1.15,1.35,1.31,4.16,7.43,too few images next to the cutoff,8,3,,,8.16,1.52

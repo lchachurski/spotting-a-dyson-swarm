@@ -1,0 +1,21 @@
+{
+ "name": "boy_K_90976",
+ "ra": 301.779084,
+ "dec": 44.749358,
+ "pm_mas_yr": [
+  -0.6,
+  -2.69
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 166,
+ "images_measured": 165,
+ "not_measured": {
+  "star too close to the edge": 1
+ },
+ "megabytes": 64.2,
+ "seconds": 75.7
+}

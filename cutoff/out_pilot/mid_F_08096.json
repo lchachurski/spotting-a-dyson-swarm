@@ -1,0 +1,21 @@
+{
+ "name": "mid_F_08096",
+ "ra": 240.695496,
+ "dec": 15.420753,
+ "pm_mas_yr": [
+  0.58,
+  2.8
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 132,
+ "images_measured": 125,
+ "not_measured": {
+  "star too close to the edge": 7
+ },
+ "megabytes": 53.0,
+ "seconds": 60.3
+}

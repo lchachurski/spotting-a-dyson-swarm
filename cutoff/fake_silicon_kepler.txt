@@ -1,0 +1,5 @@
+3000 real stars; bar of the zone 0.92 to 1.04 um: 6.7
+share of stars in which a fake edge with the shape of a silicon sheet is found, by the share of light hidden where the sheet is fully opaque
+   sheet          10%    15%    20%    30%    40%
+   0.20 mm        0%     1%    10%    54%    84%
+   0.02 mm        0%     0%     0%     0%     0%

@@ -1,0 +1,21 @@
+{
+ "name": "boy_F_77248",
+ "ra": 301.586267,
+ "dec": 44.666204,
+ "pm_mas_yr": [
+  20.62,
+  -13.52
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 159,
+ "images_measured": 151,
+ "not_measured": {
+  "star too close to the edge": 8
+ },
+ "megabytes": 59.4,
+ "seconds": 73.5
+}

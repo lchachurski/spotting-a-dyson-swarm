@@ -1,0 +1,19 @@
+{
+ "name": "hilat_F_48480",
+ "ra": 189.672274,
+ "dec": 5.171096,
+ "pm_mas_yr": [
+  -19.82,
+  -11.35
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 113,
+ "images_measured": 113,
+ "not_measured": {},
+ "megabytes": 47.5,
+ "seconds": 67.9
+}

@@ -1,0 +1,9 @@
+13510 stars done: 2987 with curves saved, 10502 with too few flares, 21 failed
+downloaded 163.8 GB in total, 6 s of work per star on average
+extra brightness 0.5-2 h after the peak: median +1587 ppm, positive in 93% of stars
+extra brightness 2-4 h   after the peak: median  +731 ppm, positive in 88% of stars
+extra brightness 3-8 h   after the peak: median  +429 ppm, positive in 79% of stars
+extra brightness 8-12 h  after the peak: median   +98 ppm, positive in 61% of stars
+noise limit for a 3-hour step: best 50, median 1953 ppm; 586 stars at or below 1000 ppm (0.1%)
+noise limit for a 8-hour step: best 41, median 1977 ppm; 390 stars at or below 1000 ppm (0.1%)
+The search for steps is done by:  python afterglow.py out_v2

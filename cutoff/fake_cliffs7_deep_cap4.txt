@@ -1,0 +1,37 @@
+1000 real stars of cap4; bars by cutoff: 6.6, 5.4, 6.1, 6.1, 6.9; for stars let in by rule 9: 6.6, 5.4, 6.8, 6.8, 6.9
+
+1. share in which a sharp fake cliff is found, as printed in test 07 (scatter rule and change-between-visits rule not applied to the faked star)
+   hidden   0.90 um  0.98 um  1.20 um  1.30 um  1.45 um
+    30%       100%      96%     100%     100%      95% 
+    40%       100%      98%     100%     100%      96% 
+    50%       100%      99%     100%     100%      96% 
+
+2. the search as it stood in tests 02 to 07: both rules applied
+   hidden   0.90 um  0.98 um  1.20 um  1.30 um  1.45 um
+    30%        11%       5%      17%      16%      89% 
+    40%         8%       2%       8%       4%      89% 
+    50%         7%       1%       5%       0%      81% 
+
+3. the search with rule 9: a star over the scatter limit is let in if a cliff brings its scatter back to 4% or less, and must clear the bar of the stars let in
+   hidden   0.90 um  0.98 um  1.20 um  1.30 um  1.45 um
+    30%       100%      96%      99%     100%      95% 
+    40%       100%      98%      98%     100%      96% 
+    50%       100%      99%      96%      98%      96% 
+
+share of the faked stars whose scatter around the curve without a cliff is above 4% (the rule as it stood threw these out)
+   hidden   0.90 um  0.98 um  1.20 um  1.30 um  1.45 um
+    30%      89.0%    94.5%    82.3%    84.4%     5.9% 
+    40%      92.2%    97.6%    92.0%    96.5%     7.3% 
+    50%      93.2%    98.7%    94.3%    99.5%    15.7% 
+
+of all faked stars: over the limit and brought back to 4% or less by the cliff fit
+   hidden   0.90 um  0.98 um  1.20 um  1.30 um  1.45 um
+    30%      89.0%    94.5%    81.9%    84.2%     5.7% 
+    40%      92.2%    97.6%    90.9%    96.4%     7.1% 
+    50%      93.2%    98.7%    91.0%    98.1%    15.3% 
+
+share of the faked stars that the rule against changes between visits sets aside
+   hidden   0.90 um  0.98 um  1.20 um  1.30 um  1.45 um
+    30%       0.0%     0.0%     0.0%     0.0%     0.1% 
+    40%       0.0%     0.0%     0.0%     0.0%     0.0% 
+    50%       0.0%     0.0%     0.0%     0.0%     0.0% 

@@ -1,0 +1,34 @@
+3000 real stars; bar to clear in each zone of cutoffs (the higher of the patch's own and the common one): 0.82 to 0.92 um: 9.1, 0.92 to 1.04 um: 5.6, 1.15 to 1.35 um: 6.6, 1.35 to 1.57 um: 7.0
+   the patch's own bars: 5.3, 5.0, 6.6, 5.9
+
+share of all stars (3000) in which a sharp fake cliff is found, by cutoff (columns) and share of light hidden (rows)
+   hidden   0.90 um  0.98 um  1.20 um  1.30 um  1.45 um
+     5%         0%       3%       0%       0%       0% 
+     8%         3%      40%       9%       3%       1% 
+    10%        15%      71%      35%      21%       6% 
+    15%        67%      98%      92%      89%      66% 
+    20%        94%     100%      98%      99%      86% 
+
+share of stars of 20 mJy and more (1196) in which a sharp fake cliff is found, by cutoff (columns) and share of light hidden (rows)
+   hidden   0.90 um  0.98 um  1.20 um  1.30 um  1.45 um
+     5%         0%       6%       0%       0%       0% 
+     8%         6%      64%      17%       5%       1% 
+    10%        29%      90%      52%      34%      11% 
+    15%        85%      99%      97%      97%      76% 
+    20%        97%     100%      96%      99%      81% 
+
+share of stars fainter than 20 mJy (1804) in which a sharp fake cliff is found, by cutoff (columns) and share of light hidden (rows)
+   hidden   0.90 um  0.98 um  1.20 um  1.30 um  1.45 um
+     5%         0%       1%       0%       0%       0% 
+     8%         0%      24%       4%       1%       0% 
+    10%         5%      58%      24%      12%       3% 
+    15%        55%      97%      89%      83%      59% 
+    20%        92%     100%      98%      99%      90% 
+
+share of all stars whose fake cliff the rule against brief changes set aside (these count as not found above)
+   hidden   0.90 um  0.98 um  1.20 um  1.30 um  1.45 um
+     5%       0.0%     0.0%     0.0%     0.0%     0.0% 
+     8%       0.0%     0.0%     0.0%     0.0%     0.1% 
+    10%       0.0%     0.0%     0.0%     0.1%     0.3% 
+    15%       0.0%     0.0%     0.4%     0.3%     3.9% 
+    20%       0.1%     0.1%     2.3%     0.6%    10.3% 

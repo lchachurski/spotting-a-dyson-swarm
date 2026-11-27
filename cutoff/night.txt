@@ -1,0 +1,7 @@
+# plan for the night of 16 to 17 November 2026: name, centre (ra, dec in degrees), radius in degrees
+# 1. the Kepler field, wide enough to hold Boyajian's star: the stars of ideas 1 and 2 are here
+# 2. a patch far from the Milky Way, where stars are few and uncrowded
+# 3. a patch at middle height above the Milky Way, if the night is long enough
+kepler 290.667 44.5 8.5
+north  195.0   10.0 12.0
+mid    240.0   15.0 8.0

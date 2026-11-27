@@ -1,0 +1,102 @@
+# Python environment, downloads and caches
+flarestack/.venv/
+flarestack/data/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Per-star result files can be rebuilt from the public archive (about 240 MB).
+# Kept: the two result tables and everything about the flagged stars.
+flarestack/out_v2/*
+!flarestack/out_v2/summary.csv
+!flarestack/out_v2/stage2.csv
+!flarestack/out_v2/tess_176980970*
+!flarestack/out_v2/tess_270491761*
+!flarestack/out_v2/tess_159510452*
+
+# Run logs and page preview builds
+flarestack/*.log
+page/_preview.html
+page/_page.js
+
+# Kepler run: same rule as for TESS; the published flare list is fetched again when missing
+flarestack/data_kepler/
+flarestack/kepler_flares.tsv
+flarestack/out_kepler/*
+!flarestack/out_kepler/summary.csv
+!flarestack/out_kepler/stage2.csv
+!flarestack/out_kepler/kepler_6219880*
+!flarestack/out_kepler/kepler_6290811*
+!flarestack/out_kepler/kepler_7838383*
+!flarestack/out_kepler/kepler_3626325*
+.summary_sent
+flarestack/data_vet/
+.claude/
+!flarestack/out_kepler/hot_stars.txt
+
+# Full-frame pilot: downloads can be fetched again (174 MB)
+flarestack/data_ffi/
+
+# Flare catalogues of other groups: small, fetched again when missing (see test 07)
+flarestack/data_catalogs/
+!flarestack/out_v2/hot_stars.txt
+!flarestack/out_v2/dips.csv
+!flarestack/out_v2/dips_stars.txt
+!flarestack/out_v2/left_out.txt
+
+# TESS with full-frame sectors added (test 08): same rule as out_v2
+flarestack/out_v3/*
+!flarestack/out_v3/summary.csv
+!flarestack/out_v3/stage2.csv
+!flarestack/out_v3/tess_176980970*
+!flarestack/out_v3/tess_270491761*
+!flarestack/out_v3/tess_159510452*
+!flarestack/out_v3/hot_stars.txt
+!flarestack/out_v3/dips_stars.txt
+!flarestack/out_v3/left_out.txt
+!flarestack/out_v3/dips.csv
+!flarestack/out_v3/tess_420113351*
+
+# Idea 2 (corridor): downloads and per-planet files can be made again; the result table and pictures of flagged planets are kept
+corridor/data/
+corridor/data_catalogs/
+corridor/out*/*
+!corridor/out/summary.csv
+!corridor/out/search.csv
+corridor/*.log
+!corridor/out_sap/search.csv
+!corridor/out_sap/summary.csv
+!corridor/out_look/*.png
+!corridor/out_20to100/summary.csv
+!corridor/out_20to100/search.csv
+!corridor/out_cool_5to20/summary.csv
+!corridor/out_cool_5to20/search.csv
+
+# Idea 3 (cutoff): Gaia star lists can be fetched again (18 MB); the small per-star tables of the pilot are kept
+cutoff/data_catalogs/
+cutoff/*.log
+cutoff/out_pilot/pictures/
+!cutoff/out_pilot/pictures/boyajian.png
+cutoff/out_patch_*/*
+!cutoff/out_patch_*/search3.csv
+!cutoff/out_patch_*/search3_changes.csv
+!cutoff/out_patch_*/search4.csv
+!cutoff/out_patch_*/search4_brief.csv
+!cutoff/out_patch_*/search4_changes.csv
+cutoff/*.out
+
+# Infrared records of the flagged stars (idea 1, test 10): small, fetched again when missing
+flarestack/data_ir/
+
+# Idea 3, tests 05 and 06: lists of the search are kept; star-by-star downloads are fetched again when missing
+!cutoff/out_patch_*/search5.csv
+!cutoff/out_patch_*/search5_variable.csv
+cutoff/out_changers/
+cutoff/changers.npy
+cutoff/changers2_raw.txt
+cutoff/changers4.npy
+cutoff/changers5.npy
+!cutoff/out_patch_*/search6_void.csv
+
+# Idea 3, test 08: the list of the stars that rule 9 lets in is kept
+!cutoff/out_patch_*/search7.csv

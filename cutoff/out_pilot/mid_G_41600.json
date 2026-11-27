@@ -1,0 +1,21 @@
+{
+ "name": "mid_G_41600",
+ "ra": 240.708748,
+ "dec": 14.587994,
+ "pm_mas_yr": [
+  -33.15,
+  -14.63
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 127,
+ "images_measured": 126,
+ "not_measured": {
+  "star too close to the edge": 1
+ },
+ "megabytes": 53.5,
+ "seconds": 56.2
+}

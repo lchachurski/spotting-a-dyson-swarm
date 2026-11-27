@@ -1,0 +1,119 @@
+{
+  "bottom_line": [
+    "No star shows a confirmed step. Both flare catalogues are now worked through to the end: all 13,510 TESS stars and all 3,420 Kepler stars. Three stars stay open: TIC 176980970 and TIC 270491761 from TESS, and KIC 6219880 from Kepler, which sits right at the threshold and looks ordinary by eye. None of them is evidence of a swarm. The more likely reading is ordinary afterglows.",
+    "New since the summary sent at 01:10. The last 1,324 TESS stars are done and brought no new flagged star. Hot stars were taken out of the Kepler sample, which leaves two Kepler stars passing the checks instead of four. And this morning the next source was opened: TESS full-frame light curves of the three flagged stars, including sectors the search never saw. One thing is clear from it: the extra light after the flares that got the stars flagged is also there in a second processing of the same sectors, made from the full images instead of the 2-minute cut-outs, so it is not a fault of one set of files. Whether it repeats after new big flares is not settled. With the first measure the two available processings of the new sectors gave different answers. A steadier measure, tried just before this was sent, shows extra light again after the new big flares of TIC 159510452 and leaves TIC 270491761 open. TIC 176980970 had no big flare at all in its 2 new sectors. None of this can tell a step from an afterglow."
+  ],
+  "key_points": [
+    "<b>The night.</b> The batches ended at 01:35. Hourly checks went on until 04:08. The laptop ran on battery the whole time, slept with an empty battery from 04:39 and came back on power at 08:00. Nothing was lost; everything was saved and pushed before it slept.",
+    "<b>TESS, final:</b> 13,510 stars, 164 GB streamed and deleted. 2,987 have usable curves and 2,157 enough big flares to test. The 10,341 stars with 1 to 4 recorded flares added 435 stars that the search can test. The search over everything flags the same two stars as before and no new one.",
+    "<b>Kepler, final:</b> 3,420 stars, 22 GB. The 54 stars hotter than 6,500 K are now left out, because two of them passed the checks with the swing of a pulsating star. That leaves 2,236 stars searched and 1,847 with enough flares to test. 16 score above chance and 2 pass every check; both are described below.",
+    "<b>Fresh data for the flagged stars (pilot, this morning).</b> Full-frame light curves at MAST cover sectors the search never used: 2 for TIC 176980970, 6 for TIC 270491761 and 8 for TIC 159510452. They come in two independent processings (TESS-SPOC and QLP). 174 MB were fetched in about a minute, including the 2-minute files needed for comparison. The measure is the one used before: brightness in the flagged hours minus brightness in the 3 hours after.",
+    "<b>Check of the reader.</b> The stars' rotation periods come out the same from the full-frame files as from the 2-minute data. In sectors that have both, the same flares are found. At 200-second sampling their heights agree; at 10-minute sampling they are smeared lower, as expected.",
+    "<b>Same flares, other processing.</b> The flares that got the stars flagged were measured again in the full-frame processing of the same sectors. The extra light is there too: +0.23% against +0.30% in the 2-minute data for TIC 176980970 (6 flares), +0.16% against +0.26% for TIC 270491761 (8 flares) and +0.23% against +0.27% for TIC 159510452 (13 flares), each with a noise of 0.05% to 0.08%. So it is not a fault of the 2-minute processing. This cannot tell a step from an afterglow.",
+    "<b>New big flares, first measure: no answer.</b> TIC 176980970: its 2 new sectors hold one small flare and no big one, so there is nothing to test. For the other two stars the two processings of the new sectors disagree. TIC 270491761, where the step predicts +0.20%: 3 usable big flares give -0.11% with a noise of 0.08% in one processing; 6 to 9 usable big flares give about +0.12% in the other, most of it from a single flare. TIC 159510452, where the step predicts +0.14%: +0.06% with a noise of 0.07% in one, +0.12% to +0.25% in the other. The same flare can differ by 0.1% to 0.3% between the processings, which is as large as the effect. Looked at one by one, none of 18 new big flares (11 of TIC 270491761, 7 of TIC 159510452) shows a level step with a sudden end. Slow drifts of about 0.3% over a few hours are larger than the steps in question. The one flare of TIC 270491761 that carries the positive value fades smoothly over about six hours, like an ordinary afterglow. So a handful of flares cannot decide it, and this measure cannot tell a step from an afterglow in any case. All of this is a pilot from this morning; the numbers will move.",
+    "<b>New big flares, a steadier measure tried at 08:24.</b> Each flare is measured against its own smooth baseline, drawn through the hours before it and the late hours after it. Every new big flare becomes usable and the two processings come closer. TIC 159510452: +0.11% and +0.24% in the flagged hours after 15 new big flares, each with a noise of 0.06%; its flagged flares give +0.27% and its smaller flares nothing. So for this star the extra light does repeat after big flares. TIC 270491761: +0.13% and +0.16% after 8 and 9 new big flares, each with a noise of 0.13%, because two long afterglows carry the mean and most flares sit near zero; its flagged flares give +0.15% and its smaller flares +0.10%, in old and new data alike. This measure adds up afterglow and step, so it says the light is real, not what it is. It is minutes old and has had one check so far: at random moments with no flare it gives zero. It does not work for TIC 176980970, which turns too fast.",
+    "<b>Kepler sees much smaller steps than TESS when they last long.</b> A step of 0.05% lasting 6 hours would have been found again in a third of its testable stars, against 4% for TESS. For steps of 3 hours TESS is the better telescope.",
+    "<b>The three flagged TESS stars are not neighbours.</b> The two closest are 63 light-years apart, with about two thousand other stars nearer to each of them; the third is about 480 light-years from both. All three lie near the poles of TESS's sky, where TESS watches longest, which is why they had enough flares to be flagged.",
+    "<b>Would small flares really be harmless to a swarm?</b> Only in a narrow case. Rough physics says the flash's heat and ultraviolet are harmless for all flares, fast protons are harmful for all and cannot be dodged by turning, and only the push of the gas cloud on very thin panels can set a danger level. That level suits TIC 176980970 and strains for the other two."
+  ],
+  "candidates_intro": "First the three TESS stars, then the two Kepler stars that pass the automatic checks now that hot stars are left out. For the TESS stars the picture shows, on the left, the average brightness after the biggest, middle and smallest flares, and on the right one dot per flare: how much brighter the star was during the flagged hours than just after. For the Kepler stars it shows the measured average after the flares against the fitted natural fade.",
+  "candidates": [
+    {
+      "name": "TIC 176980970 (TESS, passed every check)",
+      "what": "A faint red dwarf 266 light-years away, turning once in 14.7 hours. After its 14 biggest flares it stays about 0.13% brighter, roughly level, until 7.5 hours after the flare, and is back to normal an hour later. Score 7.9, where chance alone reached 5.8.",
+      "for": "the light is level for hours and then drops quickly, where an ordinary afterglow fades steadily; it shows in the earlier and the later years of data; three more big flares that the search had not used show it too.",
+      "against": "it ends at half a turn of the star, which a bright patch on the star would do by rotating out of sight (a hint, about a 1-in-10 coincidence otherwise); sorted by flare size the extra light climbs gradually; the extra light is ordinary in size, as about one star in four has an afterglow this strong.",
+      "standing": "open. After its 42 smaller flares there is no step (4.9 sigma short), which fits an afterglow and also fits a reflex that ignores flares below a danger level. The extra light is also seen in the second processing of the same sectors. Its two unused sectors hold no big flare, so they add nothing.",
+      "picture": "out_v2/tess_176980970_vet.png",
+      "aspect": 0.345,
+      "caption": "TIC 176980970. Grey band: the flagged hours."
+    },
+    {
+      "name": "TIC 270491761 (TESS, passed every check)",
+      "what": "A faint red dwarf 206 light-years away, turning once in 47 hours. After its 12 biggest flares it is about 0.20% brighter until 3 hours after the flare, then back to normal within about half an hour. Score 6.6.",
+      "for": "the average drops from +0.25% to zero between hour 3 and hour 4, in both halves of its flares by size and by date.",
+      "against": "its 12 big flares are all nearly the same size, so the check \"same after smaller and bigger flares\" could not fail; the jump by flare energy sits exactly on our own dividing line and turns into a steady climb when the flares are sorted by height; the score is only just above the best chance score; a danger level at this star's flare sizes is hard to justify.",
+      "standing": "open, weaker than the first. No step after its 13 smaller flares (3.7 sigma short). New big flares in six fresh sectors do not settle it: +0.13% to +0.16% with a noise of 0.13%, with most flares near zero (pilot).",
+      "picture": "out_v2/tess_270491761_vet.png",
+      "aspect": 0.345,
+      "caption": "TIC 270491761."
+    },
+    {
+      "name": "TIC 159510452 (TESS, close call)",
+      "what": "A faint red dwarf 236 light-years away, turning once in 43 hours. After 15 flares it is about 0.14% brighter until 3 hours after the flare. Score 5.8, level with the best chance score, so it does not count as flagged.",
+      "for": "it passes the four shape checks in one of the two window sets.",
+      "against": "the score is at the chance level; the end at 3 hours rests on a single low point, and the light is back up half an hour later; the other window set scores 3.3.",
+      "standing": "as a step, most likely chance: the score is at the chance level. The extra light itself is real. It shows again after 15 new big flares (+0.11% and +0.24% in the two processings, noise 0.06%; pilot). An ordinary afterglow does that too.",
+      "picture": "out_v2/tess_159510452_vet.png",
+      "aspect": 0.345,
+      "caption": "TIC 159510452."
+    },
+    {
+      "name": "KIC 6219880 (Kepler, passed every check, at the threshold)",
+      "what": "A star a little cooler than the Sun (5,842 K) and larger, turning in about 16 days. After its 15 listed flares it is about 0.02% brighter for 5 hours and then back to normal within an hour. Score 6.1 against a threshold of 6.0. The extra light is about ten times smaller than in the TESS stars; only Kepler could see it.",
+      "for": "the average sits near +0.02% from hour 1 to hour 5 and near zero from hour 5 on; the smaller and the bigger half of its flares, and the earlier and the later half, agree.",
+      "against": "the score is at the threshold, where a few stars in two thousand land by chance; only 15 flares; all of them were used by the search, so there are no smaller flares left for a second look. Looked at one by one, its flares are ordinary: a sharp rise of 0.1% to 1.7% and a decay within 1 to 4 hours, and nothing in the hours after stands out in any single flare.",
+      "standing": "open only formally. The simplest reading is the tail of ordinary flares. It is also not a small red star, which the idea is about.",
+      "picture": "out_kepler/kepler_6219880_stage2.png",
+      "aspect": 0.75,
+      "width": 105,
+      "caption": "KIC 6219880. Orange: measured average after 15 flares. Grey: fitted natural fade. Dashed: fade plus the best step."
+    },
+    {
+      "name": "KIC 6290811 (Kepler, passed every check, leans natural)",
+      "what": "A red dwarf (3,546 K) turning in 2.8 days. After its 32 biggest flares it is about 0.04% brighter until 7.5 hours after the flare. Score 6.03 against a threshold of 6.0.",
+      "for": "it passes the shape checks in the long window set.",
+      "against": "the second look finds the extra light after flares of every size, growing with the flare: +157, +148, +200, +433 and +684 ppm in five groups from the smallest to the biggest flares. In all groups it fades steadily over about 8 hours. That is what an afterglow does and what the idea itself lists as a sign of a natural cause.",
+      "standing": "most likely an ordinary afterglow.",
+      "picture": "out_kepler/kepler_6290811_stage2.png",
+      "aspect": 0.75,
+      "width": 105,
+      "caption": "KIC 6290811."
+    }
+  ],
+  "candidates_common": [
+    "The TESS stars are the extremes of 2,157 testable stars, the Kepler ones of 1,847. Picking the oddest of a large group guarantees some oddness.",
+    "In every case the extra light is ordinary in size. Only its shape was flagged.",
+    "No longer on the list: KIC 7838383 and KIC 3626325, which passed the checks in the first Kepler run. Both are hot pulsating stars (about 7,080 K) whose listed \"flares\" are crests of their own swing.",
+    "What would settle the open ones: about 50 big flares per star (a reflex keeps one height, an afterglow keeps growing), or the colour of the extra light (an afterglow is bluer than the star)."
+  ],
+  "limits": [
+    "Steps shorter than about 2.5 hours: the flare itself is still bright then.",
+    "Stars with fewer than 12 usable big flares: they can score high but cannot be judged.",
+    "A reflex that reacts only to a star's very biggest flares cannot be told from a strong afterglow with a dozen flares.",
+    "Everything tested is a known flare star. That is a tiny, chosen sample of the sky."
+  ],
+  "sources": [
+    [
+      "TESS, 2-minute data",
+      "13,510 stars of the Yang and others 2023 flare catalogue, in three batches by number of recorded flares",
+      "Done at 01:35. Nothing left in this catalogue."
+    ],
+    [
+      "Kepler, 30-minute data",
+      "3,420 flare stars of the Yang and Liu 2019 catalogue, four unbroken years each",
+      "Done. Hot stars left out since 03:20."
+    ],
+    [
+      "TESS, full images",
+      "Sectors of the three flagged stars that the search never used (2, 6 and 8 sectors); later, flare stars near the poles of TESS's sky",
+      "Started at 08:05. 16 unused sectors read in both processings, reader cross-checked, two measures tried. Next: check the steadier measure, then build the reader into the tool."
+    ],
+    [
+      "Our own telescope",
+      "Two-colour watch of the two northern flagged stars",
+      "Assessed only. See the notes."
+    ]
+  ],
+  "changes": [
+    "Download: the catalogue is asked about a whole block of stars at once, connections are kept open, and 8 workers run side by side. Results unchanged, checked on three stars.",
+    "Search: runs on 8 processor cores, about five times faster, with identical numbers.",
+    "Kepler: uses the published, vetted flare list, because the tool's own flare finder mistook the regular swing of fast-spinning stars for flares. Short unlisted flares and glitches are masked, bins follow the 30-minute sampling, and rotation is removed for stars turning in up to 6 days.",
+    "New at 02:10: the search can leave out a list of stars, and a script lists the Kepler stars hotter than 6,500 K.",
+    "New at 03:20: when stars are left out, the search can reuse each remaining star's stored numbers instead of computing them again. That is exact as long as the threshold does not move, and the tool refuses when it would. It turned a 9-minute run on a nearly empty battery into one second. Checked against a real search of 14 stars: same output, byte for byte.",
+    "Housekeeping: five idle processes left behind by a batch cancelled on 13 November were stopped.",
+    "New this morning: pilot scripts for TESS full-frame light curves (reader for both processings, cross-check against 2-minute data, same flares in the other processing, new big flares). They reuse the first stage of the tool unchanged and sit in flarestack/extra/ffi_pilot/."
+  ],
+  "where": "Everything is in the private repository github.com/lchachurski/spotting-a-dyson-swarm: the tool in flarestack/, one note per test in notes/. The public page keeps only the headlines.",
+  "kepler_limits": "Kepler, steps lasting 8 hours: found again at 0.05% or smaller in 786 stars, at 0.1% in 1,356 and at 0.2% in 1,697, of 1,847. At 30-minute sampling, steps shorter than about 3 hours are out of reach."
+}

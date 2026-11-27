@@ -1,0 +1,21 @@
+{
+ "name": "hilat_faint_00512",
+ "ra": 190.506435,
+ "dec": 4.451462,
+ "pm_mas_yr": [
+  -2.1,
+  7.84
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 131,
+ "images_measured": 125,
+ "not_measured": {
+  "star too close to the edge": 6
+ },
+ "megabytes": 52.7,
+ "seconds": 56.3
+}

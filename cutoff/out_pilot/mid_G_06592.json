@@ -1,0 +1,21 @@
+{
+ "name": "mid_G_06592",
+ "ra": 240.031295,
+ "dec": 15.221798,
+ "pm_mas_yr": [
+  -6.01,
+  -17.83
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 130,
+ "images_measured": 118,
+ "not_measured": {
+  "star too close to the edge": 12
+ },
+ "megabytes": 50.1,
+ "seconds": 56.5
+}

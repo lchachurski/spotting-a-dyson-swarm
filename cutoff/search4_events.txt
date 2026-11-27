@@ -1,0 +1,8 @@
+kepler: 247978 stars looked through in 21 s; with a run of low exposures 229, with a run of high ones 3; with a run that could not be checked against other days 0
+north: 61874 stars looked through in 5 s; with a run of low exposures 57, with a run of high ones 2; with a run that could not be checked against other days 1
+mid: 50372 stars looked through in 4 s; with a run of low exposures 41, with a run of high ones 3; with a run that could not be checked against other days 0
+cap2: 56588 stars looked through in 5 s; with a run of low exposures 49, with a run of high ones 1; with a run that could not be checked against other days 0
+cap3: 59247 stars looked through in 5 s; with a run of low exposures 55, with a run of high ones 1; with a run that could not be checked against other days 0
+cap4: 71115 stars looked through in 6 s; with a run of low exposures 62, with a run of high ones 2; with a run that could not be checked against other days 2
+cap5: 76373 stars looked through in 6 s; with a run of low exposures 62, with a run of high ones 3; with a run that could not be checked against other days 1
+2026-11-18 20:31:19  all patches judged again, fake cliffs done

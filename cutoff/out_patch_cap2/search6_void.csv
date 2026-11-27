@@ -1,0 +1,3 @@
+source_id,ra,dec,rp,bp_rp,mjy,images,zone_from_um,zone_to_um,cutoff_um,score,cliff_pct,why_void,images_bluer,images_redder,jump_next_to_cutoff_pct,jump_err_pct,core_cliff_pct,core_cliff_err_pct
+4027172344178693120,180.806689,33.040886,13.357,0.879,12.28,105,1.35,1.57,1.45,4.42,8.97,the images next to the cutoff do not show it,10,7,0.8,1.59,9.8,1.89
+1540379098611150080,191.303,42.899963,12.878,0.829,18.61,90,0.82,0.92,0.84,4.03,4.81,the star's core does not show it,11,16,,,-1.21,1.56

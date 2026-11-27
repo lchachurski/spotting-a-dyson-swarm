@@ -1,0 +1,21 @@
+{
+ "name": "hilat_K_28032",
+ "ra": 189.493427,
+ "dec": 4.87461,
+ "pm_mas_yr": [
+  -55.86,
+  4.53
+ ],
+ "version": 1,
+ "detectors": [
+  1,
+  2
+ ],
+ "images_listed": 114,
+ "images_measured": 112,
+ "not_measured": {
+  "star too close to the edge": 2
+ },
+ "megabytes": 47.2,
+ "seconds": 67.9
+}
