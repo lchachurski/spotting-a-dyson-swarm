@@ -62,4 +62,11 @@ rebuild them.
 
 The work was done from 13 to 27 November 2026 in a private repository. This public repository is a copy of its
 files as of 27 November 2026, without the commit history. The project's dated journal is kept
-privately. No licence has been chosen yet; until one is added, all rights are reserved.
+privately.
+
+## Licence
+
+The code (`flarestack/`, `corridor/`, `cutoff/` and the scripts of the page) is under the MIT licence; see
+`LICENSE`. The notes, the page text, the article and the reports are under
+[Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/): reuse them freely, with credit.
+The telescope data are not ours; they belong to their archives and are public.
