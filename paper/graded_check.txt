@@ -1,0 +1,30 @@
+== TESS: 2678 stars, 400 simulated searches
+   all five checks:           pass mark 9.18
+      score >= 7.00: real stars 0; simulated afterglows give 0.52 per search, one or more in 42.0% of searches
+      score >= 8.00: real stars 0; simulated afterglows give 0.18 per search, one or more in 14.8% of searches
+      score >= 9.18: real stars 0; simulated afterglows give 0.05 per search, one or more in 5.0% of searches
+   without the energy check:  pass mark 10.71
+      score >= 7.00: real stars 2; simulated afterglows give 1.09 per search, one or more in 65.0% of searches
+         150188736 long window: score 9.36, 33 flares, end 8.0 h; smaller half 160 ppm (score 1.28), larger half 419 ppm (score 8.11)
+         201792346 long window: score 7.83, 23 flares, end 5.5 h; smaller half 1283 ppm (score 7.86), larger half 3724 ppm (score 7.76)
+      score >= 8.00: real stars 1; simulated afterglows give 0.41 per search, one or more in 31.8% of searches
+         150188736 long window: score 9.36, 33 flares, end 8.0 h; smaller half 160 ppm (score 1.28), larger half 419 ppm (score 8.11)
+      score >= 9.18: real stars 1; simulated afterglows give 0.15 per search, one or more in 13.5% of searches
+         150188736 long window: score 9.36, 33 flares, end 8.0 h; smaller half 160 ppm (score 1.28), larger half 419 ppm (score 8.11)
+      score >= 9.36: real stars 1; simulated afterglows give 0.12 per search, one or more in 11.0% of searches
+         150188736 long window: score 9.36, 33 flares, end 8.0 h; smaller half 160 ppm (score 1.28), larger half 419 ppm (score 8.11)
+      score >= 10.71: real stars 0; simulated afterglows give 0.05 per search, one or more in 5.0% of searches
+   dropped on the energy check: 150188736 long window, score 9.36; date check passed: yes (earlier half 284 ppm, later half 442 ppm)
+   dropped on the energy check: 388081074 long window, score 11.89; date check passed: no (earlier half 0 ppm, later half 490 ppm)
+== Kepler: 2236 stars, 400 simulated searches
+   all five checks:           pass mark 8.31
+      score >= 7.00: real stars 0; simulated afterglows give 0.36 per search, one or more in 30.2% of searches
+      score >= 8.00: real stars 0; simulated afterglows give 0.07 per search, one or more in 7.0% of searches
+      score >= 8.31: real stars 0; simulated afterglows give 0.05 per search, one or more in 5.0% of searches
+   without the energy check:  pass mark 8.79
+      score >= 7.00: real stars 0; simulated afterglows give 0.64 per search, one or more in 49.0% of searches
+      score >= 8.00: real stars 0; simulated afterglows give 0.16 per search, one or more in 15.2% of searches
+      score >= 8.31: real stars 0; simulated afterglows give 0.12 per search, one or more in 11.5% of searches
+      score >= 8.79: real stars 0; simulated afterglows give 0.05 per search, one or more in 5.0% of searches
+   dropped on the energy check: 11666309 long window, score 8.42; date check passed: no (earlier half 1 ppm, later half 1394 ppm)
+   dropped on the energy check: 6035535 long window, score 9.14; date check passed: no (earlier half 691 ppm, later half 2175 ppm)

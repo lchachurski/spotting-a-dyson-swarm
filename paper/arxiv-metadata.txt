@@ -1,0 +1,26 @@
+What to paste into arXiv's submission form (prepared on 4 December 2026; check against paper.pdf before use)
+
+TITLE
+The Flare Reflex: A Signature of Megastructures That React to Their Star
+
+AUTHORS
+Lukasz Chachurski
+
+ABSTRACT (192 words; plain text)
+Searches for megastructures have sought passive signatures: infrared excess and anomalous transits. We propose and test an active one, the flare reflex. If a swarm of collectors turned edge-on for hours after each large flare, the star would brighten by the fraction of its disk they had covered: a plateau that is level, ends abruptly and, if the whole swarm reacted, repeats at the same height, where a flare's own decay fades. In the infrared the star would dim instead. We search the TESS and Kepler light curves of 4914 flare stars for the plateau, and three million WISE exposures of the same stars for the dimming. Fewer than 0.7% of the stars with enough flares show a plateau of 0.2% lasting 3 to 10 hr (95% confidence), and after flares the infrared rises and returns to its level with no dip. One star, TIC 176980970, shows a level excess after its 14 largest flares that is within the reach of chance. It ends at half the star's rotation period: perhaps a coincidence, but one we cannot explain. More flares of that star, and infrared light followed through single flares, would decide.
+
+COMMENTS
+21 pages, 7 figures, 5 tables. Code, tables and notes: https://github.com/lchachurski/spotting-a-dyson-swarm
+
+CATEGORIES
+Primary: astro-ph.SR (Solar and Stellar Astrophysics). Cross-list: astro-ph.IM (Instrumentation and Methods for Astrophysics).
+
+LICENCE
+CC BY 4.0, as the paper states for its text.
+
+FILES
+paper/arxiv-submission.tar.gz: paper.tex, paper.bbl, numbers_luck.tex and figures/fig1 to fig7 (PDF). arXiv compiles
+the source itself; look at the PDF it shows before the submission is made final (this Mac has no pdfLaTeX to test with).
+
+BEFORE THE FORM CAN BE SENT
+A first submission to astro-ph needs an endorsement. arXiv sends a code when the submission is started.

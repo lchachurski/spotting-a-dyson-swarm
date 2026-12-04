@@ -313,7 +313,8 @@ section 2):
   far as the assumption of equal thickness holds. A flat belt seen edge-on takes less of the star's output
   than it blocks on our line of sight. A belt that covers 3.5% of the sky, like the one in the page's first
   animation, takes about 30 times less (1 / 0.035), so for TIC 176980970 the drop at 12 µm would be 0.1 to
-  0.6% (*Worked out*).
+  0.6% (*Worked out*). *Corrected on 3 December, see 5.13: seen from the belt's plane it is 22 times less,
+  and the star's own uncovered light comes off the drop.*
 
 ### 5.11 What would improve each case, and what a steady measurement can do
 
@@ -382,6 +383,67 @@ everything above the scale is drawn on a logarithmic scale, set off by a dotted 
 dotted line the scale is squeezed". The point at the peak is drawn at 0 hours. In the hourly chart of
 KIC 6219880 the hour before the peak is the average of the two bins before the peak bin (+0.018%).
 
+### 5.13 From which directions the drop would be seen, and the star's own light in the infrared (3 December)
+
+Asked by the owner on 3 December (`notes/questions.md`, section 8): does the paper say that the best test is
+visible and infrared light together, and should it not have a chart for it. Two things came out of checking
+the paper's sentences. Both are *Worked out*, geometry and the tables of section 2, no new data:
+`extra/infrared_directions.py`, printout `paper/infrared_directions.txt`. The numbers use the paper's step
+for TIC 176980970, 0.126%, not the 0.15% of section 2.
+
+**Who would see the drop.** The step in visible light needs panels between us and the star: a belt at 2.2 to
+24 million km passes in front of the star for 13% to 1.2% of all observers. The heat glow comes from every
+panel, in front of the star or not, and a telescope does not separate swarm and star. For flat panels that
+face the star and glow from both faces (the model of the paper's section 7.2), light toward an observer at
+latitude b above the belt's plane, against a source of the same power that shines equally in all directions:
+
+| Belt reaches to | b = 0 | 30° | 45° | 60° | 75° | 90° | directions with at least half the in-plane depth |
+|---|---|---|---|---|---|---|---|
+| 2° either side of its plane | 1.273 | 1.103 | 0.900 | 0.637 | 0.330 | 0.035 | 87% |
+| 10° | 1.267 | 1.099 | 0.900 | 0.643 | 0.352 | 0.174 | 87% |
+| 30° | 1.218 | 1.072 | 0.903 | 0.701 | 0.551 | 0.500 | 93% |
+| all around (a shell) | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 | 100% |
+
+- My expectation for a thin belt was (4/pi) cos b: 1.273, 1.103, 0.900, 0.637, 0.330, 0. The computed curve
+  agrees, and the average over all directions is 1.0000 in every row, as energy demands.
+- So the infrared drop would show from 7 to 72 times as many directions as the visible step. An observer
+  outside the plane would see it with no step in visible light at all.
+- Left out: panels hidden behind the star (a share of about a quarter of (star's radius / distance) squared),
+  and panels hiding each other.
+
+**The star's own light.** Panels that turn uncover the star, and its light rises by the height of the step at
+every wavelength, the infrared included (5.10 said so and left it out of the chart as small). For a belt it
+is not small. Net change while the panels are turned, minus = fainter:
+
+| At 12 µm | Swarm all around: heat glow, net | Belt as tall as the star's face: share of the sky | heat glow toward its plane | net in the plane | seen from 30° | from 60° |
+|---|---|---|---|---|---|---|
+| panels at 1000 K, 2.2 million km | 2.72%, −2.59% | 13.3% | 0.460% | −0.334% | −0.399% | −0.232% |
+| panels at 600 K, 6.1 million km | 7.62%, −7.50% | 4.8% | 0.466% | −0.340% | −0.403% | −0.233% |
+| panels at 300 K, 24 million km | 14.56%, −14.44% | 1.2% | 0.222% | −0.097% | −0.193% | −0.111% |
+
+- At 21 µm the same belts give −0.44%, −0.61% and −0.58% in the plane. At 7.7 µm: −0.21%, −0.11%, +0.09%.
+  At 4.6 µm: −0.05%, +0.07%, +0.13%. So for a belt the sign of the change is safe only from about 12 µm on.
+- For a thin belt seen from its plane the net change at 12 µm is a drop only if the belt covers more than
+  3.6% (1000 K), 1.3% (600 K) or 0.7% (300 K) of the sky.
+- **Correction to 5.10.** It said that a belt covering 3.5% of the sky "takes about 30 times less", so the
+  drop at 12 µm would be 0.1 to 0.6%. Two faults. Thirty times less is the average over all directions; an
+  observer in the belt's plane gets 1.27 times that, one part in 22. And the star's own extra light comes off:
+  for that belt the net change at 12 µm is +0.005% (1000 K), −0.21% (600 K) and −0.52% (300 K). The paper's
+  section 7.2 carried the same sentence and is corrected. The page said "about 30 times less" until version
+  66 (3 December, on the owner's yes); it now says 22 times less, with the star's own light coming off.
+
+**What a flare does at these wavelengths, from records** (*Known*, read on 3 December). Five flares of the star
+TRAPPIST-1 were seen by the Spitzer telescope at 4.5 µm: the star brightened by 0.15 to 1.3% for 11 to 65
+minutes (Ducrot and others 2020, table 10). They are modelled as a sudden rise and a fade. No paper I read
+reports the light going below its level before the flare, and none says it looked at the hours after. This is
+the first record we hold of the ordinary reading in the infrared; 5.10 had it as a *Guess*.
+
+**A natural look-alike of the same sign** (*Known*, read on 3 December). Infrared dips during flares were
+reported once, in 1988, for the K band. Tofflemire and others (2012) call those analyses doubtful: their own
+measurements of three flare stars in visible and near-infrared light at once, 47 hours, show no change in the
+infrared at four large flares, to within 0.5 to 1.1%. Such a dip would belong to the flash itself, minutes,
+and not to the hours after it. The paper's section 7.2 names it.
+
 ## 6. What it rules out, and what it cannot
 
 - It rules out nothing about the reflex. The third sign is untested for every flagged star, and with the
@@ -413,6 +475,10 @@ KIC 6219880 the hour before the peak is the average of the two bins before the p
 The printout for all eight stars is `flarestack/infrared_flagged_stars.txt`. Positions of the other stars are
 from the MAST name service. Downloads go to `flarestack/data_ir/` (not in the repository).
 
+The directions and the net change (5.13), from `flarestack/`, a few seconds, no data:
+
+    .venv/bin/python -B extra/infrared_directions.py
+
 The flare's own light (5.12), from `flarestack/`; each run fetches the star's files and deletes them again:
 
     .venv/bin/python extra/flare_hour.py out_v3 --id 176980970
@@ -420,6 +486,9 @@ The flare's own light (5.12), from `flarestack/`; each run fetches the star's fi
 
 ## 9. Corrections and changes
 
+- **3 Dec.** 5.13 added: the drop by viewing direction, and the net change with the star's own uncovered
+  light. 5.10's sentence on a belt ("about 30 times less") is corrected there. The paper's Figure 1 has a
+  panel for the infrared since that evening.
 - **23 Nov.** The page gave the drop at 8 to 12 micrometres for KIC 6219880 as "1 to 6%". By the table of
   section 2 it is 1.4 to 10%: the 6% left out panels near room temperature at 12 micrometres. The page now
   says 1 to 10%.
@@ -455,3 +524,9 @@ The flare's own light (5.12), from `flarestack/`; each run fetches the star's fi
 - JWST documentation: [targets of opportunity](https://jwst-docs.stsci.edu/methods-and-roadmaps/jwst-target-of-opportunity-observations),
   [the zone it can always see](https://jwst-docs.stsci.edu/jwst-observatory-characteristics/jwst-target-viewing-constraints/jwst-continuous-viewing-zone-cvz),
   [Director's Discretionary time](https://jwst-docs.stsci.edu/jwst-opportunities-and-policies/jwst-cycle-5-director-s-discretionary-dd-time-proposals).
+- [Ducrot and others 2020](https://arxiv.org/abs/2006.13826), Astronomy and Astrophysics 640, A112 (abstract,
+  sections 2.1, 3.3, 4 and table 10 read word for word through the fetch tool on 3 December): five flares of
+  TRAPPIST-1 at 4.5 micrometres, and the Spitzer campaigns on that star.
+- [Tofflemire and others 2012](https://arxiv.org/abs/1111.1793), The Astronomical Journal 143, 12 (the first
+  third read word for word through the fetch tool on 3 December): no infrared change at four large flares;
+  earlier reports of infrared dips during flares.

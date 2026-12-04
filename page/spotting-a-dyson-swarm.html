@@ -338,20 +338,31 @@ a { color: inherit; text-decoration-color: var(--star); text-underline-offset: 3
   .sys-view { border-left: 0; border-top: 1px solid var(--hair); grid-template-rows: auto auto auto; }
   .sys-view .scene { aspect-ratio: 4 / 5; min-height: 0; }
 }
+/* an idea and what its test found are one chapter in two parts: no rule between them */
+.chapter.found { border-top: 0; padding-top: 0; }
+.chapter.found h2 { font-size: clamp(1.5rem, 3.6vw, 2.1rem); }
+.chapter.found .deck { max-width: 46ch; }
+.standing { grid-template-columns: minmax(0, 1fr); min-width: 0; scroll-margin-top: 64px; }
+.standing .note { background: var(--surface); }
+/* one star: its drawing to scale and its measurements, joined into one card */
+.star { display: grid; grid-template-columns: minmax(0, 1fr); min-width: 0; }
+.star > .fig:first-child { border-radius: 14px 14px 0 0; }
+.star > .fig + .fig { border-top: 0; border-radius: 0 0 14px 14px; }
+.standing > .star + .star { margin-top: 14px; }
+.foot .prose { scroll-margin-top: 64px; }
+.facts.end { align-items: end; }
 </style>
 
 <nav class="jump" aria-label="Jump to a section">
   <div class="wrap jump-in">
     <a href="#top">Start</a>
     <a href="#flare">1 Flare reflex</a>
+    <a href="#standing">The two stars</a>
     <a href="#corridor">2 Sunlit corridor</a>
     <a href="#cutoff">3 Colour cutoff</a>
     <a href="#radio">4 Radio glow</a>
     <a href="#graveyard">The 57 that died</a>
-    <a href="#tests">Tests: flare reflex</a>
-    <a href="#tests-2">corridor</a>
-    <a href="#tests-3">cutoff</a>
-    <a href="#tests-4">radio</a>
+    <a href="#assume">Assumptions and sources</a>
   </div>
 </nav>
 
@@ -395,11 +406,11 @@ a { color: inherit; text-decoration-color: var(--star); text-underline-offset: 3
       <p class="lede">We collected 61 ideas for spotting one from here. On paper 57 fell: already published, too faint to measure, or no different from what nature does. Four ideas survived. Three of these ideas could be tested on public data. <a href="#tests-4">The fourth</a> needs radio data that have to be asked for.</p>
       <p class="opt-l">What the three tests found</p>
       <ul class="score" aria-label="What the three tests found">
-        <li><b>2</b><span>stars we could not explain away, both from the first idea. <a href="#standing">Meet them</a></span></li>
-        <li><b>63</b><span>stars and planets stood out along the way. The searches' own checks ruled out 44 of them, a look by hand 17</span></li>
+        <li><b>2</b><span>stars came close to what the first idea predicts. Both are inside the luck zone: ordinary flares alone do as well in 27 of 100 searches for one star and in 78 of 100 for the other. <a href="#standing">Meet them</a></span></li>
+        <li><b>63</b><span>stars and planets stood out along the way. The searches' own checks ruled out 44 of them and a look by hand 17. The other 2 are the stars that came close</span></li>
         <li><b>730,000</b><span>stars read, 440,000 of them searched in full</span></li>
       </ul>
-      <p class="hero-meta">1.4 terabytes of telescope data · 11 days of work · <a href="#repo">code and notes</a></p>
+      <p class="hero-meta">1.4 terabytes of telescope data · 19 days of work · <a href="#repo">code and notes</a></p>
     </div>
   </div>
 </header>
@@ -409,17 +420,17 @@ a { color: inherit; text-decoration-color: var(--star); text-underline-offset: 3
   <div class="wrap did-in">
     <header class="did-head">
       <h2>What we did, and what came out</h2>
-      <p class="deck">Three searches, written for this project, went through public data from five telescopes. Whatever a search flagged was tested by the search's own checks, and what was left we looked at by hand.</p>
+      <p class="deck">Three searches, written for this project, went through public data from five telescopes. Whatever a search flagged was tested by the search's own checks, and what was left we looked at by hand. For the first idea we then asked how often ordinary flares alone would score as high.</p>
     </header>
 
-    <ol class="funnel" aria-label="From the stars we read to the stars still standing">
+    <ol class="funnel" aria-label="From the stars we read to the two stars that came close">
       <li><b>730,000</b><strong>stars read</strong><span>24,262 known flare stars, the stars of 2,025 planets, and all 702,830 stars of the right brightness in seven patches of sky.</span></li>
       <li><b>440,000</b><strong>searched in full</strong><span>The rest had too few images or too few flares, or were too faint, too bright, too crowded or too unsteady to judge.</span></li>
-      <li><b>63</b><strong>stood out</strong><span>They scored above anything chance alone produced, or above the bar that the ordinary stars set.</span></li>
+      <li><b>63</b><strong>stood out</strong><span>They scored above anything that noise without flares produced, or above the bar that the ordinary stars set.</span></li>
       <li><b>19</b><strong>looked at by hand</strong><span>The other 44 failed a check of the search itself: the extra light was not level, did not repeat, changed with the size of the flare, or rested on too few flares.</span></li>
-      <li><b>2</b><strong>still standing</strong><span>Of the other 17, fifteen have ordinary causes that we can name and two lost their score when more data came in.</span></li>
+      <li><b>2</b><strong>came close, within luck</strong><span>Fifteen of the 19 have ordinary causes that we can name, and two lost their score with more data. For the last two, ordinary flares alone do as well by luck: in 27 and in 78 of 100 searches.</span></li>
     </ol>
-    <p class="fine">Counts of 20 November 2026, the two largest rounded. A star can be in more than one search. The 63 are the stars and planets above the mark in the last run of each search, with the few from earlier runs that we followed up. <span class="tag tag-c">Worked out</span></p>
+    <p class="fine">Counts of 20 November 2026, the two largest rounded; the last step is from 28 November. A star can be in more than one search. The 63 are the stars and planets above the mark in the last run of each search, with the few from earlier runs that we followed up. The luck figures come from 400 simulated searches of each telescope's flare stars, a standard check called a simulated control. <span class="tag tag-c">Worked out</span></p>
 
     <div class="did-cols">
       <div class="note">
@@ -438,144 +449,17 @@ a { color: inherit; text-decoration-color: var(--star); text-underline-offset: 3
         <h3>How much, how long, with what</h3>
         <dl class="facts three">
           <div><dt>Data read</dt><dd>1.4 terabytes</dd></div>
-          <div><dt>Time</dt><dd>11 days</dd></div>
-          <div><dt>Tests written up</dt><dd>22</dd></div>
+          <div><dt>Time</dt><dd>19 days</dd></div>
+          <div><dt>Tests written up</dt><dd>25</dd></div>
         </dl>
         <p>We wrote three search tools. One lines up the hours after thousands of flares. One fits the shape of a clear lane around every transit of a planet. One pulls a spectrum for every star out of the SPHEREx images and looks for a cliff in it. The code and a lab note for each test are in <a href="#repo">the repository</a>. <span class="tag tag-c">Worked out</span></p>
       </div>
     </div>
 
-    <div class="standing" id="standing">
-      <h3>The two stars still standing</h3>
-      <p class="lead">Both stay a little brighter for hours after their flares, which is what the first idea predicts. We could not explain that away, and we could not confirm it. Neither is a detection.</p>
-      <figure class="fig sys" id="sys-176">
-        <div class="fig-head"><h4 class="fig-title">TIC 176980970 <span>a faint red dwarf, watched by TESS</span></h4><span class="verdict open">Still open</span></div>
-        <div class="sys-body">
-          <div class="sys-data">
-            <dl class="kv">
-              <div><dt>What we see</dt><dd>It is 0.13% brighter until seven and a half hours after its 14 biggest flares. The extra light is level, then gone.</dd></div>
-              <div><dt>Why it stands</dt><dd>That is the shape the idea asks for, and chance alone never scored this high. We tried to explain it by a bright patch turning out of sight with the star, and that does not fit.</dd></div>
-              <div><dt>Why it is no detection</dt><dd>It rests on 14 flares. That nothing follows its 42 smaller flares decides nothing: a swarm that reacts only to dangerous flares predicts it, and so does an ordinary afterglow.</dd></div>
-              <div><dt>What would settle it</dt><dd>Infrared light watched through one big flare: a drop while the extra light lasts, or none. Only the Webb telescope could do that, and not today. Until then, more big flares, which firm the step up or wash it out. TESS&#39;s plan does not return to this star before August 2027.</dd></div>
-            </dl>
-            <div>
-              <p class="plot-h">The star, beside the Sun</p>
-              <dl class="facts two">
-                <div><dt>Width</dt><dd>0.42 of the Sun's</dd></div>
-                <div><dt>Surface</dt><dd>about 3,000 °C <small>the Sun: 5,500 °C</small></dd></div>
-                <div><dt>Light given off</dt><dd>1.8% of the Sun's</dd></div>
-                <div><dt>Distance from us</dt><dd>265 light-years</dd></div>
-              </dl>
-            </div>
-            <p><a href="#fig-case-176">All its data, with charts</a></p>
-          </div>
-          <div class="sys-view">
-            <div class="scene"><canvas role="img" aria-label="Two drawings to scale. First, the Sun beside TIC 176980970, which is 0.42 of the Sun&#39;s width. Second, a map around the star with the orbits of Mercury, Venus and Earth drawn in for scale. A band reaching out to 81 million km from the star, about halfway between the orbits of Mercury and Venus, shows where a swarm could sit. A ring 20 million km from the star, a third of Mercury&#39;s distance from the Sun, marks where the star gives as much light as Earth gets from the Sun. After a flare a gas cloud spreads out from the star and reaches the edge of the band seven and a half hours later, when the extra light ends."></canvas></div>
-            <p class="step" id="sys-176-step"></p>
-            <div class="ctl">
-              <button type="button" id="sys-176-play" data-play aria-pressed="true">Pause</button>
-              <input type="range" id="sys-176-scrub" data-scrub min="0" max="1000" value="0" aria-label="Move through the animation">
-            </div>
-          </div>
-        </div>
-        <div class="pad"><ul class="legend"><li><i class="bandkey" style="background: #7cc8ff; opacity: 0.55"></i>How far out a swarm could sit, at most</li><li><i class="ringkey" style="border-color: #e9eefc; opacity: 0.6"></i>The distance set with the slider below, while it is on the map</li><li><i class="dash" style="width: 26px"></i>Orbits of Mercury, Venus and Earth around the Sun, for scale</li><li><i class="dotkey" style="background: #ff9a7a"></i>Gas cloud thrown out by the flare, as fast as the Sun's fastest</li><li><i class="ringkey" style="border-color: #5fd08c"></i>Where this star gives as much light as Earth gets from the Sun</li></ul></div>
-        <div class="pad">
-          <div><p class="plot-h">How much swarm such a step takes</p>
-          <dl class="facts six">
-            <div><dt>Panels in front of the star</dt><dd>349 million km² <small>0.13% of the star's face. All of Earth's surface is 510 million km²</small></dd></div>
-            <div><dt>The same in Starlink satellites</dt><dd>3 trillion <small>of the newest kind flying, 116 m² each</small></dd></div>
-            <div><dt>Their mass, at a Starlink's weight</dt><dd>2.4 trillion tonnes <small>6.9 kg for each square metre</small></dd></div>
-            <div><dt>All of Starlink, November 2026</dt><dd>1.3 km² <small>11,203 satellites, each taken at 116 m²: 270 million times too little</small></dd></div>
-            <div><dt>SpaceX's plan: a million satellites</dt><dd>274 km² <small>each taken at 274 m²: 1.3 million times too little</small></dd></div>
-            <div><dt>That plan in front of the Sun</dt><dd>0.00000002% <small>of the Sun's face. This step is 7.2 million times more</small></dd></div>
-          </dl></div>
-          <div><p class="plot-h">Move the swarm: how far from the star it sits</p>
-          <div class="knobs"><div class="knob"><label for="rad-176">Distance of the swarm from the star</label><input type="range" id="rad-176" min="0" max="1000" step="1" value="500"><output class="fix" id="rad-176-out" for="rad-176"></output></div></div></div>
-          <dl class="facts six rad">
-            <div><dt>Heat of a panel there</dt><dd id="rad-176-t"></dd></div>
-            <div><dt>The whole belt at that distance</dt><dd id="rad-176-b"></dd></div>
-            <div><dt>The belt in Starlink satellites</dt><dd id="rad-176-s"></dd></div>
-            <div><dt>The fastest gas cloud gets there after</dt><dd id="rad-176-c"></dd></div>
-            <div><dt>Can the panels wait for the cloud within the step?</dt><dd id="rad-176-f"></dd></div>
-            <div><dt>Chance that such a belt crosses the star for us</dt><dd id="rad-176-a"></dd></div>
-          </dl>
-          <div class="story one"><div><p>A step of 0.13% means panels that cover 0.13% of the star's face as we see it. The star's size is known, so their area follows. <span class="tag tag-c">Worked out</span> The belt is a guess on top of that: a band as tall as the star, all the way round it, as thick with panels everywhere as in front of the star. <span class="tag tag-g">Guess</span> Where it sits is open, so the slider moves it: the belt's size, the heat of its panels and the cloud's arrival follow from the distance. The slider starts at the green ring and goes closer than 730 °C, our mark for hot panels, because builders may have better materials than ours. <span class="tag tag-c">Worked out</span></p></div></div>
-          <details class="nums"><summary>See the numbers</summary><div class="tablebox"><table id="swarm-176-table"></table></div></details>
-        </div>
-        <figcaption>Sizes and distances are to scale. The star in the middle of the map is drawn bigger than it is, or it would not show. Star data: TESS Input Catalog. <span class="tag tag-k">Known</span> The band shows the farthest a swarm could sit, not where it sits. Panels that turn when they see the flare would stay turned at least until its gas cloud has passed them <span class="tag tag-g">Guess</span>, so the cloud has to reach them within the seven and a half hours of the step. Panels closer in fit as well, if they wait longer: for the outermost of several rings, or to be safe. The Sun&#39;s clouds travel at under 250 to nearly 3,000 km/s <span class="tag tag-k">Known</span>, so the fastest gets 81 million km in that time and a slow one, at 250 km/s, 7 million. Panels at the outer edge would be at about −110 °C; room temperature is 24 million km out. The green ring is where the star, with 1.8% of the Sun&#39;s light, gives as much light as Earth gets from the Sun: 20 million km out, a third of Mercury&#39;s distance from the Sun. Panels there fit the seven and a half hours if the cloud travels at 740 km/s or faster, so the ring is one possible place among many. A full shell of panels that cool is unlikely by the star&#39;s infrared light, as its data further down show; a thin belt there, or hotter panels closer in, stay open. <span class="tag tag-c">Worked out</span> Nothing in this drawing has been observed.</figcaption>
-      </figure>
-      <figure class="fig sys" id="sys-6219">
-        <div class="fig-head"><h4 class="fig-title">KIC 6219880 <span>a star a little bigger and brighter than the Sun, watched by Kepler</span></h4><span class="verdict open">Still open</span></div>
-        <div class="sys-body">
-          <div class="sys-data">
-            <dl class="kv">
-              <div><dt>What we see</dt><dd>It is 0.02 to 0.03% brighter for five hours after a flare, and back to normal within the hour.</dd></div>
-              <div><dt>Why it stands</dt><dd>Both halves of its flares show the extra light, whether split by size or by date.</dd></div>
-              <div><dt>Why it is no detection</dt><dd>Its score is 6.1 where the bar is 6.0, on 15 flares. Chance does that now and then, and chance is the likely answer.</dd></div>
-              <div><dt>What would settle it</dt><dd>The same infrared watch, which is as far out of reach. More flares measured as finely as Kepler did would lift its score clear of the bar or drop it below. No telescope does that for this star today.</dd></div>
-            </dl>
-            <div>
-              <p class="plot-h">The star, beside the Sun</p>
-              <dl class="facts two">
-                <div><dt>Width</dt><dd>1.25 times the Sun's</dd></div>
-                <div><dt>Surface</dt><dd>about 5,700 °C <small>the Sun: 5,500 °C</small></dd></div>
-                <div><dt>Light given off</dt><dd>1.8 times the Sun's</dd></div>
-                <div><dt>Distance from us</dt><dd>1,900 light-years</dd></div>
-              </dl>
-            </div>
-            <p><a href="#fig-case-6219">All its data, with charts</a></p>
-          </div>
-          <div class="sys-view">
-            <div class="scene"><canvas role="img" aria-label="Two drawings to scale. First, the Sun beside KIC 6219880, which is 1.25 times the Sun&#39;s width. Second, a map around the star with the orbits of Mercury, Venus and Earth drawn in for scale. A ring-shaped band from 22 to 54 million km from the star, just inside the orbit of Mercury, shows where a swarm could sit. After a flare a gas cloud spreads out from the star and reaches the outer edge of the band five hours later, when the extra light ends."></canvas></div>
-            <p class="step" id="sys-6219-step"></p>
-            <div class="ctl">
-              <button type="button" id="sys-6219-play" data-play aria-pressed="true">Pause</button>
-              <input type="range" id="sys-6219-scrub" data-scrub min="0" max="1000" value="0" aria-label="Move through the animation">
-            </div>
-          </div>
-        </div>
-        <div class="pad"><ul class="legend"><li><i class="bandkey" style="background: #7cc8ff; opacity: 0.55"></i>How far out a swarm could sit, at most</li><li><i class="ringkey" style="border-color: #e9eefc; opacity: 0.6"></i>The distance set with the slider below, while it is on the map</li><li><i class="dash" style="width: 26px"></i>Orbits of Mercury, Venus and Earth around the Sun, for scale</li><li><i class="dotkey" style="background: #ff9a7a"></i>Gas cloud thrown out by the flare, as fast as the Sun's fastest</li></ul></div>
-        <div class="pad">
-          <div><p class="plot-h">How much swarm such a step takes</p>
-          <dl class="facts six">
-            <div><dt>Panels in front of the star</dt><dd>404 million km² <small>0.017% of the star's face. All of Earth's surface is 510 million km²</small></dd></div>
-            <div><dt>The same in Starlink satellites</dt><dd>3.5 trillion <small>of the newest kind flying, 116 m² each</small></dd></div>
-            <div><dt>Their mass, at a Starlink's weight</dt><dd>2.8 trillion tonnes <small>6.9 kg for each square metre</small></dd></div>
-            <div><dt>All of Starlink, November 2026</dt><dd>1.3 km² <small>11,203 satellites, each taken at 116 m²: 310 million times too little</small></dd></div>
-            <div><dt>SpaceX's plan: a million satellites</dt><dd>274 km² <small>each taken at 274 m²: 1.5 million times too little</small></dd></div>
-            <div><dt>That plan in front of the Sun</dt><dd>0.00000002% <small>of the Sun's face. This step is nearly a million times more</small></dd></div>
-          </dl></div>
-          <div><p class="plot-h">Move the swarm: how far from the star it sits</p>
-          <div class="knobs"><div class="knob"><label for="rad-6219">Distance of the swarm from the star</label><input type="range" id="rad-6219" min="0" max="1000" step="1" value="500"><output class="fix" id="rad-6219-out" for="rad-6219"></output></div></div></div>
-          <dl class="facts six rad">
-            <div><dt>Heat of a panel there</dt><dd id="rad-6219-t"></dd></div>
-            <div><dt>The whole belt at that distance</dt><dd id="rad-6219-b"></dd></div>
-            <div><dt>The belt in Starlink satellites</dt><dd id="rad-6219-s"></dd></div>
-            <div><dt>The fastest gas cloud gets there after</dt><dd id="rad-6219-c"></dd></div>
-            <div><dt>Can the panels wait for the cloud within the step?</dt><dd id="rad-6219-f"></dd></div>
-            <div><dt>Chance that such a belt crosses the star for us</dt><dd id="rad-6219-a"></dd></div>
-          </dl>
-          <div class="story one"><div><p>The step found by the search is 0.017% high, which means panels that cover 0.017% of the star's face as we see it. The star's size is known, so their area follows. <span class="tag tag-c">Worked out</span> The belt is a guess on top of that: a band as tall as the star, all the way round it, as thick with panels everywhere as in front of the star. <span class="tag tag-g">Guess</span> Where it sits is open, so the slider moves it. It starts at the outer edge of the blue band and goes closer than 730 °C, our mark for hot panels, because builders may have better materials than ours. <span class="tag tag-c">Worked out</span></p></div></div>
-          <details class="nums"><summary>See the numbers</summary><div class="tablebox"><table id="swarm-6219-table"></table></div></details>
-        </div>
-        <figcaption>Same scales as for the star above. Star data: TESS Input Catalog; an older Kepler catalogue, made before the star&#39;s distance was measured, has it three times wider. <span class="tag tag-k">Known</span> In the five hours of this star&#39;s step the fastest cloud gets 54 million km. Closer than 22 million km a panel would be hotter than 730 °C, our mark for hot panels, so the band is drawn from there; builders with better materials could sit closer; at its outer edge a panel is still at about 360 °C. Room-temperature panels would sit 242 million km out, as far as Mars is from the Sun, where the fastest cloud arrives after 22 hours. That does not fit a five-hour step, unless this star&#39;s clouds are several times faster than the Sun&#39;s. <span class="tag tag-c">Worked out</span> Nothing in this drawing has been observed.</figcaption>
-      </figure>
-      <div class="note settle" id="settle">
-        <h4>What data would settle them, and who has it</h4>
-        <p>Two kinds of data count. Infrared light measured through a big flare would decide: a swarm that turns its panels dims in infrared for exactly as long as the extra visible light lasts <span class="tag tag-c">Worked out</span>, and we know of nothing ordinary that does. <span class="tag tag-g">Guess</span> More flares in visible light cannot decide, but they can firm the step up or wash it out.</p>
-        <dl class="kv rows">
-          <div><dt>Who has the data</dt><dd>Nobody has the deciding kind. NASA's WISE satellite measured the first star 1,302 times and the second 536 times in infrared between 2010 and 2024. <span class="tag tag-k">Known</span> Not one of those measurements falls inside the hours of a step, and a single one is several times too coarse. <span class="tag tag-c">Worked out</span> In visible light everything on record is public and already in our search: TESS for the first star, Kepler for the second, between 2009 and 2013.</dd></div>
-          <div><dt>Who can get it today</dt><dd>More flares: NASA's TESS recorded the first star until 2025, and its records are public. Its published plan, which runs to August 2027, does not point at the star again. <span class="tag tag-k">Known</span> The 36 more big flares needed take four and a half to six and a half years of its data once it returns. <span class="tag tag-c">Worked out</span> No telescope today measures the second star as finely as Kepler did. <span class="tag tag-g">Guess</span> Infrared through a flare: only the Webb telescope is sharp enough, and it needs days to answer an alert, so this is out of reach. <span class="tag tag-k">Known</span> In one short look Webb could measure the steady infrared glow outside flares. That only narrows things down: no glow would rule out cool panels, below about 430 °C for the first star, and a glow could as well be dust. <span class="tag tag-g">Guess</span> Webb's time is given out by the Space Telescope Science Institute through its calls for proposals. We have not applied.</dd></div>
-          <div><dt>Who could in future</dt><dd>ESA's PLATO telescope, due for launch in April 2027, will watch more than 200,000 stars in visible light for years without a break. <span class="tag tag-k">Known</span> Whether these two will be among them we have not checked. For infrared through a flare we have found no planned telescope that could do it, and we have not gone through the mission plans in full. <span class="tag tag-g">Guess</span></dd></div>
-        </dl>
-      </div>
-      <p class="who">In a side check of the third idea, two stars that changed between visits are not settled either.</p>
-    </div>
-
     <div class="did-cols read">
       <div class="prose">
-        <p><strong>None of this is evidence that Dyson spheres exist.</strong> These are thought experiments, and two unexplained stars are two unexplained stars. The animations exaggerate sizes and speeds so you can see what is going on.</p>
-        <p><strong>How to read the page.</strong> Astronomers cannot see panels around another star. A star is a single dot of light, even in the biggest telescope. What they can do is measure how bright that dot is, again and again, and plot brightness against time. Every idea on this page predicts something odd in a graph like that. Each idea is first described and shown. It ends with three questions: is it really new, does the physics hold up, and would builders really do it? Each gets a number, which is our own judgement and not a measurement, and a box with the reasons for and against. For the last question we give one number, the most we think the reasons allow.</p>
+        <p><strong>None of this is evidence that Dyson spheres exist.</strong> These are thought experiments. Two stars came close to what the first idea predicts, and ordinary afterglows do as well by luck, so they are shown as a what-if and nothing more. The animations exaggerate sizes and speeds so you can see what is going on.</p>
+        <p><strong>How to read the page.</strong> Astronomers cannot see panels around another star. A star is a single dot of light, even in the biggest telescope. What they can do is measure how bright that dot is, again and again, and plot brightness against time. Every idea on this page predicts something odd in a graph like that. Each idea is first described and shown. Then come three questions: is it really new, does the physics hold up, and would builders really do it? Each gets a number, which is our own judgement and not a measurement, and a box with the reasons for and against. For the last question we give one number, the most we think the reasons allow. Each idea ends with what we found when we tested it on real data. The ideas that fell on paper, what we assume and the sources come last.</p>
       </div>
     <ul class="tags" aria-label="How solid each statement is">
       <li><span class="tag tag-k">Known</span><span>Measured or published by other scientists. Sources are at the bottom.</span></li>
@@ -625,7 +509,7 @@ a { color: inherit; text-decoration-color: var(--star); text-underline-offset: 3
         <button type="button" id="flare-restart" data-restart>Restart</button>
         <input type="range" id="flare-scrub" data-scrub min="0" max="1000" value="0" aria-label="Move through the animation">
       </div>
-      <figcaption>Time is squeezed: the flare lasts minutes, the panels stay turned for hours. The step is drawn far taller than it would really be. The third case has happened: two promising candidates from a recent search turned out to be distant galaxies sitting behind the star. <span class="tag tag-k">Known</span></figcaption>
+      <figcaption>Time is squeezed: the flare lasts minutes, the panels stay turned for hours. The step is drawn far taller than it would really be. The third case has happened: at two stars that a recent search for swarms had picked out, the glow turned out to come from distant galaxies sitting behind them. <span class="tag tag-k">Known</span></figcaption>
     </figure>
 
     <div class="prose">
@@ -643,7 +527,7 @@ a { color: inherit; text-decoration-color: var(--star); text-underline-offset: 3
         <div><p class="plot-h">Extra brightness in the hours after a flare</p><div class="plot" id="dose"></div></div>
         <ul class="legend"><li><i class="k1"></i>Flare reflex of a swarm</li><li><i class="k2"></i>Natural afterglow of the flare itself</li></ul>
       </div>
-      <figcaption>Natural after-effects grow with the size of the flare. A reflex is all or nothing: below some danger level nothing happens, and above it the panels turn and the step always has the same height. This is a sketch of the prediction, not data.</figcaption>
+      <figcaption>Natural after-effects usually grow with the size of the flare. A reflex is all or nothing: below some danger level nothing happens, and above it the panels turn and the step always has the same height. This is a sketch of the prediction, not data.</figcaption>
     </figure>
 
     <div class="prose">
@@ -783,6 +667,387 @@ a { color: inherit; text-decoration-color: var(--star); text-underline-offset: 3
         </div>
       </div>
     </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= IDEA 1: WHAT THE TEST FOUND ================= -->
+<section class="chapter found" id="tests">
+  <div class="wrap">
+    <header class="chapter-title">
+      <p class="eyebrow">Idea 1 · what the test found</p>
+      <h2>Two stars came close, both inside the luck zone</h2>
+      <p class="deck">4,914 flare stars searched for a step after their flares. None does more than ordinary flares do by luck.</p>
+    </header>
+
+    <div class="prose">
+      <dl class="facts end">
+        <div><dt>Flare stars in the final search</dt><dd>4,914</dd></div>
+        <div><dt>Stars that came close</dt><dd>2</dd></div>
+        <div><dt>Simulated searches in which luck matches TIC 176980970</dt><dd>27 in 100</dd></div>
+        <div><dt>Simulated searches in which luck matches KIC 6219880</dt><dd>78 in 100</dd></div>
+      </dl>
+      <p><strong>What the luck zone is.</strong> Nearly every star stays a little brighter for hours after a flare, with no swarm needed. To learn how far that alone can go, we ran the whole search 400 times on simulated stars, each with an ordinary fading afterglow, its own noise and no step. This is a standard check, called a simulated control. In 27 of 100 simulated searches of the TESS stars, some star passed every check with a score as high as that of TIC 176980970. In 78 of 100 simulated searches of the Kepler stars, some star did as well as KIC 6219880. We would call a star more than luck if that happened in fewer than 5 of 100 searches, which is the usual mark. Both stars are inside the luck zone, so neither is evidence of a swarm. <span class="tag tag-c">Worked out</span></p>
+    </div>
+
+    <div class="standing" id="standing">
+      <h3>The two stars that came close: what if?</h3>
+      <p class="lead">Both stars stay a little brighter for hours after their flares, which is what the idea predicts. Ordinary afterglows with some luck do the same, so neither is a detection. We keep them as a what-if: if a swarm did circle one of them, this is where it could sit and how big it would be. Each star has its drawing first and its measurements right under it.</p>
+      <div class="star">
+        <figure class="fig sys" id="sys-176">
+          <div class="fig-head"><h4 class="fig-title">TIC 176980970 <span>a faint red dwarf, watched by TESS</span></h4><span class="verdict open">Within luck · 27 in 100</span></div>
+          <div class="sys-body">
+            <div class="sys-data">
+              <dl class="kv">
+                <div><dt>What we see</dt><dd>It is 0.13% brighter from three until seven and a half hours after its 14 biggest flares, at the same level after each. Then the extra light is gone.</dd></div>
+                <div><dt>Why it scored</dt><dd>That is the shape the idea asks for, and noise without flares never scored this high. We tried to explain it by a bright patch turning out of sight with the star, and that does not fit.</dd></div>
+                <div><dt>Could it be luck?</dt><dd>Yes: in 27 of 100 searches. That is how often a star scoring this high turned up when we simulated every star with an ordinary afterglow and no step. A stricter count, given with the measurements below, says at least 3.5 in 100. The bar that such afterglows clear in only 5 of 100 searches is 9.2, and this star scores 7.7. It rests on 14 flares, too few for even a real step this small to reach that bar.</dd></div>
+                <div><dt>What would settle it</dt><dd>Infrared light watched through one big flare: a drop while the extra light lasts, or none. Only the Webb telescope could do that, and not today. Until then, new big flares, judged with the star and the end of the step fixed beforehand: 16 give a first answer, 36 a firm one. TESS&#39;s plan does not return to this star before August 2027.</dd></div>
+              </dl>
+              <div>
+                <p class="plot-h">The star, beside the Sun</p>
+                <dl class="facts two">
+                  <div><dt>Width</dt><dd>0.42 of the Sun's</dd></div>
+                  <div><dt>Surface</dt><dd>about 3,000 °C <small>the Sun: 5,500 °C</small></dd></div>
+                  <div><dt>Light given off</dt><dd>1.8% of the Sun's</dd></div>
+                  <div><dt>Distance from us</dt><dd>265 light-years</dd></div>
+                </dl>
+              </div>
+            </div>
+            <div class="sys-view">
+              <div class="scene"><canvas role="img" aria-label="Two drawings to scale. First, the Sun beside TIC 176980970, which is 0.42 of the Sun&#39;s width. Second, a map around the star with the orbits of Mercury, Venus and Earth drawn in for scale. A band reaching out to 81 million km from the star, about halfway between the orbits of Mercury and Venus, shows where a swarm could sit. A ring 20 million km from the star, a third of Mercury&#39;s distance from the Sun, marks where the star gives as much light as Earth gets from the Sun. After a flare a gas cloud spreads out from the star and reaches the edge of the band seven and a half hours later, when the extra light ends."></canvas></div>
+              <p class="step" id="sys-176-step"></p>
+              <div class="ctl">
+                <button type="button" id="sys-176-play" data-play aria-pressed="true">Pause</button>
+                <input type="range" id="sys-176-scrub" data-scrub min="0" max="1000" value="0" aria-label="Move through the animation">
+              </div>
+            </div>
+          </div>
+          <div class="pad"><ul class="legend"><li><i class="bandkey" style="background: #7cc8ff; opacity: 0.55"></i>How far out a swarm could sit, at most</li><li><i class="ringkey" style="border-color: #e9eefc; opacity: 0.6"></i>The distance set with the slider below, while it is on the map</li><li><i class="dash" style="width: 26px"></i>Orbits of Mercury, Venus and Earth around the Sun, for scale</li><li><i class="dotkey" style="background: #ff9a7a"></i>Gas cloud thrown out by the flare, as fast as the Sun's fastest</li><li><i class="ringkey" style="border-color: #5fd08c"></i>Where this star gives as much light as Earth gets from the Sun</li></ul></div>
+          <div class="pad">
+            <div><p class="plot-h">How much swarm such a step takes</p>
+            <dl class="facts six">
+              <div><dt>Panels in front of the star</dt><dd>349 million km² <small>0.13% of the star's face. All of Earth's surface is 510 million km²</small></dd></div>
+              <div><dt>The same in Starlink satellites</dt><dd>3 trillion <small>of the newest kind flying, 116 m² each</small></dd></div>
+              <div><dt>Their mass, at a Starlink's weight</dt><dd>2.4 trillion tonnes <small>6.9 kg for each square metre</small></dd></div>
+              <div><dt>All of Starlink, November 2026</dt><dd>1.3 km² <small>11,203 satellites, each taken at 116 m²: 270 million times too little</small></dd></div>
+              <div><dt>SpaceX's plan: a million satellites</dt><dd>274 km² <small>each taken at 274 m²: 1.3 million times too little</small></dd></div>
+              <div><dt>That plan in front of the Sun</dt><dd>0.00000002% <small>of the Sun's face. This step is 7.2 million times more</small></dd></div>
+            </dl></div>
+            <div><p class="plot-h">Move the swarm: how far from the star it sits</p>
+            <div class="knobs"><div class="knob"><label for="rad-176">Distance of the swarm from the star</label><input type="range" id="rad-176" min="0" max="1000" step="1" value="500"><output class="fix" id="rad-176-out" for="rad-176"></output></div></div></div>
+            <dl class="facts six rad">
+              <div><dt>Heat of a panel there</dt><dd id="rad-176-t"></dd></div>
+              <div><dt>The whole belt at that distance</dt><dd id="rad-176-b"></dd></div>
+              <div><dt>The belt in Starlink satellites</dt><dd id="rad-176-s"></dd></div>
+              <div><dt>The fastest gas cloud gets there after</dt><dd id="rad-176-c"></dd></div>
+              <div><dt>Can the panels wait for the cloud within the step?</dt><dd id="rad-176-f"></dd></div>
+              <div><dt>Chance that such a belt crosses the star for us</dt><dd id="rad-176-a"></dd></div>
+            </dl>
+            <div class="story one"><div><p>A step of 0.13% means panels that cover 0.13% of the star's face as we see it. The star's size is known, so their area follows. <span class="tag tag-c">Worked out</span> The belt is a guess on top of that: a band as tall as the star, all the way round it, as thick with panels everywhere as in front of the star. <span class="tag tag-g">Guess</span> Where it sits is open, so the slider moves it: the belt's size, the heat of its panels and the cloud's arrival follow from the distance. The slider starts at the green ring and goes closer than 730 °C, our mark for hot panels, because builders may have better materials than ours. <span class="tag tag-c">Worked out</span></p><p>What if the panels keep time by the star itself? The extra light ends after half a turn of the star, 7.4 hours. Panels that stand down together once the flare's spot has turned out of sight for every one of them would wait just that long after every flare: 7.5 hours for a belt 24 million km out, 8.4 hours at 6 million km. We thought of this after seeing the match, so it proves nothing. <span class="tag tag-g">Guess</span></p></div></div>
+            <details class="nums"><summary>See the numbers</summary><div class="tablebox"><table id="swarm-176-table"></table></div></details>
+          </div>
+          <figcaption>Sizes and distances are to scale. The star in the middle of the map is drawn bigger than it is, or it would not show. Star data: TESS Input Catalog. <span class="tag tag-k">Known</span> The band shows the farthest a swarm could sit, not where it sits. Panels that turn when they see the flare would stay turned at least until its gas cloud has passed them <span class="tag tag-g">Guess</span>, so the cloud has to reach them within the seven and a half hours of the step. Panels closer in fit as well, if they wait longer: for the outermost of several rings, or to be safe. The Sun&#39;s clouds travel at under 250 to nearly 3,000 km/s <span class="tag tag-k">Known</span>, so the fastest gets 81 million km in that time and a slow one, at 250 km/s, 7 million. Panels at the outer edge would be at about −110 °C; room temperature is 24 million km out. The green ring is where the star, with 1.8% of the Sun&#39;s light, gives as much light as Earth gets from the Sun: 20 million km out, a third of Mercury&#39;s distance from the Sun. Panels there fit the seven and a half hours if the cloud travels at 740 km/s or faster, so the ring is one possible place among many. A full shell of panels that cool is unlikely by the star&#39;s infrared light, as its measurements below show; a thin belt there, or hotter panels closer in, stay open. <span class="tag tag-c">Worked out</span> Nothing in this drawing has been observed.</figcaption>
+        </figure>
+        <figure class="fig" id="fig-case-176">
+          <div class="fig-head"><h4 class="fig-title">TIC 176980970, the measurements: level until seven and a half hours after its biggest flares, then gone</h4></div>
+          <div class="pad">
+            <div><p class="plot-h">Extra brightness in each hour before and after the flare, by size of flare</p><div class="plot" id="case-176"></div></div>
+            <ul class="legend"><li><i class="k1"></i>14 biggest flares</li><li><i class="k2"></i>17 middle flares</li><li><i class="k3"></i>25 smallest flares</li><li><i class="bandkey"></i>Noise of one hour's average, roughly</li></ul>
+            <div class="story">
+              <div><p class="lbl-s">What the search saw</p><p>A faint red dwarf that stays 0.13% brighter until seven and a half hours after its biggest flares, then drops back. Score 7.9 in the first run, where noise without flares never got past 6.2. In the final run 7.7, where the bar set against ordinary afterglows is 9.2.</p></div>
+              <div><p class="lbl-s">What the second look found</p><p>The extra light is level from hour 3 until seven and a half hours after the flare and gone in the next half hour, which is the shape the idea asks for. It is equally high after each of the 14 flares. After the 42 smaller flares there is nothing: −0.01% where a step that follows every flare would have left +0.11%. That fits an afterglow, which shrinks with the flare, and it fits a reflex that ignores harmless flares, so it decides nothing. What if the star itself draws that line? In computer models a star's magnetic field holds back the gas of all but its strongest flares (<a href="https://arxiv.org/abs/1806.02828" target="_blank" rel="noopener">Alvarado-Gómez and others 2018</a>), and panels that turn for the gas would ignore the rest. <span class="tag tag-g">Guess</span></p></div>
+              <div><p class="lbl-s">Where it stands</p><p>No detection, and luck is enough. In simulated searches of ordinary afterglows a star scoring this high turns up 27 times in 100; one that also stands this far above its own simulated afterglows, at least 3.5 times in 100. Two of its marks are less special than they look: an afterglow as equal after small and big flares is found in one comparable star in ten, and a level average like this in 12 of 1,624 stars. With 14 flares the search could neither confirm a step this small nor rule it out. <span class="tag tag-c">Worked out</span></p></div>
+            </div>
+          </div>
+          <div class="pad">
+            <div><p class="plot-h">We tried the star's own turn · extra light 5.25 to 7.5 hours after each of the 14 biggest flares</p><div class="plot" id="turn-176"></div></div>
+            <ul class="legend"><li><i class="dotkey"></i>One of the 14 biggest flares, with its uncertainty</li><li><i class="bandkey" style="background: var(--s1); opacity: 0.3"></i>Average of a group of flares, give or take its uncertainty</li><li><i></i>What a step of the same length after every flare gives</li><li><i class="dash" style="width: 26px"></i>What a bright patch on the spotted side gives</li></ul>
+            <details class="nums"><summary>See the numbers</summary><div class="tablebox"><table id="turn-table"></table></div></details>
+            <div class="story">
+              <div><p class="lbl-s">An explanation we tried: the star's own turn</p><p>The extra light ends 7.5 hours after a flare, and the star turns once in 14.7 hours, so half a turn takes 7.4. A bright patch left by the flare would be carried out of sight by the turn, with no swarm needed.</p></div>
+              <div><p class="lbl-s">What the check found</p><p>The big flares come at different points of the turn, spread over six hours of it. A patch on the star's spotted side would then stay in view for anything from 1 to 7 hours. For eight flares it would be gone before the last two hours of the step, and those hours still show +0.17% ± 0.06%. <span class="tag tag-c">Worked out</span></p></div>
+              <div><p class="lbl-s">Where that leaves it</p><p>A patch that turns out of sight with the star does not fit: the light lasts the same time wherever in its turn the star was. That is no proof with only 14 flares. The end at half a turn stays unexplained: by luck a false step of this star ends there in 1.5 cases of 100, and a real step whose length has nothing to do with the turn in about 1 of 10. <span class="tag tag-c">Worked out</span></p></div>
+              <div><p class="lbl-s">What if the swarm keeps time by the turn</p><p>Panels that turn at the flash and stand down together, once the flare's spot has turned out of sight for every one of them, would wait half a turn after every flare, wherever the spot was. That is what the chart shows. We thought of it after seeing the match, so it proves nothing, and it would need a flat belt more than 11 million km out. <span class="tag tag-g">Guess</span></p></div>
+            </div>
+          </div>
+          <div class="pad">
+            <div><p class="plot-h">Visible light · the same 14 biggest flares in half-hour steps</p><div class="plot" id="ir-vis"></div></div>
+            <div><p class="plot-h">Infrared · every measurement in these hours, after the flare of 4 February 2023</p><div class="plot" id="ir-heat"></div></div>
+            <ul class="legend"><li><i class="k1"></i>Visible light</li><li><i class="dotkey two"></i>Infrared, 3.4 micrometres</li><li><i class="dotkey three"></i>Infrared, 4.6 micrometres</li><li><i class="dash"></i>Largest drop a swarm behind the step could cause at 4.6 micrometres</li><li><i class="bandkey"></i>Hours of the step</li><li><i class="tick"></i>An infrared measurement was taken</li></ul>
+            <details class="nums"><summary>See the numbers</summary><div class="tablebox"><table id="ir-table"></table></div></details>
+            <div class="story">
+              <div><p class="lbl-s">The heat-glow check</p><p>The idea's third sign is a drop in the star's heat glow while the panels are turned. It is untested. Of the star's 14 big flares, one has an infrared measurement in the hours after it, and it came 7 hours 52 minutes after the peak, about 20 minutes after the extra light ends. One measurement is good to 1.5 to 1.8%, where a swarm behind the step could lower the light by 1.2% at most. <span class="tag tag-c">Worked out</span></p></div>
+              <div><p class="lbl-s">The steady heat glow</p><p>A swarm would glow all the time, flare or no flare. Against 546 red dwarfs of the same colour and true brightness, the star is 3% brighter at 12 micrometres when measured against its light at 3.4 micrometres, and 3% fainter when measured against its near-infrared light; the spread among such stars is about 5%. Either way: ordinary. That makes a swarm equally thick in all directions unlikely for panels at room temperature and, by the second measure, at 330 °C too. Hotter panels and a flat belt stay open, as the table shows. <span class="tag tag-c">Worked out</span></p></div>
+            </div>
+            <div class="sheet"><div class="tablebox"><table>
+              <thead><tr><th>A swarm that blocks 0.15% would add</th><th>at 3.4 µm</th><th>at 4.6 µm</th><th>at 12 µm</th><th>at 22 µm</th></tr></thead>
+              <tbody>
+                <tr><td>panels at 730 °C</td><td>0.7%</td><td>1.2%</td><td>3%</td><td>4%</td></tr>
+                <tr><td>panels at 330 °C</td><td>0.3%</td><td>1.2%</td><td>9%</td><td>15%</td></tr>
+                <tr><td>panels at room temperature</td><td>0</td><td>0.1%</td><td>17%</td><td>59%</td></tr>
+                <tr><td>How well it is measured</td><td>1.7% per measurement</td><td>1.8% per measurement</td><td>the star: +3% or −3%, by what it is measured against; spread among its kind about 5%</td><td>not detected</td></tr>
+              </tbody>
+            </table></div></div>
+          </div>
+          <div class="pad">
+            <div><p class="plot-h">Prediction, not data · infrared at 12 micrometres, if the star were watched through a big flare</p><div class="plot" id="ir-pred"></div></div>
+            <ul class="legend"><li><i></i>An ordinary star, or dust around it</li><li><i class="dash"></i>A swarm that turns its panels, for panels at 730 °C, 330 °C and room temperature (27 °C)</li><li><i class="bandkey"></i>Hours of the step</li></ul>
+            <div class="story">
+              <div><p class="lbl-s">What the infrared would show</p><p>Before the flare every reading says the same: steady. Panels that turn away stop taking the star's light, so they stop giving it back as heat, within seconds. At 12 micrometres the star would be 3 to 17% fainter for the seven and a half hours of the step and back to usual when the extra light ends. An ordinary afterglow is hotter than the star, so here it adds far less than its 0.13% in visible light. Dust warmed by the flare would glow more, not less. <span class="tag tag-c">Worked out</span></p></div>
+              <div><p class="lbl-s">What would decide it</p><p>The star's light at 8 to 12 micrometres, measured every few minutes from hours before a big flare until hours after the step, with the flare recorded in visible light at the same time. A drop of 2 to 17% that begins with the flare and ends with the extra light is what the idea predicts, and we know of nothing ordinary that does that. <span class="tag tag-g">Guess</span> No drop would end the idea for this star, unless the swarm is a flat belt seen edge-on: one like the belt in the first animation would drop about 22 times less, and the star's own uncovered light (the height of the step) comes off that drop.<span class="tag tag-c">Worked out</span> Only the Webb telescope could do this today. <span class="tag tag-g">Guess</span> For this star it is out of reach: its big flares come once in 45 to 65 days, and Webb's fastest answer to an alert is counted in days. <span class="tag tag-k">Known</span></p></div>
+              <div><p class="lbl-s">What would improve the case</p><p>New big flares in visible light, judged with the star and the end of the step fixed beforehand, so that luck in picking them plays no part. For each new flare: the light from 3 to 7.5 hours after it, minus the light from 7.5 to 12 hours. A step predicts 0.13%, this star's ordinary afterglow 0.06%, and one flare is good to 0.16%. So 16 new flares give a first answer and 36 a firm one. TESS has watched this star a third of the time; at that rate it takes 8 and 19 years, and its plan does not return to the star before August 2027. <span class="tag tag-c">Worked out</span> The colour of the extra light is a second check: light let through by turned panels has the star's own colour, an afterglow is bluer. TESS measures one colour only. By our estimate a space telescope with a 30-centimetre mirror, watching this one star in red and in blue, could tell the two apart. None exists. <span class="tag tag-c">Worked out</span></p></div>
+              <div><p class="lbl-s">Infrared outside a flare</p><p>It can only narrow things down. One short Webb measurement at 5 to 21 micrometres, with no flare needed, would rule out panels cooler than roughly 430 °C if it found no extra light. Hotter panels add too little to tell from the star's own light, and extra light could as well be dust. A spectrum compares the star with its own light at shorter wavelengths, which is firmer than our comparison with 546 other stars, but it rests on how well a red dwarf's own light is known there, a few percent. <span class="tag tag-g">Guess</span> It would also say how deep a drop to look for. Time on Webb is given out by the Space Telescope Science Institute through its calls for proposals. Nothing has been drafted.</p></div>
+            </div>
+          </div>
+          <figcaption>Real data, except the last chart. Top chart: the TESS telescope, each point the average of one hour over all flares of that size, from 8 hours before the peak to 12 hours after it. The flare itself is far above the scale, so it is drawn in a strip on top where the scale is squeezed: there each step up is ten times more. The point at the peak is the average of the ten minutes around it. The hours before a flare are part of what the star's usual level is fitted to, so they should lie near zero, and how near shows how steady the comparison is. Second: each of the 14 biggest flares on its own, in the last two and a quarter hours of the step. Left to right is how long a bright patch on the star's spotted side would have stayed in view after that flare, worked out from where in its turn the star was; the turn shows as a steady swing of 3% in the star's light, once every 14.7 hours. One flare is good to ±0.16%, as much as the step itself, so no single flare tells anything and the averages carry the check. Three flares came while the spotted side faced away from us; they are drawn apart, on the right. Third: the same 14 biggest flares in half-hour steps, with the uncertainty of each average and the flare drawn the same way. Fourth: the NEOWISE infrared survey, against the middle of its 47 measurements of those days, each with its own error bar. This one flare alone is too noisy to show a step of 0.13 to 0.15%: its half-hour averages scatter by about 0.3%. The low point at 11 hours shows in one wavelength only. A newer survey telescope, SPHEREx, has photographed the star every few days since May 2025. In the 155 days that TESS watched alongside, the star had one big flare; SPHEREx's images lie 5 to 15 hours before its peak and none in the day after. Last chart: a prediction, not data. Each drop is as deep as the heat glow in the table at 12 micrometres, which panels that have turned away stop giving. The flare's own infrared light, which would come on top of every line in its first hour or so, is left out. The table and the last chart assume a swarm equally thick in all directions, and take the step at 0.15%, its level in its last hours; over all its hours it averages 0.13%. <span class="tag tag-c">Worked out</span></figcaption>
+        </figure>
+      </div>
+      <div class="star">
+        <figure class="fig sys" id="sys-6219">
+          <div class="fig-head"><h4 class="fig-title">KIC 6219880 <span>a star a little bigger and brighter than the Sun, watched by Kepler</span></h4><span class="verdict open">Within luck · 78 in 100</span></div>
+          <div class="sys-body">
+            <div class="sys-data">
+              <dl class="kv">
+                <div><dt>What we see</dt><dd>It is 0.02 to 0.03% brighter for five hours after a flare. After its smaller flares the light is then back to normal within the hour; after its bigger ones it lasts to about nine hours.</dd></div>
+                <div><dt>Why it scored</dt><dd>Both halves of its flares show the extra light, whether split by size or by date. In the first run it scored 6.1 where the bar was 6.0.</dd></div>
+                <div><dt>Could it be luck?</dt><dd>Yes, easily: in 78 of 100 searches. That is how often a star scoring this high turned up when we simulated every star with an ordinary afterglow and no step. The bar that such afterglows clear in only 5 of 100 searches is 8.3, and this star scores 6.0, on 15 flares. Its light also lasts longer after bigger flares, as an afterglow does. A swarm that waits longer after bigger flares would look the same.</dd></div>
+                <div><dt>What would settle it</dt><dd>The same infrared watch, which is as far out of reach. More flares measured as finely as Kepler did would lift its score clear of the bar or drop it below. No telescope does that for this star today.</dd></div>
+              </dl>
+              <div>
+                <p class="plot-h">The star, beside the Sun</p>
+                <dl class="facts two">
+                  <div><dt>Width</dt><dd>1.25 times the Sun's</dd></div>
+                  <div><dt>Surface</dt><dd>about 5,700 °C <small>the Sun: 5,500 °C</small></dd></div>
+                  <div><dt>Light given off</dt><dd>1.8 times the Sun's</dd></div>
+                  <div><dt>Distance from us</dt><dd>1,900 light-years</dd></div>
+                </dl>
+              </div>
+            </div>
+            <div class="sys-view">
+              <div class="scene"><canvas role="img" aria-label="Two drawings to scale. First, the Sun beside KIC 6219880, which is 1.25 times the Sun&#39;s width. Second, a map around the star with the orbits of Mercury, Venus and Earth drawn in for scale. A ring-shaped band from 22 to 54 million km from the star, just inside the orbit of Mercury, shows where a swarm could sit. After a flare a gas cloud spreads out from the star and reaches the outer edge of the band five hours later, when the extra light ends."></canvas></div>
+              <p class="step" id="sys-6219-step"></p>
+              <div class="ctl">
+                <button type="button" id="sys-6219-play" data-play aria-pressed="true">Pause</button>
+                <input type="range" id="sys-6219-scrub" data-scrub min="0" max="1000" value="0" aria-label="Move through the animation">
+              </div>
+            </div>
+          </div>
+          <div class="pad"><ul class="legend"><li><i class="bandkey" style="background: #7cc8ff; opacity: 0.55"></i>How far out a swarm could sit, at most</li><li><i class="ringkey" style="border-color: #e9eefc; opacity: 0.6"></i>The distance set with the slider below, while it is on the map</li><li><i class="dash" style="width: 26px"></i>Orbits of Mercury, Venus and Earth around the Sun, for scale</li><li><i class="dotkey" style="background: #ff9a7a"></i>Gas cloud thrown out by the flare, as fast as the Sun's fastest</li></ul></div>
+          <div class="pad">
+            <div><p class="plot-h">How much swarm such a step takes</p>
+            <dl class="facts six">
+              <div><dt>Panels in front of the star</dt><dd>404 million km² <small>0.017% of the star's face. All of Earth's surface is 510 million km²</small></dd></div>
+              <div><dt>The same in Starlink satellites</dt><dd>3.5 trillion <small>of the newest kind flying, 116 m² each</small></dd></div>
+              <div><dt>Their mass, at a Starlink's weight</dt><dd>2.8 trillion tonnes <small>6.9 kg for each square metre</small></dd></div>
+              <div><dt>All of Starlink, November 2026</dt><dd>1.3 km² <small>11,203 satellites, each taken at 116 m²: 310 million times too little</small></dd></div>
+              <div><dt>SpaceX's plan: a million satellites</dt><dd>274 km² <small>each taken at 274 m²: 1.5 million times too little</small></dd></div>
+              <div><dt>That plan in front of the Sun</dt><dd>0.00000002% <small>of the Sun's face. This step is nearly a million times more</small></dd></div>
+            </dl></div>
+            <div><p class="plot-h">Move the swarm: how far from the star it sits</p>
+            <div class="knobs"><div class="knob"><label for="rad-6219">Distance of the swarm from the star</label><input type="range" id="rad-6219" min="0" max="1000" step="1" value="500"><output class="fix" id="rad-6219-out" for="rad-6219"></output></div></div></div>
+            <dl class="facts six rad">
+              <div><dt>Heat of a panel there</dt><dd id="rad-6219-t"></dd></div>
+              <div><dt>The whole belt at that distance</dt><dd id="rad-6219-b"></dd></div>
+              <div><dt>The belt in Starlink satellites</dt><dd id="rad-6219-s"></dd></div>
+              <div><dt>The fastest gas cloud gets there after</dt><dd id="rad-6219-c"></dd></div>
+              <div><dt>Can the panels wait for the cloud within the step?</dt><dd id="rad-6219-f"></dd></div>
+              <div><dt>Chance that such a belt crosses the star for us</dt><dd id="rad-6219-a"></dd></div>
+            </dl>
+            <div class="story one"><div><p>The step found by the search is 0.017% high, which means panels that cover 0.017% of the star's face as we see it. The star's size is known, so their area follows. <span class="tag tag-c">Worked out</span> The belt is a guess on top of that: a band as tall as the star, all the way round it, as thick with panels everywhere as in front of the star. <span class="tag tag-g">Guess</span> Where it sits is open, so the slider moves it. It starts at the outer edge of the blue band and goes closer than 730 °C, our mark for hot panels, because builders may have better materials than ours. <span class="tag tag-c">Worked out</span></p></div></div>
+            <details class="nums"><summary>See the numbers</summary><div class="tablebox"><table id="swarm-6219-table"></table></div></details>
+          </div>
+          <figcaption>Same scales as in the drawing of TIC 176980970. Star data: TESS Input Catalog; an older Kepler catalogue, made before the star&#39;s distance was measured, has it three times wider. <span class="tag tag-k">Known</span> In the five hours of this star&#39;s step the fastest cloud gets 54 million km. Closer than 22 million km a panel would be hotter than 730 °C, our mark for hot panels, so the band is drawn from there; builders with better materials could sit closer; at its outer edge a panel is still at about 360 °C. Room-temperature panels would sit 242 million km out, as far as Mars is from the Sun, where the fastest cloud arrives after 22 hours. That does not fit a five-hour step, unless this star&#39;s clouds are several times faster than the Sun&#39;s. <span class="tag tag-c">Worked out</span> Nothing in this drawing has been observed.</figcaption>
+        </figure>
+        <figure class="fig" id="fig-case-6219">
+          <div class="fig-head"><h4 class="fig-title">KIC 6219880, the measurements: the light lasts longer after its bigger flares</h4></div>
+          <div class="pad">
+            <div><p class="plot-h">Extra brightness in each hour before and after a flare, average of its 15 flares</p><div class="plot" id="case-6219"></div></div>
+            <ul class="legend"><li><i class="k1"></i>All 15 flares</li><li><i class="bandkey"></i>Noise of one hour's average, roughly</li></ul>
+            <div class="story">
+              <div><p class="lbl-s">What the search saw</p><p>A star about as hot as the Sun that stays 0.02 to 0.03% brighter for five hours after a flare and is back to normal within the hour. Score 6.1 in the first run, where the bar was 6.0. In the final run 6.0, where the bar set against ordinary afterglows is 8.3.</p></div>
+              <div><p class="lbl-s">What the second look found</p><p>Both halves of its flares show the extra light, by size and by date. But all 15 of its listed flares went into the search, so no smaller ones are left to test it with. By eye the flares are ordinary: a sharp rise and a decay within one to four hours. Splitting them by size showed a difference: from the fifth to the ninth hour the light is still there after the eight bigger flares (+0.013% ± 0.005%) and gone after the seven smaller ones (−0.009% ± 0.005%). <span class="tag tag-c">Worked out</span></p></div>
+              <div><p class="lbl-s">Where it stands</p><p>Luck is enough: in simulated searches of ordinary afterglows a star scoring this high turns up 78 times in 100. It is also not a step of one length, which is what the search looks for: the light lasts longer after bigger flares, as an afterglow does. What if a swarm waited longer after bigger flares? It would look the same, and adding flares up cannot tell the two apart. In the first five hours the light is about equally high after small, middle and big flares (0.016%, 0.024% and 0.026%, each ± 0.007%), which neither reading rules out. <span class="tag tag-c">Worked out</span></p></div>
+            </div>
+          </div>
+          <div class="pad">
+            <div><p class="plot-h">Visible light · the same 15 flares in half-hour steps</p><div class="plot" id="ir-vis-6219"></div></div>
+            <div><p class="plot-h">Infrared · every measurement in these hours: there is none</p><div class="plot" id="ir-heat-6219"></div></div>
+            <ul class="legend"><li><i class="k1"></i>Visible light</li><li><i class="dash"></i>Largest drop a swarm behind the step could cause at 4.6 micrometres</li><li><i class="bandkey"></i>Hours of the step</li></ul>
+            <details class="nums"><summary>See the numbers</summary><div class="tablebox"><table id="ir-table-6219"></table></div></details>
+            <div class="story">
+              <div><p class="lbl-s">The heat-glow check</p><p>Untested, and it cannot be tested. No infrared telescope measured the star within 27 days of any of its 15 flares: the one survey of those years looked at it in May and October 2010 and not again until 2014. A swarm behind a step this small could lower the light by 0.6% at most, and one measurement of this star is good to 2 to 4%. <span class="tag tag-c">Worked out</span></p></div>
+              <div><p class="lbl-s">The steady heat glow</p><p>At 12 micrometres the star is 15% brighter than stars of its temperature usually are, measured to 9% either way: nothing to speak of. A swarm behind the step would add 2 to 10% there, as the table shows, so this says nothing. <span class="tag tag-c">Worked out</span></p></div>
+            </div>
+            <div class="sheet"><div class="tablebox"><table>
+              <thead><tr><th>A swarm that blocks 0.017% would add</th><th>at 3.4 µm</th><th>at 4.6 µm</th><th>at 12 µm</th><th>at 22 µm</th></tr></thead>
+              <tbody>
+                <tr><td>panels at 730 °C</td><td>0.3%</td><td>0.6%</td><td>2%</td><td>2.5%</td></tr>
+                <tr><td>panels at 330 °C</td><td>0.1%</td><td>0.6%</td><td>5.5%</td><td>9%</td></tr>
+                <tr><td>panels at room temperature</td><td>0</td><td>0.1%</td><td>10%</td><td>37%</td></tr>
+                <tr><td>How well it is measured</td><td>1.7 to 3.0% per measurement</td><td>2.5 to 3.7% per measurement</td><td>the star: +15%, measured to 9%</td><td>not detected</td></tr>
+              </tbody>
+            </table></div></div>
+          </div>
+          <div class="pad">
+            <div><p class="plot-h">Prediction, not data · infrared at 12 micrometres, if the star were watched through a flare</p><div class="plot" id="ir-pred-6219"></div></div>
+            <ul class="legend"><li><i></i>An ordinary star, or dust around it</li><li><i class="dash"></i>A swarm that turns its panels, for panels at 730 °C, 330 °C and room temperature (27 °C)</li><li><i class="bandkey"></i>Hours of the step</li></ul>
+            <div class="story">
+              <div><p class="lbl-s">What the infrared would show</p><p>The same picture on a smaller scale. Steady before the flare. If a swarm turns its panels, 2 to 10% fainter at 12 micrometres for the five hours of the step, and back to usual within the hour. An ordinary afterglow adds far less here than its 0.02% in visible light, and dust warmed by the flare would glow more. <span class="tag tag-c">Worked out</span></p></div>
+              <div><p class="lbl-s">What would decide it</p><p>The same watch as for TIC 176980970: Webb at 8 to 12 micrometres from before a flare until after the step, where the drop would be 1 to 10%. <span class="tag tag-g">Guess</span> Out of reach here too: its flares came once in 90 days. <span class="tag tag-c">Worked out</span></p></div>
+              <div><p class="lbl-s">What would improve the case</p><p>More flares, measured as finely as Kepler did. The score is 6.0 where the bar is now 8.3, and scores that rest on a dozen flares move when more data arrive, so more flares would lift it or drop it. <span class="tag tag-c">Worked out</span> No telescope since Kepler has measured this star finely enough to show a step of 0.02%. <span class="tag tag-g">Guess</span> Kepler measured one colour only, so the colour of the extra light cannot be checked with what exists.</p></div>
+              <div><p class="lbl-s">Infrared outside a flare</p><p>It would say even less than for TIC 176980970. A swarm this thin would show in a short Webb measurement only if its panels were cooler than about 330 °C. <span class="tag tag-g">Guess</span> The star's 12-micrometre light is 15% above its kind, measured to 9% either way. If a finer measurement confirmed extra light, it could as well be dust.</p></div>
+            </div>
+          </div>
+          <figcaption>Real data from the Kepler telescope, except the last chart. Top chart: each point is the average of one hour over its 15 flares, from 8 hours before the peak to 12 hours after it. The flare itself is far above the scale, so it is drawn in a strip on top where the scale is squeezed: there each step up is ten times more. Its points come from 14 of the 15 flares, and the one at the peak is the average of the 29 minutes that hold it. In the first hour after the flare only 8 flares can be used. The hours before a flare are part of what the usual level is fitted to, so they should lie near zero. Second: the same flares in steps of 29 minutes, Kepler's own rhythm, with the uncertainty of each average and the flare drawn the same way. Third: empty, because the nearest infrared measurement to any of its flares is 27 days away. Last chart: a prediction, not data, built like the one for TIC 176980970 from the heat glow in the table. The table and the last chart assume a swarm equally thick in all directions, and take the step at 0.017%, the height the search fitted; hour by hour the light reads 0.02 to 0.03%. <span class="tag tag-c">Worked out</span></figcaption>
+        </figure>
+      </div>
+      <div class="note settle" id="settle">
+        <h4>What data would settle them, and who has it</h4>
+        <p>Two kinds of data count. Infrared light measured through a big flare would decide: a swarm that turns its panels dims in infrared for exactly as long as the extra visible light lasts <span class="tag tag-c">Worked out</span>, and we know of nothing ordinary that does. <span class="tag tag-g">Guess</span> More flares in visible light cannot decide, but they can firm the step up or wash it out.</p>
+        <dl class="kv rows">
+          <div><dt>Who has the data</dt><dd>Nobody has the deciding kind. NASA's WISE satellite measured the first star 1,302 times and the second 536 times in infrared between 2010 and 2024. <span class="tag tag-k">Known</span> Not one of those measurements falls inside the hours of a step, and a single one is several times too coarse. <span class="tag tag-c">Worked out</span> In visible light everything on record is public and already in our search: TESS for the first star, Kepler for the second, between 2009 and 2013.</dd></div>
+          <div><dt>Who can get it today</dt><dd>More flares: NASA's TESS recorded the first star until 2025, and its records are public. Its published plan, which runs to August 2027, does not point at the star again. <span class="tag tag-k">Known</span> A first answer takes 16 new big flares and a firm one 36: about three and six years of its data once it returns, and so far it has watched this star a third of the time. <span class="tag tag-c">Worked out</span> No telescope today measures the second star as finely as Kepler did. <span class="tag tag-g">Guess</span> Infrared through a flare: only the Webb telescope is sharp enough, and it needs days to answer an alert, so this is out of reach. <span class="tag tag-k">Known</span> In one short look Webb could measure the steady infrared glow outside flares. That only narrows things down: no glow would rule out cool panels, below about 430 °C for the first star, and a glow could as well be dust. <span class="tag tag-g">Guess</span> Webb's time is given out by the Space Telescope Science Institute through its calls for proposals. We have not applied.</dd></div>
+          <div><dt>Who could in future</dt><dd>ESA's PLATO telescope, due for launch in April 2027, will watch more than 200,000 stars in visible light for years without a break. <span class="tag tag-k">Known</span> Whether these two will be among them we have not checked. For infrared through a flare we have found no planned telescope that could do it, and we have not gone through the mission plans in full. <span class="tag tag-g">Guess</span></dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <div class="prose">
+      <h3>How the search was run: first a trial on one star</h3>
+      <p>We began with GJ 1243, a small red star that the Kepler telescope watched once a minute for 312 days. Our software found 1,799 flares. It took the biggest 5% and averaged the hours after the 61 of them that had no other big flare nearby. <span class="tag tag-c">Worked out</span></p>
+    </div>
+
+    <figure class="fig" id="fig-pilot">
+      <div class="fig-head"><h3 class="fig-title">What GJ 1243 really did after its big flares</h3></div>
+      <div class="pad">
+        <div><p class="plot-h">Extra brightness after the flare ended, average of 61 flares</p><div class="plot" id="pilot"></div></div>
+        <ul class="legend"><li><i class="k2"></i>Measured: the star's own afterglow</li><li><i class="k1 dash"></i>The same graph if a swarm blocking 0.1% had turned edge-on for 6 hours</li><li><i class="bandkey"></i>Noise level</li></ul>
+        <details class="nums"><summary>See the numbers</summary><div class="tablebox"><table id="pilot-table"></table></div></details>
+      </div>
+      <figcaption>Real data from the Kepler telescope. The grey band is the noise level, found by running the same recipe at 6,000 random moments with no flare. The dashed line is not data. It shows how the graph would look with a swarm. <span class="tag tag-c">Worked out</span></figcaption>
+    </figure>
+
+    <div class="prose">
+      <p><strong>No step.</strong> The star stays a little brighter for about 3 hours after a big flare, fading all the way, and bigger flares leave a stronger afterglow. Both are what an ordinary flare does. From 3 to 8 hours after the flare the star is back to normal, within the noise. <span class="tag tag-c">Worked out</span></p>
+      <p><strong>What the trial could have seen.</strong> We added fake steps to the real data to find out. A step of about 0.1% lasting 6 hours would have stood out. That is three times coarser than the 0.03% in the stacking simulation further up, because this star flickers from hour to hour all by itself. The rebuilt search described below is stricter, because a step must also pass its four extra checks: for this star it finds a 6-hour step again only from 0.2%. <span class="tag tag-c">Worked out</span></p>
+      <p><strong>Short steps hide under the afterglow.</strong> In this first trial a step lasting less than about 3 hours could not be told apart from the fading afterglow. So the test works best for swarms that stay turned for hours. Those are swarms far enough out that the gas cloud needs hours to arrive, or closer ones that wait longer than the cloud needs. Around a small red star, a flat panel stays at room temperature at about 0.09 of the Earth–Sun distance, and the cloud takes 1 to 9 hours to get there. Ten times closer, the panel would run at about 700 °C and the cloud would arrive within the hour. <span class="tag tag-c">Worked out</span></p>
+    </div>
+
+    <div class="prose">
+      <h3>Then 3,169 more stars</h3>
+      <p>Next we ran the test on stars from a published catalogue of flares seen by the TESS telescope: first the 518 stars with the most recorded flares, then 2,651 more with 5 to 19 recorded flares each. <span class="tag tag-k">Known</span> Fetching and working through all of them took about two and a half hours on a laptop. After the first pass we rebuilt the test to line every flare up on its peak and to model the natural fade. The numbers below are from the rebuilt version.</p>
+    </div>
+
+    <figure class="fig" id="fig-sample">
+      <div class="fig-head"><h3 class="fig-title">3,169 stars: afterglows everywhere, no confirmed step</h3></div>
+      <div class="pad">
+        <dl class="facts">
+          <div><dt>Stars with enough flares to test</dt><dd>1,723 of 3,169</dd></div>
+          <div><dt>Flares found</dt><dd>261,240</dd></div>
+          <div><dt>Big flares averaged</dt><dd>37,384</dd></div>
+          <div><dt>Steps confirmed</dt><dd>none</dd></div>
+        </dl>
+        <ul class="meters plain" aria-label="How many of 1,722 stars would have revealed a three-hour step of each size">
+          <li class="meters-h">Smallest step lasting 3 hours that the search finds again</li>
+          <li class="meter"><span class="q">0.05% or smaller</span><span class="val">119 stars</span><span class="track"><span class="fill" style="width:6.9%"></span></span></li>
+          <li class="meter"><span class="q">0.05% to 0.1%</span><span class="val">275 stars</span><span class="track"><span class="fill" style="width:16.0%"></span></span></li>
+          <li class="meter"><span class="q">0.1% to 0.2%</span><span class="val">438 stars</span><span class="track"><span class="fill" style="width:25.4%"></span></span></li>
+          <li class="meter"><span class="q">0.2% to 0.5%</span><span class="val">555 stars</span><span class="track"><span class="fill" style="width:32.2%"></span></span></li>
+          <li class="meter"><span class="q">0.5% to 1%</span><span class="val">200 stars</span><span class="track"><span class="fill" style="width:11.6%"></span></span></li>
+          <li class="meter"><span class="q">Not even at 1%</span><span class="val">135 stars</span><span class="track"><span class="fill" style="width:7.8%"></span></span></li>
+        </ul>
+      </div>
+      <figcaption>Real data from the TESS telescope. Each bar is that group's share of 1,722 stars: the 1,723 with enough flares, less one that the search itself flagged. The limits come from adding fake steps, lasting 3 hours from the flare's peak, to each star's real data and running the whole search again. <span class="tag tag-c">Worked out</span></figcaption>
+    </figure>
+
+    <div class="prose">
+      <p><strong>What the stars did.</strong> Almost every star behaved like GJ 1243. A typical star was 0.17% brighter between half an hour and 2 hours after the peak of a big flare, 0.08% brighter between 2 and 4 hours, 0.05% between 3 and 8 hours, and 0.01% between 8 and 12 hours. In 85% of the stars the afterglow was stronger after bigger flares. <span class="tag tag-c">Worked out</span></p>
+      <p><strong>The search.</strong> For each star we fitted the natural fade and asked whether a level step on top of it, the same after every flare, makes the fit better. 36 stars scored higher than noise without flares ever did. Each then had to pass four more checks that follow from the idea: the extra light must stay level, must not follow the star's rotation, must be the same after smaller and bigger flares, and must show up in both the earlier and the later half of the data. Two stars passed every check, and a third came close. That was the first version of the search; what became of it is told below. <span class="tag tag-c">Worked out</span></p>
+      <p><strong>What that search could see.</strong> We added fake steps to the real data to see which ones the search finds again. A step lasting 3 hours from the flare's peak would have been found at 0.2% or smaller in about half of the stars, and at 0.5% in four out of five. Steps lasting 6 hours do about as well. Shorter steps fare worse, because the flare itself is still bright: a step of 2 hours is found in about one star in five, and a step of 1.5 hours in none. And 3,169 stars are a tiny sample of the sky. <span class="tag tag-c">Worked out</span></p>
+      <p><strong>Since then.</strong> The remaining 10,341 stars of the catalogue, the ones with 1 to 4 recorded flares, added 448 testable stars and no new flagged star. A second flare catalogue then added 6,556 stars, 271 of them testable, and again no new flagged star. We then checked every star for false flares, by running the flare finder on its brightness record turned upside down: a real flare star gives flares and almost no dips. A fifth of the stars failed, mostly warmer stars in close pairs that eclipse each other, or with a fast regular swing. They are now left out, as are stars hotter than 6,500 K, because hot pulsating stars fooled the checks in the Kepler run. A third catalogue added a few more stars, and for 901 stars the months of data that the search had not used were added as well. One search now covers 2,678 TESS stars with all the data that exist for them, three in four of them red dwarfs. 1,999 are testable. We also ran the test on 3,420 flare stars that the Kepler telescope watched for four years. Kepler can find much smaller steps when they last 6 hours or more: a step of 0.05% would have been found again in about a third of its testable stars. It found no confirmed step either. Of four stars that passed its checks, two are hot pulsating stars and one shows an ordinary afterglow. The fourth sits right at the threshold and looks ordinary by eye. <span class="tag tag-c">Worked out</span></p>
+      <p><strong>How often ordinary flares fool the search.</strong> The bar had been set against noise without flares. But the hours after a flare are never without one: nearly every star has an afterglow. That is why we ran the simulated searches described at the start of this part: every star 400 times with an ordinary fading afterglow, its own noise and no step. Ordinary afterglows passed all five checks about once in each search of the TESS stars and one and a half times in each search of the Kepler stars. The four stars that the first version flagged are about as many as luck gives. <span class="tag tag-c">Worked out</span></p>
+      <p><strong>The search run again.</strong> We raised the bar to the score that such afterglows reach in 1 search of 20: 9.2 for TESS and 8.3 for Kepler. We also closed two gaps. The smaller and the bigger half of a star's flares must now show a step that ends at the same time, and a step that ends at half a turn of its star no longer counts. Run again on all 4,914 stars, the search flags none. Nine stars score above the bar, and each fails a check or has too few flares to be checked. One of them, TIC 404012623, shows a level 0.29% that ends five and a half hours after its flares, but it has 10 flares and we have not looked closer. The four stars flagged before score 7.7, 6.9, 6.0 and 5.3. <span class="tag tag-c">Worked out</span></p>
+      <p><strong>What that rules out.</strong> Fewer than 0.4 to 0.7% of the TESS stars we could test have a step of 0.2% lasting 3 to 10 hours, and fewer than 0.2 to 0.5% of the Kepler stars one of 0.1% lasting 4 to 10 hours. Shorter steps slip through: one of 2 hours is found in one star in twenty, one of an hour and a half in none. A swarm shows a step only if it passes in front of its star as we see it, and a belt does that for 1 to 13 observers in a hundred, so far more stars could carry one unseen. And these are huge swarms: a step of 0.1% means panels covering more than a hundred million square kilometres. <span class="tag tag-c">Worked out</span></p>
+    </div>
+
+    <div class="prose">
+      <h3>The other six stars that stood out, and what became of them</h3>
+      <p>Eight stars stood out in the first version of the search: seven passed every automatic check at some stage, and one more came near enough that we followed it too. Each got a second look by hand, with tests the search does not run by itself. The two that came close are shown above. Of the other six, four turned out to be something natural that we can name, and two lost their score when more data came in. <span class="tag tag-c">Worked out</span></p>
+      <dl class="facts">
+        <div><dt>Stood out</dt><dd>8 stars</dd></div>
+        <div><dt>Came close, within luck</dt><dd>2</dd></div>
+        <div><dt>Explained as natural</dt><dd>4</dd></div>
+        <div><dt>Fell away with more data</dt><dd>2</dd></div>
+      </dl>
+    </div>
+
+    <figure class="fig" id="fig-case-420">
+      <div class="fig-head"><h3 class="fig-title">TIC 420113351: a slide, not a step</h3><span class="verdict done">Explained · afterglow</span></div>
+      <div class="pad">
+        <div><p class="plot-h">Extra brightness in each hour after the flare, by size of flare</p><div class="plot" id="case-420"></div></div>
+        <ul class="legend"><li><i class="k1"></i>15 biggest flares</li><li><i class="k2"></i>58 middle flares</li><li><i class="k3"></i>62 smallest flares</li><li><i class="dash"></i>The step the search fitted</li></ul>
+        <div class="story">
+          <div><p class="lbl-s">What the search saw</p><p>Once all its data were added, this very active red dwarf scored 8.2: a step of 0.25% lasting five and a half hours after its biggest flares. It passed all four automatic checks.</p></div>
+          <div><p class="lbl-s">What the second look found</p><p>Hour by hour the light is not level. It slides from +0.67% to nothing in five hours and goes on below zero. And it follows flares of every size and grows with them: +0.04% after the smallest fifth of its flares, +0.27% after the biggest fifth.</p></div>
+          <div><p class="lbl-s">What it turned out to be</p><p>A strong, ordinary afterglow of very big flares. Light that grows with the flare is the first item on the idea's own list of things that would kill it. The automatic check for "level" compares only two halves of the step, which is why it let this one through.</p></div>
+        </div>
+      </div>
+      <figcaption>Real data from the TESS telescope. A step would follow the dashed line: flat, then gone. <span class="tag tag-c">Worked out</span></figcaption>
+    </figure>
+
+    <figure class="fig" id="fig-case-more">
+        <div class="fig-head"><h3 class="fig-title">TIC 270491761 and TIC 159510452: two stars that more data took away</h3><span class="verdict done">Fell away</span></div>
+        <div class="pad">
+          <div><p class="plot-h">Score in the first search and with more months of data</p><div class="plot" id="case-more"></div></div>
+          <ul class="legend"><li><i class="ringkey"></i>First search</li><li><i class="dotkey n"></i>With more data</li><li><i class="bandkey"></i>The bar a star must clear</li></ul>
+          <div class="pair">
+            <div><p class="plot-h">TIC 270491761, hour by hour after a flare</p><div class="plot" id="case-270"></div></div>
+            <div><p class="plot-h">TIC 159510452, hour by hour after a flare</p><div class="plot" id="case-159"></div></div>
+          </div>
+          <ul class="legend"><li><i class="k1"></i>Big flares of the first search</li><li><i class="k2"></i>Big flares in the new months</li><li><i class="k3"></i>Smaller flares</li></ul>
+          <div class="story">
+            <div><p class="lbl-s">What the search saw</p><p>TIC 270491761 passed every check with a step of 0.20% lasting three hours. TIC 159510452 came just short of the bar with a similar one.</p></div>
+            <div><p class="lbl-s">What the second look found</p><p>A real step should keep its score when more flares come in, and a chance one should lose it. Both lost it. With six more months of data the first fell below the bar; in the longer window it still scores high, but the earlier and later halves of its flares disagree. The second fell far below.</p></div>
+            <div><p class="lbl-s">What the hours show</p><p>The first star's flagged flares held about +0.15% for two hours and then nothing. Its new big flares do not repeat that; they are few and scatter by about 0.1% in each hour. The second star simply fades from the first hour on, in old and new flares alike: an afterglow.</p></div>
+          </div>
+          <details class="nums"><summary>See the numbers</summary><div class="tablebox"><table id="case-more-table"></table></div></details>
+        </div>
+        <figcaption>Real data from the TESS telescope. The third star in the top chart went the other way with more data, and then failed the second look shown above. Across all stars that got more data, one in six moved by more than two points. A score that rests on a dozen flares is not stable. <span class="tag tag-c">Worked out</span></figcaption>
+      </figure>
+
+    <div class="pair">
+      <figure class="fig" id="fig-case-kep">
+        <div class="fig-head"><h3 class="fig-title">KIC 7838383 and KIC 3626325: a swing, not a step</h3><span class="verdict done">Explained · pulsating stars</span></div>
+        <div class="pad">
+          <div><p class="plot-h">Brightness averaged around the listed flares</p><div class="plot" id="case-kep"></div></div>
+          <ul class="legend"><li><i class="k1"></i>KIC 7838383, 124 events</li><li><i class="k2"></i>KIC 3626325, 50 events</li><li><i class="bandkey"></i>The flare itself, left out</li></ul>
+          <div class="story one">
+            <div><p class="lbl-s">What the search saw</p><p>Two of the highest scores of the Kepler run, 9.0 and 8.1: steps of 0.24% and 0.29% lasting about six hours.</p></div>
+            <div><p class="lbl-s">What they turned out to be</p><p>Not flare stars at all. Both are about 7,080 K, far hotter than the stars that flare like this. The first swings smoothly by about 1% over half a day to a day, the mark of a pulsating star, and the second shows the same swing in its averaged curve. The listed "flares" sit on the crests, so the light is high for a few hours afterwards and then keeps falling well below normal.</p></div>
+          </div>
+        </div>
+        <figcaption>Real data from the Kepler telescope. Since this, stars hotter than 6,500 K are left out of every search: 54 Kepler stars and, later, 1,160 TESS stars. <span class="tag tag-c">Worked out</span></figcaption>
+      </figure>
+
+      <figure class="fig" id="fig-case-6290">
+        <div class="fig-head"><h3 class="fig-title">KIC 6290811: the bigger the flare, the more light</h3><span class="verdict done">Explained · afterglow</span></div>
+        <div class="pad">
+          <div><p class="plot-h">Extra light in the flagged hours, flares in five groups by energy</p><div class="plot" id="case-6290"></div></div>
+          <div class="story one">
+            <div><p class="lbl-s">What the search saw</p><p>A red dwarf with a faint step of 0.036% lasting seven and a half hours after its 32 biggest flares. Score 6.03, a hair above the bar of 6.0.</p></div>
+            <div><p class="lbl-s">What it turned out to be</p><p>An afterglow. A swarm's step would be the same after every flare that triggers it. Here the extra light grows steadily with the energy of the flare, and in every group it fades over about eight hours.</p></div>
+          </div>
+        </div>
+        <figcaption>Real data from the Kepler telescope, 116 flares. <span class="tag tag-c">Worked out</span></figcaption>
+      </figure>
+    </div>
+
+    <div class="prose">
+      <h3>The third sign across all eight stars</h3>
+      <p>The idea names three signs, and the search uses the first two. The third is a drop in the star's heat glow while the panels are turned. It has not been tested for any star. Infrared telescopes were not looking in the right hours, and the surveys that exist are too coarse for swarms this thin. The two stars that came close each carry their own account above.</p>
+      <p><strong>What exists.</strong> NEOWISE, called WISE in its first year, measured each of these eight stars 536 to 1,302 times between 2010 and 2024, on a few days twice a year. <span class="tag tag-k">Known</span> Of the 280 big flares the search used, 2 have a single measurement in the 8 hours after the peak: the one shown for TIC 176980970, and one for TIC 420113351, 1 hour 16 minutes after a flare, which reads within the ordinary scatter of the hours before it. One measurement is good to 1.5 to 4%. <span class="tag tag-c">Worked out</span></p>
+      <p><strong>The six stars that are explained or fell away.</strong> The infrared changes nothing for them. One, KIC 6290811, is far brighter at 12 and 22 micrometres than a red dwarf should be: warm material of its own, or a second source in the telescope's beam. <span class="tag tag-k">Known</span> We have not followed that up. Its extra light after flares grows with the flare, which is the natural reading it already has.</p>
     </div>
   </div>
 </section>
@@ -993,6 +1258,104 @@ a { color: inherit; text-decoration-color: var(--star); text-underline-offset: 3
   </div>
 </section>
 
+<!-- ================= IDEA 2: WHAT THE TEST FOUND ================= -->
+<section class="chapter found" id="tests-2">
+  <div class="wrap">
+    <header class="chapter-title">
+      <p class="eyebrow">Idea 2 · what the test found</p>
+      <h2>No lane at any of 2,025 planets</h2>
+      <p class="deck">Planets seen by the Kepler telescope, searched in three runs. Three stood out, and each is explained.</p>
+    </header>
+
+    <div class="prose">
+      <dl class="facts">
+        <div><dt>Planets searched</dt><dd>2,025</dd></div>
+        <div><dt>Scored above chance</dt><dd>3</dd></div>
+        <div><dt>Passed the checks</dt><dd>none</dd></div>
+        <div><dt>Left after a second look</dt><dd>none</dd></div>
+      </dl>
+      <p><strong>The search.</strong> For each planet we fitted the shape a clear lane would give: the star brighter for as long as the transit lasts, with a straight ramp before and after. A bump counts only if it stands above what the same fit gives at 59 other moments of the orbit, shows on both sides of the transit, and repeats from the earlier transits to the later ones. <span class="tag tag-c">Worked out</span></p>
+    </div>
+
+    <figure class="fig" id="fig-corr-sample">
+      <div class="fig-head"><h3 class="fig-title">2,025 planets in three runs: no lane</h3></div>
+      <div class="pad">
+        <dl class="facts">
+          <div><dt>Orbits longer than 100 days</dt><dd>695 planets</dd></div>
+          <div><dt>Orbits of 20 to 100 days</dt><dd>1,171 planets</dd></div>
+          <div><dt>Cool stars, orbits of 5 to 20 days</dt><dd>159 planets</dd></div>
+          <div><dt>Bumps that passed the checks</dt><dd>none</dd></div>
+        </dl>
+        <ul class="meters plain" aria-label="Share of planets for which a swarm at 0.3 of the planet's distance would have been found, by how much starlight it blocks and by run">
+          <li class="meters-h">A swarm at 0.3 of the planet's distance that blocks 0.1% of the starlight would have been found for</li>
+          <li class="meter"><span class="q">Orbits longer than 100 days</span><span class="val">45% of 669 planets</span><span class="track"><span class="fill" style="width:45%"></span></span></li>
+          <li class="meter"><span class="q">Orbits of 20 to 100 days</span><span class="val">84% of 1,136 planets</span><span class="track"><span class="fill" style="width:84%"></span></span></li>
+          <li class="meter"><span class="q">Cool stars, orbits of 5 to 20 days</span><span class="val">86% of 153 planets</span><span class="track"><span class="fill" style="width:86%"></span></span></li>
+          <li class="meters-h">The same swarm blocking 1% of the starlight</li>
+          <li class="meter"><span class="q">Orbits longer than 100 days</span><span class="val">98% of 669 planets</span><span class="track"><span class="fill" style="width:98%"></span></span></li>
+          <li class="meter"><span class="q">Orbits of 20 to 100 days</span><span class="val">99% of 1,136 planets</span><span class="track"><span class="fill" style="width:99%"></span></span></li>
+          <li class="meter"><span class="q">Cool stars, orbits of 5 to 20 days</span><span class="val">100% of 153 planets</span><span class="track"><span class="fill" style="width:100%"></span></span></li>
+        </ul>
+      </div>
+      <figcaption>Real data from the Kepler telescope. The limits come from the bump height and the noise measured at each planet. Planets with too few usable transits are not counted. A swarm farther out than about two thirds of the planet's distance cannot be tested: its ramps hide behind the transit. <span class="tag tag-c">Worked out</span></figcaption>
+    </figure>
+
+    <div class="prose">
+      <h3>First run: planets on long orbits</h3>
+      <p>We began with the 695 Kepler planets, confirmed or still awaiting confirmation, whose orbits take longer than 100 days, on 681 stars. They pass in front of their star 3 to 14 times in Kepler's four years. No planet shows a bump that passes the checks. Three scored above chance; each is taken apart below. <span class="tag tag-c">Worked out</span></p>
+      <p><strong>One caveat.</strong> The standard Kepler records have instrument drifts removed, which could flatten a bump. The bumps looked for here mostly last 2 to 4 days, and that processing treats changes faster than 21 days separately from slower ones, so most should survive. We also ran the search on the less processed records. They show no lane either, but they are too rough to count as a clean second test. <span class="tag tag-c">Worked out</span></p>
+      <h3>Second run: 1,171 planets on shorter orbits</h3>
+      <p>Planets with orbits of 20 to 100 days pass in front of their star 15 to 70 times in four years, so a much smaller bump can be seen and nearly all of them can be checked for repeats. No planet scores above chance. All of them taken together do not lean towards a bump either, which is how a lane too weak to show at any one planet would have given itself away. <span class="tag tag-c">Worked out</span></p>
+      <h3>Third run: 159 planets of small cool stars</h3>
+      <p>Around a small cool star a planet gets as much light as Earth does on an orbit of only 5 to 20 days. With these 159, all 610 Kepler planets that get between 0.2 and 5 times Earth's light have been tested, and none scores above chance. For transits this short, Kepler's half-hour sampling lets only swarms far inside the planet's orbit be tested well. <span class="tag tag-c">Worked out</span></p>
+    </div>
+
+    <div class="prose">
+      <h3>Three planets the search flagged, and what became of them</h3>
+      <p>In the first run three planets scored above anything chance produced. None of them passed the checks that follow from the idea: a lane must show on both sides of the transit and at every transit. We still looked at each one by eye to learn what had fooled the search. One was a fault in our own tool, and fixing it made the whole search better. <span class="tag tag-c">Worked out</span></p>
+    </div>
+
+    <figure class="fig" id="fig-case-3761">
+      <div class="fig-head"><h3 class="fig-title">K03761.01: the dip was three times longer than the catalogue said</h3><span class="verdict done">Explained · our own tool</span></div>
+      <div class="pad">
+        <div><p class="plot-h">How long the dip lasts, and how much of it the first run hid</p><div class="plot" id="case-3761"></div></div>
+        <div class="story">
+          <div><p class="lbl-s">What the search saw</p><p>A score of 32, more than four times the next highest, and a "bump" of 4.6%. It pointed down before the transit and up after it, so it failed the both-sides check at once.</p></div>
+          <div><p class="lbl-s">What the second look found</p><p>The search hides the transit and fits the light on either side of it. The catalogue lists this dip as 31 hours long. In the data it starts two days early and lasts about 108 hours, so most of it was left in view and the fit took the dip's own flanks for ramps.</p></div>
+          <div><p class="lbl-s">What we changed</p><p>The tool now measures each dip's real length and hides all of it. For 67 planets the hidden stretch grew. This planet's score fell from 32 to 0.6, and the 618 planets whose dips were listed correctly came out with exactly the same numbers as before.</p></div>
+        </div>
+      </div>
+      <figcaption>Real data from the Kepler telescope. Whatever makes this dip, it is not a planet's transit as listed. <span class="tag tag-c">Worked out</span></figcaption>
+    </figure>
+
+    <div class="pair">
+      <figure class="fig" id="fig-case-5896">
+        <div class="fig-head"><h3 class="fig-title">K05896.01: one transit carries it</h3><span class="verdict done">Explained · glitch</span></div>
+        <div class="pad">
+          <div><p class="plot-h">Height of the bump at each of its three transits</p><div class="plot" id="case-5896"></div></div>
+          <div class="story one">
+            <div><p class="lbl-s">What the search saw</p><p>A bump of 0.10% on both sides of the transit, score 7.3. Only three transits, too few to check that it repeats.</p></div>
+            <div><p class="lbl-s">What it turned out to be</p><p>A lane would be there at every transit. Here the first two transits are flat and the third has a burst of erratic points, jumping up and down by 0.2 to 0.4%, just before and inside the transit. It shows in the standard record and in the less processed one alike: a glitch in the record.</p></div>
+          </div>
+        </div>
+        <figcaption>Real data from the Kepler telescope. <span class="tag tag-c">Worked out</span></figcaption>
+      </figure>
+
+      <figure class="fig" id="fig-case-1192">
+        <div class="fig-head"><h3 class="fig-title">K01192.01: one transit, on a drifting record</h3><span class="verdict done">Explained · instrument drift</span></div>
+        <div class="pad">
+          <div><p class="plot-h">Height of the bump for each lane shape tried</p><div class="plot" id="case-1192"></div></div>
+          <div class="story one">
+            <div><p class="lbl-s">What the search saw</p><p>A bump of 0.06%, score 7.1, for one shape of lane only: a swarm at 0.15 of the planet's distance, measured at the single transit usable for that shape.</p></div>
+            <div><p class="lbl-s">What it turned out to be</p><p>At every other shape, where two transits could be used, there is no bump. And that one transit sits on a slow drift of 1% in the less processed record, which the standard processing removed almost wholly. What is left of the drift is the "bump".</p></div>
+          </div>
+        </div>
+        <figcaption>Real data from the Kepler telescope. The planet takes three and a half years to go round, so Kepler caught only two transits. <span class="tag tag-c">Worked out</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
 <!-- ================= IDEA 3 ================= -->
 <section class="chapter" id="cutoff">
   <div class="wrap">
@@ -1158,508 +1521,13 @@ a { color: inherit; text-decoration-color: var(--star); text-underline-offset: 3
   </div>
 </section>
 
-<!-- ================= IDEA 4 ================= -->
-<section class="chapter" id="radio">
-  <div class="wrap">
-    <header class="chapter-head">
-      <div class="chapter-title">
-        <p class="eyebrow">Idea 4 of 4 · the weakest survivor</p>
-        <h2>The radio glow that never switches off</h2>
-        <p class="deck">Metal moving through a magnetic field makes electricity. Close to a small red star, a swarm would be a generator.</p>
-      </div>
-    </header>
-
-    <div class="prose">
-      <p>Jupiter's moon Io does this. It ploughs through Jupiter's magnetic field, drives an electric current down to Jupiter's poles, and the poles light up with radio waves. <span class="tag tag-k">Known</span> Astronomers look for the same thing from planets that orbit close to small red stars. A planet sits at one point of its orbit, so its radio signal comes and goes as it circles.</p>
-      <p>Around a small red star, hot panels would have to sit so close that they are inside the star's magnetic field. <span class="tag tag-c">Worked out</span> A swarm of conducting panels would then drive current at every point of the orbit at once. The radio glow would never switch off, and it could be stronger than anything a planet small enough to hide there could make. <span class="tag tag-c">Worked out</span></p>
-    </div>
-
-    <figure class="fig" id="fig-radio">
-      <div class="fig-head">
-        <h3 class="fig-title">One planet blinks. A swarm stays on.</h3>
-        <div class="seg" role="group" aria-label="What orbits the star" data-seg>
-          <button type="button" id="radio-alone" data-v="alone" aria-pressed="false">Star alone</button>
-          <button type="button" id="radio-planet" data-v="planet" aria-pressed="false">One planet</button>
-          <button type="button" id="radio-swarm" data-v="swarm" aria-pressed="true">Swarm</button>
-        </div>
-      </div>
-      <div class="fig-body">
-        <div class="scene"><canvas role="img" aria-label="A small red star with its magnetic field drawn as loops. Whatever orbits inside the field drives electric current along the field lines to the star's poles, which then give off radio waves. In swarm mode a belt of small panels circles the star, the inner ones faster than the outer ones."></canvas></div>
-        <div class="side">
-          <div><p class="plot-h">Radio brightness of the star, seen from Earth</p><div class="plot" id="radio-strip"></div></div>
-          <p class="plot-h">Sketch · one orbit takes about a day this close to the star</p>
-        </div>
-      </div>
-      <p class="step" id="radio-step"></p>
-      <div class="ctl">
-        <button type="button" id="radio-play" data-play aria-pressed="true">Pause</button>
-        <button type="button" id="radio-restart" data-restart>Restart</button>
-        <input type="range" id="radio-scrub" data-scrub min="0" max="1000" value="0" aria-label="Move through the animation">
-      </div>
-      <figcaption>The faint loops are the star's magnetic field. The small squares are the swarm's panels, each on its own orbit round the star, the inner ones a little faster. Bright dashed lines carry electric current down to the star, and the arcs are radio waves leaving the poles. The graph is a sketch, not data.</figcaption>
-    </figure>
-
-    <div class="prose">
-      <p><strong>Where to look.</strong> The LOFAR radio telescope has detected 19 small red stars whose radio output does not follow how active the star is. Some of them are old and quiet. <span class="tag tag-k">Known</span> Those are the stars to check for a signal that keeps no orbital beat.</p>
-    </div>
-
-    <div class="pair">
-      <div class="note">
-        <h3>The catch that makes this the weakest idea</h3>
-        <p>The same effect works as a brake. It would drag thin conducting panels out of orbit within weeks to months. <span class="tag tag-c">Worked out</span></p>
-        <p>Builders would probably insulate their panels, and then there is no signal. The idea only survives if they use the push on purpose, to steer without fuel. <span class="tag tag-g">Guess</span></p>
-      </div>
-      <div class="note">
-        <h3>What would kill the idea</h3>
-        <p>The radio signal keeps time with a planet's orbit, or a planet big enough to cause it is found. An unseen small planet with a large magnetic field is the main natural look-alike.</p>
-      </div>
-    </div>
-
-    <div class="ask" id="radio-ask">
-      <div class="ask-head">
-        <div class="prose">
-          <h3>Three questions about this idea</h3>
-          <p>Is it really new, does the physics hold up, and would builders really do it? The numbers are our own judgement, not measurements. Each box says what its number rests on.</p>
-        </div>
-      <ul class="meters">
-        <li class="meters-h">How sure are we?</li>
-        <li class="meter"><span class="q"><a href="#radio-new">Is it really new?</a></span><span class="val">about 60% sure</span><span class="track"><span class="fill" style="width:60%"></span></span></li>
-        <li class="meter"><span class="q"><a href="#radio-physics">Does the physics hold up?</a></span><span class="val">about 50% sure</span><span class="track"><span class="fill" style="width:50%"></span></span></li>
-        <li class="meter"><span class="q"><a href="#radio-builders">Would builders really do it?</a></span><span class="val">15% · guess</span><span class="track"><span class="fill soft" style="width:15%"></span></span></li>
-      </ul>
-      </div>
-    <div class="basis">
-      <div class="note" id="radio-new">
-        <div class="basis-head"><h3>Is it really new?</h3><span class="sure">about 60% sure it is new</span></div>
-        <div class="cols">
-          <div>
-            <p class="sub">Existed already</p>
-            <ul>
-              <li>The effect itself, between natural bodies. Io lights up Jupiter&#39;s poles, and planets close to small red stars are expected to do the same to their stars. (<a href="https://arxiv.org/abs/1801.01324" target="_blank" rel="noopener">Turnpenney and others 2018</a>) Radio surveys look for it. (<a href="https://web3.arxiv.org/pdf/2110.03713" target="_blank" rel="noopener">Callingham and others 2021</a>)</li>
-              <li>Machines that draw on a star&#39;s wind or spin: a satellite that takes power from the solar wind (<a href="https://www.cambridge.org/core/journals/international-journal-of-astrobiology/article/abs/solar-wind-power-satellite-as-an-alternative-to-a-traditional-dyson-sphere-and-its-implications-for-remote-detection/DF6FBB8CDCA6C74B31EEF900494497DA" target="_blank" rel="noopener">Harrop and Schulze-Makuch 2010</a>), and structures that draw off a star&#39;s spin (<a href="https://arxiv.org/abs/2607.07781" target="_blank" rel="noopener">Torlakcik 2026</a>). Their proposed signs are a disturbed wind and a star that turns too slowly.</li>
-            </ul>
-          </div>
-          <div>
-            <p class="sub">New here</p>
-            <ul>
-              <li>The swarm as the body that drives the glow. Conductors spread round the whole orbit keep the star&#39;s poles lit all the time, with no orbital beat.</li>
-              <li>A strength test: more radio power than any planet small enough to have escaped notice could drive.</li>
-            </ul>
-          </div>
-        </div>
-        <p class="why"><strong>Why not 100%.</strong> Five differently worded searches, the fewest of the four, found no swarm that drives radio waves from its star.</p>
-      </div>
-      <div class="note" id="radio-physics">
-        <div class="basis-head"><h3>Does the physics hold up?</h3><span class="sure">about 50% sure</span></div>
-        <p class="lead">The effect is real. Whether a swarm produces it strongly enough has not been calculated, by us or in any paper we found. That is why this is the weakest idea.</p>
-        <div class="cols">
-          <div>
-            <p class="sub">On solid ground</p>
-            <ul>
-              <li>A conductor moving through a magnetic field drives a current. Io does it at Jupiter, and the radio waves are observed. <span class="tag tag-k">Known</span></li>
-              <li>Hot panels around a small red star sit inside its magnetic field: at 730 °C they orbit at about 7 times the star&#39;s radius. <span class="tag tag-c">Worked out</span></li>
-              <li>The power is there: 30 to 360 watts flow through each square metre at 10 star radii. <span class="tag tag-c">Worked out</span></li>
-            </ul>
-          </div>
-          <div>
-            <p class="sub">Where the doubt is</p>
-            <ul>
-              <li>Whether many separate thin panels act together like one large body. A planet is a single obstacle. Nobody has worked out what a cloud of small conductors does, and our figures simply assume that 3 to 100% of the ideal is reached. <span class="tag tag-g">Guess</span></li>
-              <li>How much comes out as radio waves. For planets the standard model predicts only a faint signal. (<a href="https://arxiv.org/abs/2508.20891" target="_blank" rel="noopener">Peña-Moñino and Pérez-Torres 2025</a>) <span class="tag tag-k">Known</span></li>
-              <li>The same force is a brake. It would drag thin conducting panels out of orbit within weeks to months. <span class="tag tag-c">Worked out</span></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-      <div class="note" id="radio-builders">
-        <div class="basis-head"><h3>Would builders really do it?</h3><span class="sure">15% · a guess</span></div>
-        <p class="lead">The glow is a by-product, and an unwelcome one: the force that makes it also brakes the panels. Builders would have it only if they let the current flow on purpose.</p>
-        <div class="cols">
-          <div>
-            <p class="sub">What speaks for it</p>
-            <ul>
-              <li>People have designed machines for exactly this force. A long wire that moves through Earth's magnetic field carries a current and feels a force. NASA prepared a test in which 5 kilometres of bare wire were to brake a spent rocket stage with a drag of about 0.4 newtons and so bring it down. <span class="tag tag-k">Known</span> (<a href="https://ntrs.nasa.gov/citations/19980237460" target="_blank" rel="noopener">Johnson and Ballance 1998</a>)</li>
-              <li>A swarm this close to its star has to hold its orbits against the star's wind and light. A push that burns no fuel is worth having. <span class="tag tag-g">Guess</span></li>
-              <li>A solar panel conducts unless it is insulated on purpose. <span class="tag tag-g">Guess</span></li>
-            </ul>
-          </div>
-          <div>
-            <p class="sub">What speaks against it</p>
-            <ul>
-              <li>Left to itself the force drags thin conducting panels out of orbit within weeks to months. <span class="tag tag-c">Worked out</span> The cheap cure is to insulate them, and then there is no current and no glow.</li>
-              <li>To sit inside a red dwarf's magnetic field is to sit within a few star radii, at several hundred degrees, in the worst of its flares. Builders may simply stay further out. <span class="tag tag-g">Guess</span></li>
-              <li>Steering by this force means switching the current on and off as needed. A glow that never switches off assumes it is on most of the time. <span class="tag tag-g">Guess</span></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= GRAVEYARD ================= -->
-<section class="chapter" id="graveyard">
+<!-- ================= IDEA 3: WHAT THE TEST FOUND ================= -->
+<section class="chapter found" id="tests-3">
   <div class="wrap">
     <header class="chapter-title">
-      <p class="eyebrow">The other 57</p>
-      <h2>The ideas that did not make it</h2>
-      <p class="deck">Most ideas die. That is the method working.</p>
-    </header>
-    <div class="prose">
-      <div class="units" id="units" role="img" aria-label="61 small squares, one per idea. Four are highlighted: the survivors."></div>
-      <p>Each tile is one idea. Tap it to see what it was and what killed it.</p>
-    </div>
-    <div id="wall"></div>
-  </div>
-</section>
-
-<!-- ================= TESTS ================= -->
-<section class="chapter" id="tests">
-  <div class="wrap">
-    <header class="chapter-title">
-      <p class="eyebrow">Tests · idea 1</p>
-      <h2>Testing idea 1 on real data</h2>
-      <p class="deck">The flare reflex is the idea we tested first, with public telescope data.</p>
-    </header>
-
-    <div class="prose">
-      <h3>First trial on one star</h3>
-      <p>We began with GJ 1243, a small red star that the Kepler telescope watched once a minute for 312 days. Our software found 1,799 flares. It took the biggest 5% and averaged the hours after the 61 of them that had no other big flare nearby. <span class="tag tag-c">Worked out</span></p>
-    </div>
-
-    <figure class="fig" id="fig-pilot">
-      <div class="fig-head"><h3 class="fig-title">What GJ 1243 really did after its big flares</h3></div>
-      <div class="pad">
-        <div><p class="plot-h">Extra brightness after the flare ended, average of 61 flares</p><div class="plot" id="pilot"></div></div>
-        <ul class="legend"><li><i class="k2"></i>Measured: the star's own afterglow</li><li><i class="k1 dash"></i>The same graph if a swarm blocking 0.1% had turned edge-on for 6 hours</li><li><i class="bandkey"></i>Noise level</li></ul>
-        <details class="nums"><summary>See the numbers</summary><div class="tablebox"><table id="pilot-table"></table></div></details>
-      </div>
-      <figcaption>Real data from the Kepler telescope. The grey band is the noise level, found by running the same recipe at 6,000 random moments with no flare. The dashed line is not data. It shows how the graph would look with a swarm. <span class="tag tag-c">Worked out</span></figcaption>
-    </figure>
-
-    <div class="prose">
-      <p><strong>No step.</strong> The star stays a little brighter for about 3 hours after a big flare, fading all the way, and bigger flares leave a stronger afterglow. Both are what an ordinary flare does. From 3 to 8 hours after the flare the star is back to normal, within the noise. <span class="tag tag-c">Worked out</span></p>
-      <p><strong>What the trial could have seen.</strong> We added fake steps to the real data to find out. A step of about 0.1% lasting 6 hours would have stood out. That is three times coarser than the 0.03% in the simulation in chapter 1, because this star flickers from hour to hour all by itself. The rebuilt search described below is stricter, because a step must also pass its four extra checks: for this star it finds a 6-hour step again only from 0.2%. <span class="tag tag-c">Worked out</span></p>
-      <p><strong>Short steps hide under the afterglow.</strong> In this first trial a step lasting less than about 3 hours could not be told apart from the fading afterglow. So the test works best for swarms that stay turned for hours. Those are swarms far enough out that the gas cloud needs hours to arrive, or closer ones that wait longer than the cloud needs. Around a small red star, a flat panel stays at room temperature at about 0.09 of the Earth–Sun distance, and the cloud takes 1 to 9 hours to get there. Ten times closer, the panel would run at about 700 °C and the cloud would arrive within the hour. <span class="tag tag-c">Worked out</span></p>
-    </div>
-
-    <div class="prose">
-      <h3>Then 3,169 more stars</h3>
-      <p>Next we ran the test on stars from a published catalogue of flares seen by the TESS telescope: first the 518 stars with the most recorded flares, then 2,651 more with 5 to 19 recorded flares each. <span class="tag tag-k">Known</span> Fetching and working through all of them took about two and a half hours on a laptop. After the first pass we rebuilt the test to line every flare up on its peak and to model the natural fade. The numbers below are from the rebuilt version.</p>
-    </div>
-
-    <figure class="fig" id="fig-sample">
-      <div class="fig-head"><h3 class="fig-title">3,169 stars: afterglows everywhere, no confirmed step</h3></div>
-      <div class="pad">
-        <dl class="facts">
-          <div><dt>Stars with enough flares to test</dt><dd>1,723 of 3,169</dd></div>
-          <div><dt>Flares found</dt><dd>261,240</dd></div>
-          <div><dt>Big flares averaged</dt><dd>37,384</dd></div>
-          <div><dt>Steps confirmed</dt><dd>none · 2 stars not settled</dd></div>
-        </dl>
-        <ul class="meters plain" aria-label="How many of 1,722 stars would have revealed a three-hour step of each size">
-          <li class="meters-h">Smallest step lasting 3 hours that the search finds again</li>
-          <li class="meter"><span class="q">0.05% or smaller</span><span class="val">119 stars</span><span class="track"><span class="fill" style="width:6.9%"></span></span></li>
-          <li class="meter"><span class="q">0.05% to 0.1%</span><span class="val">275 stars</span><span class="track"><span class="fill" style="width:16.0%"></span></span></li>
-          <li class="meter"><span class="q">0.1% to 0.2%</span><span class="val">438 stars</span><span class="track"><span class="fill" style="width:25.4%"></span></span></li>
-          <li class="meter"><span class="q">0.2% to 0.5%</span><span class="val">555 stars</span><span class="track"><span class="fill" style="width:32.2%"></span></span></li>
-          <li class="meter"><span class="q">0.5% to 1%</span><span class="val">200 stars</span><span class="track"><span class="fill" style="width:11.6%"></span></span></li>
-          <li class="meter"><span class="q">Not even at 1%</span><span class="val">135 stars</span><span class="track"><span class="fill" style="width:7.8%"></span></span></li>
-        </ul>
-      </div>
-      <figcaption>Real data from the TESS telescope. Each bar is that group's share of 1,722 stars: the 1,723 with enough flares, less one that the search itself flagged. The limits come from adding fake steps, lasting 3 hours from the flare's peak, to each star's real data and running the whole search again. <span class="tag tag-c">Worked out</span></figcaption>
-    </figure>
-
-    <div class="prose">
-      <p><strong>What the stars did.</strong> Almost every star behaved like GJ 1243. A typical star was 0.17% brighter between half an hour and 2 hours after the peak of a big flare, 0.08% brighter between 2 and 4 hours, 0.05% between 3 and 8 hours, and 0.01% between 8 and 12 hours. In 85% of the stars the afterglow was stronger after bigger flares. <span class="tag tag-c">Worked out</span></p>
-      <p><strong>The search.</strong> For each star we fitted the natural fade and asked whether a level step on top of it, the same after every flare, makes the fit better. 36 stars scored higher than chance ever did. Each then had to pass four more checks that follow from the idea: the extra light must stay level, must not follow the star's rotation, must be the same after smaller and bigger flares, and must show up in both the earlier and the later half of the data. Two stars passed every check, and a third came close. <span class="tag tag-c">Worked out</span></p>
-      <p><strong>What the search rules out.</strong> We added fake steps to the real data to see which ones the search finds again. A step lasting 3 hours from the flare's peak would have been found at 0.2% or smaller in about half of the stars, and at 0.5% in four out of five. Steps lasting 6 hours do about as well. Shorter steps fare worse, because the flare itself is still bright: a step of 2 hours is found in about one star in five, and a step of 1.5 hours in none. And 3,169 stars are a tiny sample of the sky. <span class="tag tag-c">Worked out</span></p>
-      <p><strong>Since then.</strong> The remaining 10,341 stars of the catalogue, the ones with 1 to 4 recorded flares, added 448 testable stars and no new flagged star. A second flare catalogue then added 6,556 stars, 271 of them testable, and again no new flagged star. We then checked every star for false flares, by running the flare finder on its brightness record turned upside down: a real flare star gives flares and almost no dips. A fifth of the stars failed, mostly warmer stars in close pairs that eclipse each other, or with a fast regular swing. They are now left out, as are stars hotter than 6,500 K, because hot pulsating stars fooled the checks in the Kepler run. A third catalogue added a few more stars, and for 901 stars the months of data that the search had not used were added as well. One search now covers 2,678 TESS stars with all the data that exist for them, three in four of them red dwarfs. 1,999 are testable. We also ran the test on 3,420 flare stars that the Kepler telescope watched for four years. Kepler can find much smaller steps when they last 6 hours or more: a step of 0.05% would have been found again in about a third of its testable stars. It found no confirmed step either. Of four stars that passed its checks, two are hot pulsating stars and one shows an ordinary afterglow. The fourth sits right at the threshold and looks ordinary by eye. <span class="tag tag-c">Worked out</span></p>
-    </div>
-
-    <div class="prose">
-      <h3>Eight stars the search flagged, and what became of them</h3>
-      <p>Seven stars passed every automatic check at some stage, and one more came close enough that we followed it too. Each got a second look by hand, with tests the search does not run by itself. Four turned out to be something natural that we can name. Two lost their score when more data came in. Two are still open, and neither is evidence of a swarm. They come first below. <span class="tag tag-c">Worked out</span></p>
-      <dl class="facts">
-        <div><dt>Flagged or nearly</dt><dd>8 stars</dd></div>
-        <div><dt>Still open</dt><dd>2</dd></div>
-        <div><dt>Explained as natural</dt><dd>4</dd></div>
-        <div><dt>Fell away with more data</dt><dd>2</dd></div>
-      </dl>
-    </div>
-
-    <figure class="fig" id="fig-case-176">
-      <div class="fig-head"><h3 class="fig-title">TIC 176980970: level for four hours after its biggest flares, then gone</h3><span class="verdict open">Still open</span></div>
-      <div class="pad">
-        <div><p class="plot-h">Extra brightness in each hour before and after the flare, by size of flare</p><div class="plot" id="case-176"></div></div>
-        <ul class="legend"><li><i class="k1"></i>14 biggest flares</li><li><i class="k2"></i>17 middle flares</li><li><i class="k3"></i>25 smallest flares</li><li><i class="bandkey"></i>Noise of one hour's average, roughly</li></ul>
-        <div class="story">
-          <div><p class="lbl-s">What the search saw</p><p>A faint red dwarf that stays 0.13% brighter until seven and a half hours after its biggest flares, then drops back. Score 7.9, where chance alone never got past 6.2.</p></div>
-          <div><p class="lbl-s">What the second look found</p><p>The extra light is level from hour 3 to hour 7 and gone by hour 8, which is the shape the idea asks for. After the 42 smaller flares there is nothing: −0.01% where a step that follows every flare would have left +0.11%.</p></div>
-          <div><p class="lbl-s">Where it stands</p><p>Not settled. An ordinary afterglow shrinks with the flare, and a reflex could ignore flares below a danger level, so both readings predict what we see. The extra light is ordinary in size and rests on 14 noisy flares. More big flares from this star would firm the step up or wash it out; none that our tool can read exist yet.</p></div>
-        </div>
-      </div>
-      <div class="pad">
-        <div><p class="plot-h">We tried the star's own turn · extra light 5.25 to 7.5 hours after each of the 14 biggest flares</p><div class="plot" id="turn-176"></div></div>
-        <ul class="legend"><li><i class="dotkey"></i>One of the 14 biggest flares, with its uncertainty</li><li><i class="bandkey" style="background: var(--s1); opacity: 0.3"></i>Average of a group of flares, give or take its uncertainty</li><li><i></i>What a step of the same length after every flare gives</li><li><i class="dash" style="width: 26px"></i>What a bright patch on the spotted side gives</li></ul>
-        <details class="nums"><summary>See the numbers</summary><div class="tablebox"><table id="turn-table"></table></div></details>
-        <div class="story">
-          <div><p class="lbl-s">An explanation we tried: the star's own turn</p><p>The extra light ends 7.5 hours after a flare, and the star turns once in 14.7 hours, so half a turn takes 7.4. A bright patch left by the flare would be carried out of sight by the turn, with no swarm needed.</p></div>
-          <div><p class="lbl-s">What the check found</p><p>The big flares come at different points of the turn, spread over six hours of it. A patch on the star's spotted side would then stay in view for anything from 1 to 7 hours. For eight flares it would be gone before the last two hours of the step, and those hours still show +0.17% ± 0.06%. <span class="tag tag-c">Worked out</span></p></div>
-          <div><p class="lbl-s">Where that leaves it</p><p>A patch that turns out of sight with the star does not fit: the light lasts the same time wherever in its turn the star was. That is no proof with only 14 flares, and luck is still in play.</p></div>
-        </div>
-      </div>
-      <div class="pad">
-        <div><p class="plot-h">Visible light · the same 14 biggest flares in half-hour steps</p><div class="plot" id="ir-vis"></div></div>
-        <div><p class="plot-h">Infrared · every measurement in these hours, after the flare of 4 February 2023</p><div class="plot" id="ir-heat"></div></div>
-        <ul class="legend"><li><i class="k1"></i>Visible light</li><li><i class="dotkey two"></i>Infrared, 3.4 micrometres</li><li><i class="dotkey three"></i>Infrared, 4.6 micrometres</li><li><i class="dash"></i>Largest drop a swarm behind the step could cause at 4.6 micrometres</li><li><i class="bandkey"></i>Hours of the step</li><li><i class="tick"></i>An infrared measurement was taken</li></ul>
-        <details class="nums"><summary>See the numbers</summary><div class="tablebox"><table id="ir-table"></table></div></details>
-        <div class="story">
-          <div><p class="lbl-s">The heat-glow check</p><p>The idea's third sign is a drop in the star's heat glow while the panels are turned. It is untested. Of the star's 14 big flares, one has an infrared measurement in the hours after it, and it came 7 hours 52 minutes after the peak, about 20 minutes after the extra light ends. One measurement is good to 1.5 to 1.8%, where a swarm behind the step could lower the light by 1.2% at most. <span class="tag tag-c">Worked out</span></p></div>
-          <div><p class="lbl-s">The steady heat glow</p><p>A swarm would glow all the time, flare or no flare. Against 546 red dwarfs of the same colour and true brightness, the star is 3% brighter at 12 micrometres, where the spread is 4.5%: ordinary. That makes panels near room temperature unlikely and leaves hotter ones open, as the table shows. <span class="tag tag-c">Worked out</span></p></div>
-        </div>
-        <div class="sheet"><div class="tablebox"><table>
-          <thead><tr><th>A swarm that blocks 0.15% would add</th><th>at 3.4 µm</th><th>at 4.6 µm</th><th>at 12 µm</th><th>at 22 µm</th></tr></thead>
-          <tbody>
-            <tr><td>panels at 730 °C</td><td>0.7%</td><td>1.2%</td><td>3%</td><td>4%</td></tr>
-            <tr><td>panels at 330 °C</td><td>0.3%</td><td>1.2%</td><td>9%</td><td>15%</td></tr>
-            <tr><td>panels at room temperature</td><td>0</td><td>0.1%</td><td>17%</td><td>59%</td></tr>
-            <tr><td>How well it is measured</td><td>1.7% per measurement</td><td>1.8% per measurement</td><td>the star: +3%, spread among its kind 4.5%</td><td>not detected</td></tr>
-          </tbody>
-        </table></div></div>
-      </div>
-      <div class="pad">
-        <div><p class="plot-h">Prediction, not data · infrared at 12 micrometres, if the star were watched through a big flare</p><div class="plot" id="ir-pred"></div></div>
-        <ul class="legend"><li><i></i>An ordinary star, or dust around it</li><li><i class="dash"></i>A swarm that turns its panels, for panels at 730 °C, 330 °C and room temperature (27 °C)</li><li><i class="bandkey"></i>Hours of the step</li></ul>
-        <div class="story">
-          <div><p class="lbl-s">What the infrared would show</p><p>Before the flare every reading says the same: steady. Panels that turn away stop taking the star's light, so they stop giving it back as heat, within seconds. At 12 micrometres the star would be 3 to 17% fainter for the seven and a half hours of the step and back to usual when the extra light ends. An ordinary afterglow is hotter than the star, so here it adds far less than its 0.13% in visible light. Dust warmed by the flare would glow more, not less. <span class="tag tag-c">Worked out</span></p></div>
-          <div><p class="lbl-s">What would decide it</p><p>The star's light at 8 to 12 micrometres, measured every few minutes from hours before a big flare until hours after the step, with the flare recorded in visible light at the same time. A drop of 2 to 17% that begins with the flare and ends with the extra light is what the idea predicts, and we know of nothing ordinary that does that. <span class="tag tag-g">Guess</span> No drop would end the idea for this star, unless the swarm is a flat belt seen edge-on: one like the belt in the first animation would drop about 30 times less.<span class="tag tag-c">Worked out</span> Only the Webb telescope could do this today. <span class="tag tag-g">Guess</span> For this star it is out of reach: its big flares come once in 45 to 65 days, and Webb's fastest answer to an alert is counted in days. <span class="tag tag-k">Known</span></p></div>
-          <div><p class="lbl-s">What would improve the case</p><p>More big flares in visible light. The idea says the step is the same after every big flare, however big; an afterglow grows with the flare. Telling the two apart takes about 50 big flares, and there are 14. At one in 45 to 65 days of watching, the rest would take TESS four and a half to six and a half more years on this star, and its plan does not return to the star before August 2027. <span class="tag tag-c">Worked out</span> The colour of the extra light is a second check: light let through by turned panels has the star's own colour, an afterglow is bluer. TESS measures one colour only. By our estimate a space telescope with a 30-centimetre mirror, watching this one star in red and in blue, could tell the two apart. None exists. <span class="tag tag-c">Worked out</span></p></div>
-          <div><p class="lbl-s">Infrared outside a flare</p><p>It can only narrow things down. One short Webb measurement at 5 to 21 micrometres, with no flare needed, would rule out panels cooler than roughly 430 °C if it found no extra light. Hotter panels add too little to tell from the star's own light, and extra light could as well be dust. A spectrum compares the star with its own light at shorter wavelengths, which is firmer than our comparison with 546 other stars, but it rests on how well a red dwarf's own light is known there, a few percent. <span class="tag tag-g">Guess</span> It would also say how deep a drop to look for. Time on Webb is given out by the Space Telescope Science Institute through its calls for proposals. Nothing has been drafted.</p></div>
-        </div>
-      </div>
-      <figcaption>Real data, except the last chart. Top chart: the TESS telescope, each point the average of one hour over all flares of that size, from 8 hours before the peak to 12 hours after it. The flare itself is far above the scale, so it is drawn in a strip on top where the scale is squeezed: there each step up is ten times more. The point at the peak is the average of the ten minutes around it. The hours before a flare are part of what the star's usual level is fitted to, so they should lie near zero, and how near shows how steady the comparison is. Second: each of the 14 biggest flares on its own, in the last two and a quarter hours of the step. Left to right is how long a bright patch on the star's spotted side would have stayed in view after that flare, worked out from where in its turn the star was; the turn shows as a steady swing of 3% in the star's light, once every 14.7 hours. One flare is good to ±0.16%, as much as the step itself, so no single flare tells anything and the averages carry the check. Three flares came while the spotted side faced away from us; they are drawn apart, on the right. Third: the same 14 biggest flares in half-hour steps, with the uncertainty of each average and the flare drawn the same way. Fourth: the NEOWISE infrared survey, against the middle of its 47 measurements of those days, each with its own error bar. This one flare alone is too noisy to show a step of 0.13 to 0.15%: its half-hour averages scatter by about 0.3%. The low point at 11 hours shows in one wavelength only. A newer survey telescope, SPHEREx, has photographed the star every few days since May 2025. In the 155 days that TESS watched alongside, the star had one big flare; SPHEREx's images lie 5 to 15 hours before its peak and none in the day after. Last chart: a prediction, not data. Each drop is as deep as the heat glow in the table at 12 micrometres, which panels that have turned away stop giving. The flare's own infrared light, which would come on top of every line in its first hour or so, is left out. The table and the last chart assume a swarm equally thick in all directions, and take the step at 0.15%, its level in its last hours; over all its hours it averages 0.13%. <span class="tag tag-c">Worked out</span></figcaption>
-    </figure>
-
-    <figure class="fig" id="fig-case-6219">
-      <div class="fig-head"><h3 class="fig-title">KIC 6219880: right at the bar, nothing to test it with</h3><span class="verdict open">Still open</span></div>
-      <div class="pad">
-        <div><p class="plot-h">Extra brightness in each hour before and after a flare, average of its 15 flares</p><div class="plot" id="case-6219"></div></div>
-        <ul class="legend"><li><i class="k1"></i>All 15 flares</li><li><i class="bandkey"></i>Noise of one hour's average, roughly</li></ul>
-        <div class="story">
-          <div><p class="lbl-s">What the search saw</p><p>A star about as hot as the Sun that stays 0.02 to 0.03% brighter for five hours after a flare and is back to normal within the hour. Score 6.1, where the bar is 6.0.</p></div>
-          <div><p class="lbl-s">What the second look found</p><p>Both halves of its flares show the extra light, by size and by date. But all 15 of its listed flares went into the search, so no smaller ones are left to test it with. By eye the flares are ordinary: a sharp rise and a decay within one to four hours.</p></div>
-          <div><p class="lbl-s">Where it stands</p><p>Not settled, and probably chance. The averaged curve does look like a small step, which is why the star stays on the list. A score this close to the bar, on 15 flares, is also what chance produces now and then, and nothing in the data can tell the two apart.</p></div>
-        </div>
-      </div>
-      <div class="pad">
-        <div><p class="plot-h">Visible light · the same 15 flares in half-hour steps</p><div class="plot" id="ir-vis-6219"></div></div>
-        <div><p class="plot-h">Infrared · every measurement in these hours: there is none</p><div class="plot" id="ir-heat-6219"></div></div>
-        <ul class="legend"><li><i class="k1"></i>Visible light</li><li><i class="dash"></i>Largest drop a swarm behind the step could cause at 4.6 micrometres</li><li><i class="bandkey"></i>Hours of the step</li></ul>
-        <details class="nums"><summary>See the numbers</summary><div class="tablebox"><table id="ir-table-6219"></table></div></details>
-        <div class="story">
-          <div><p class="lbl-s">The heat-glow check</p><p>Untested, and it cannot be tested. No infrared telescope measured the star within 27 days of any of its 15 flares: the one survey of those years looked at it in May and October 2010 and not again until 2014. A swarm behind a step this small could lower the light by 0.6% at most, and one measurement of this star is good to 2 to 4%. <span class="tag tag-c">Worked out</span></p></div>
-          <div><p class="lbl-s">The steady heat glow</p><p>At 12 micrometres the star is 15% brighter than stars of its temperature usually are, measured to 9% either way: nothing to speak of. A swarm behind the step would add 2 to 10% there, as the table shows, so this says nothing. <span class="tag tag-c">Worked out</span></p></div>
-        </div>
-        <div class="sheet"><div class="tablebox"><table>
-          <thead><tr><th>A swarm that blocks 0.017% would add</th><th>at 3.4 µm</th><th>at 4.6 µm</th><th>at 12 µm</th><th>at 22 µm</th></tr></thead>
-          <tbody>
-            <tr><td>panels at 730 °C</td><td>0.3%</td><td>0.6%</td><td>2%</td><td>2.5%</td></tr>
-            <tr><td>panels at 330 °C</td><td>0.1%</td><td>0.6%</td><td>5.5%</td><td>9%</td></tr>
-            <tr><td>panels at room temperature</td><td>0</td><td>0.1%</td><td>10%</td><td>37%</td></tr>
-            <tr><td>How well it is measured</td><td>1.7 to 3.0% per measurement</td><td>2.5 to 3.7% per measurement</td><td>the star: +15%, measured to 9%</td><td>not detected</td></tr>
-          </tbody>
-        </table></div></div>
-      </div>
-      <div class="pad">
-        <div><p class="plot-h">Prediction, not data · infrared at 12 micrometres, if the star were watched through a flare</p><div class="plot" id="ir-pred-6219"></div></div>
-        <ul class="legend"><li><i></i>An ordinary star, or dust around it</li><li><i class="dash"></i>A swarm that turns its panels, for panels at 730 °C, 330 °C and room temperature (27 °C)</li><li><i class="bandkey"></i>Hours of the step</li></ul>
-        <div class="story">
-          <div><p class="lbl-s">What the infrared would show</p><p>The same picture on a smaller scale. Steady before the flare. If a swarm turns its panels, 2 to 10% fainter at 12 micrometres for the five hours of the step, and back to usual within the hour. An ordinary afterglow adds far less here than its 0.02% in visible light, and dust warmed by the flare would glow more. <span class="tag tag-c">Worked out</span></p></div>
-          <div><p class="lbl-s">What would decide it</p><p>The same watch as for the star above: Webb at 8 to 12 micrometres from before a flare until after the step, where the drop would be 1 to 10%. <span class="tag tag-g">Guess</span> Out of reach here too: its flares came once in 90 days. <span class="tag tag-c">Worked out</span></p></div>
-          <div><p class="lbl-s">What would improve the case</p><p>More flares, measured as finely as Kepler did. The score is 6.1 where the bar is 6.0, and scores that rest on a dozen flares move when more data arrive, so more flares would lift it clear of the bar or drop it below. <span class="tag tag-c">Worked out</span> No telescope since Kepler has measured this star finely enough to show a step of 0.02%. <span class="tag tag-g">Guess</span> Kepler measured one colour only, so the colour of the extra light cannot be checked with what exists.</p></div>
-          <div><p class="lbl-s">Infrared outside a flare</p><p>It would say even less than for the star above. A swarm this thin would show in a short Webb measurement only if its panels were cooler than about 330 °C. <span class="tag tag-g">Guess</span> The star's 12-micrometre light is 15% above its kind, measured to 9% either way. If a finer measurement confirmed extra light, it could as well be dust.</p></div>
-        </div>
-      </div>
-      <figcaption>Real data from the Kepler telescope, except the last chart. Top chart: each point is the average of one hour over its 15 flares, from 8 hours before the peak to 12 hours after it. The flare itself is far above the scale, so it is drawn in a strip on top where the scale is squeezed: there each step up is ten times more. Its points come from 14 of the 15 flares, and the one at the peak is the average of the 29 minutes that hold it. In the first hour after the flare only 8 flares can be used. The hours before a flare are part of what the usual level is fitted to, so they should lie near zero. Second: the same flares in steps of 29 minutes, Kepler's own rhythm, with the uncertainty of each average and the flare drawn the same way. Third: empty, because the nearest infrared measurement to any of its flares is 27 days away. Last chart: a prediction, not data, built like the one for the star above from the heat glow in the table. The table and the last chart assume a swarm equally thick in all directions, and take the step at 0.017%, the height the search fitted; hour by hour the light reads 0.02 to 0.03%. <span class="tag tag-c">Worked out</span></figcaption>
-    </figure>
-
-    <figure class="fig" id="fig-case-420">
-      <div class="fig-head"><h3 class="fig-title">TIC 420113351: a slide, not a step</h3><span class="verdict done">Explained · afterglow</span></div>
-      <div class="pad">
-        <div><p class="plot-h">Extra brightness in each hour after the flare, by size of flare</p><div class="plot" id="case-420"></div></div>
-        <ul class="legend"><li><i class="k1"></i>15 biggest flares</li><li><i class="k2"></i>58 middle flares</li><li><i class="k3"></i>62 smallest flares</li><li><i class="dash"></i>The step the search fitted</li></ul>
-        <div class="story">
-          <div><p class="lbl-s">What the search saw</p><p>Once all its data were added, this very active red dwarf scored 8.2: a step of 0.25% lasting five and a half hours after its biggest flares. It passed all four automatic checks.</p></div>
-          <div><p class="lbl-s">What the second look found</p><p>Hour by hour the light is not level. It slides from +0.67% to nothing in five hours and goes on below zero. And it follows flares of every size and grows with them: +0.04% after the smallest fifth of its flares, +0.27% after the biggest fifth.</p></div>
-          <div><p class="lbl-s">What it turned out to be</p><p>A strong, ordinary afterglow of very big flares. Light that grows with the flare is the first item on the idea's own list of things that would kill it. The automatic check for "level" compares only two halves of the step, which is why it let this one through.</p></div>
-        </div>
-      </div>
-      <figcaption>Real data from the TESS telescope. A step would follow the dashed line: flat, then gone. <span class="tag tag-c">Worked out</span></figcaption>
-    </figure>
-
-    <figure class="fig" id="fig-case-more">
-        <div class="fig-head"><h3 class="fig-title">TIC 270491761 and TIC 159510452: two stars that more data took away</h3><span class="verdict done">Fell away</span></div>
-        <div class="pad">
-          <div><p class="plot-h">Score in the first search and with more months of data</p><div class="plot" id="case-more"></div></div>
-          <ul class="legend"><li><i class="ringkey"></i>First search</li><li><i class="dotkey n"></i>With more data</li><li><i class="bandkey"></i>The bar a star must clear</li></ul>
-          <div class="pair">
-            <div><p class="plot-h">TIC 270491761, hour by hour after a flare</p><div class="plot" id="case-270"></div></div>
-            <div><p class="plot-h">TIC 159510452, hour by hour after a flare</p><div class="plot" id="case-159"></div></div>
-          </div>
-          <ul class="legend"><li><i class="k1"></i>Big flares of the first search</li><li><i class="k2"></i>Big flares in the new months</li><li><i class="k3"></i>Smaller flares</li></ul>
-          <div class="story">
-            <div><p class="lbl-s">What the search saw</p><p>TIC 270491761 passed every check with a step of 0.20% lasting three hours. TIC 159510452 came just short of the bar with a similar one.</p></div>
-            <div><p class="lbl-s">What the second look found</p><p>A real step should keep its score when more flares come in, and a chance one should lose it. Both lost it. With six more months of data the first fell below the bar; in the longer window it still scores high, but the earlier and later halves of its flares disagree. The second fell far below.</p></div>
-            <div><p class="lbl-s">What the hours show</p><p>The first star's flagged flares held about +0.15% for two hours and then nothing. Its new big flares do not repeat that; they are few and scatter by about 0.1% in each hour. The second star simply fades from the first hour on, in old and new flares alike: an afterglow.</p></div>
-          </div>
-          <details class="nums"><summary>See the numbers</summary><div class="tablebox"><table id="case-more-table"></table></div></details>
-        </div>
-        <figcaption>Real data from the TESS telescope. The third star in the top chart went the other way with more data, and then failed the second look shown above. Across all stars that got more data, one in six moved by more than two points. A score that rests on a dozen flares is not stable. <span class="tag tag-c">Worked out</span></figcaption>
-      </figure>
-
-    <div class="pair">
-      <figure class="fig" id="fig-case-kep">
-        <div class="fig-head"><h3 class="fig-title">KIC 7838383 and KIC 3626325: a swing, not a step</h3><span class="verdict done">Explained · pulsating stars</span></div>
-        <div class="pad">
-          <div><p class="plot-h">Brightness averaged around the listed flares</p><div class="plot" id="case-kep"></div></div>
-          <ul class="legend"><li><i class="k1"></i>KIC 7838383, 124 events</li><li><i class="k2"></i>KIC 3626325, 50 events</li><li><i class="bandkey"></i>The flare itself, left out</li></ul>
-          <div class="story one">
-            <div><p class="lbl-s">What the search saw</p><p>Two of the highest scores of the Kepler run, 9.0 and 8.1: steps of 0.24% and 0.29% lasting about six hours.</p></div>
-            <div><p class="lbl-s">What they turned out to be</p><p>Not flare stars at all. Both are about 7,080 K, far hotter than the stars that flare like this. The first swings smoothly by about 1% over half a day to a day, the mark of a pulsating star, and the second shows the same swing in its averaged curve. The listed "flares" sit on the crests, so the light is high for a few hours afterwards and then keeps falling well below normal.</p></div>
-          </div>
-        </div>
-        <figcaption>Real data from the Kepler telescope. Since this, stars hotter than 6,500 K are left out of every search: 54 Kepler stars and, later, 1,160 TESS stars. <span class="tag tag-c">Worked out</span></figcaption>
-      </figure>
-
-      <figure class="fig" id="fig-case-6290">
-        <div class="fig-head"><h3 class="fig-title">KIC 6290811: the bigger the flare, the more light</h3><span class="verdict done">Explained · afterglow</span></div>
-        <div class="pad">
-          <div><p class="plot-h">Extra light in the flagged hours, flares in five groups by energy</p><div class="plot" id="case-6290"></div></div>
-          <div class="story one">
-            <div><p class="lbl-s">What the search saw</p><p>A red dwarf with a faint step of 0.036% lasting seven and a half hours after its 32 biggest flares. Score 6.03, a hair above the bar of 6.0.</p></div>
-            <div><p class="lbl-s">What it turned out to be</p><p>An afterglow. A swarm's step would be the same after every flare that triggers it. Here the extra light grows steadily with the energy of the flare, and in every group it fades over about eight hours.</p></div>
-          </div>
-        </div>
-        <figcaption>Real data from the Kepler telescope, 116 flares. <span class="tag tag-c">Worked out</span></figcaption>
-      </figure>
-    </div>
-
-    <div class="prose">
-      <h3>The third sign across all eight stars</h3>
-      <p>The idea names three signs, and the search uses the first two. The third is a drop in the star's heat glow while the panels are turned. It has not been tested for any star. Infrared telescopes were not looking in the right hours, and the surveys that exist are too coarse for swarms this thin. The two open stars above each carry their own account.</p>
-      <p><strong>What exists.</strong> NEOWISE, called WISE in its first year, measured each of the eight flagged stars 536 to 1,302 times between 2010 and 2024, on a few days twice a year. <span class="tag tag-k">Known</span> Of the 280 big flares the search used, 2 have a single measurement in the 8 hours after the peak: the one shown for TIC 176980970, and one for TIC 420113351, 1 hour 16 minutes after a flare, which reads within the ordinary scatter of the hours before it. One measurement is good to 1.5 to 4%. <span class="tag tag-c">Worked out</span></p>
-      <p><strong>The six stars that are explained or fell away.</strong> The infrared changes nothing for them. One, KIC 6290811, is far brighter at 12 and 22 micrometres than a red dwarf should be: warm material of its own, or a second source in the telescope's beam. <span class="tag tag-k">Known</span> We have not followed that up. Its extra light after flares grows with the flare, which is the natural reading it already has.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ================= TESTS: IDEA 2 ================= -->
-<section class="chapter" id="tests-2">
-  <div class="wrap">
-    <header class="chapter-title">
-      <p class="eyebrow">Tests · idea 2</p>
-      <h2>Testing idea 2 on real data</h2>
-      <p class="deck">2,025 planets seen by the Kepler telescope, three runs. No lane.</p>
-    </header>
-
-    <div class="prose">
-      <dl class="facts">
-        <div><dt>Planets searched</dt><dd>2,025</dd></div>
-        <div><dt>Scored above chance</dt><dd>3</dd></div>
-        <div><dt>Passed the checks</dt><dd>none</dd></div>
-        <div><dt>Left after a second look</dt><dd>none</dd></div>
-      </dl>
-      <p><strong>The search.</strong> For each planet we fitted the shape a clear lane would give: the star brighter for as long as the transit lasts, with a straight ramp before and after. A bump counts only if it stands above what the same fit gives at 59 other moments of the orbit, shows on both sides of the transit, and repeats from the earlier transits to the later ones. <span class="tag tag-c">Worked out</span></p>
-    </div>
-
-    <figure class="fig" id="fig-corr-sample">
-      <div class="fig-head"><h3 class="fig-title">2,025 planets in three runs: no lane</h3></div>
-      <div class="pad">
-        <dl class="facts">
-          <div><dt>Orbits longer than 100 days</dt><dd>695 planets</dd></div>
-          <div><dt>Orbits of 20 to 100 days</dt><dd>1,171 planets</dd></div>
-          <div><dt>Cool stars, orbits of 5 to 20 days</dt><dd>159 planets</dd></div>
-          <div><dt>Bumps that passed the checks</dt><dd>none</dd></div>
-        </dl>
-        <ul class="meters plain" aria-label="Share of planets for which a swarm at 0.3 of the planet's distance would have been found, by how much starlight it blocks and by run">
-          <li class="meters-h">A swarm at 0.3 of the planet's distance that blocks 0.1% of the starlight would have been found for</li>
-          <li class="meter"><span class="q">Orbits longer than 100 days</span><span class="val">45% of 669 planets</span><span class="track"><span class="fill" style="width:45%"></span></span></li>
-          <li class="meter"><span class="q">Orbits of 20 to 100 days</span><span class="val">84% of 1,136 planets</span><span class="track"><span class="fill" style="width:84%"></span></span></li>
-          <li class="meter"><span class="q">Cool stars, orbits of 5 to 20 days</span><span class="val">86% of 153 planets</span><span class="track"><span class="fill" style="width:86%"></span></span></li>
-          <li class="meters-h">The same swarm blocking 1% of the starlight</li>
-          <li class="meter"><span class="q">Orbits longer than 100 days</span><span class="val">98% of 669 planets</span><span class="track"><span class="fill" style="width:98%"></span></span></li>
-          <li class="meter"><span class="q">Orbits of 20 to 100 days</span><span class="val">99% of 1,136 planets</span><span class="track"><span class="fill" style="width:99%"></span></span></li>
-          <li class="meter"><span class="q">Cool stars, orbits of 5 to 20 days</span><span class="val">100% of 153 planets</span><span class="track"><span class="fill" style="width:100%"></span></span></li>
-        </ul>
-      </div>
-      <figcaption>Real data from the Kepler telescope. The limits come from the bump height and the noise measured at each planet. Planets with too few usable transits are not counted. A swarm farther out than about two thirds of the planet's distance cannot be tested: its ramps hide behind the transit. <span class="tag tag-c">Worked out</span></figcaption>
-    </figure>
-
-    <div class="prose">
-      <h3>First run: planets on long orbits</h3>
-      <p>We began with the 695 Kepler planets and candidates whose orbits take longer than 100 days, on 681 stars. They pass in front of their star 3 to 14 times in Kepler's four years. No planet shows a bump that passes the checks. Three scored above chance; each is taken apart below. <span class="tag tag-c">Worked out</span></p>
-      <p><strong>One caveat.</strong> The standard Kepler records have instrument drifts removed, which could flatten a bump. The bumps looked for here mostly last 2 to 4 days, and that processing treats changes faster than 21 days separately from slower ones, so most should survive. We also ran the search on the less processed records. They show no candidate either, but they are too rough to count as a clean second test. <span class="tag tag-c">Worked out</span></p>
-      <h3>Second run: 1,171 planets on shorter orbits</h3>
-      <p>Planets with orbits of 20 to 100 days pass in front of their star 15 to 70 times in four years, so a much smaller bump can be seen and nearly all of them can be checked for repeats. No planet scores above chance. All of them taken together do not lean towards a bump either, which is how a lane too weak to show at any one planet would have given itself away. <span class="tag tag-c">Worked out</span></p>
-      <h3>Third run: 159 planets of small cool stars</h3>
-      <p>Around a small cool star a planet gets as much light as Earth does on an orbit of only 5 to 20 days. With these 159, all 610 Kepler planets that get between 0.2 and 5 times Earth's light have been tested, and none scores above chance. For transits this short, Kepler's half-hour sampling lets only swarms far inside the planet's orbit be tested well. <span class="tag tag-c">Worked out</span></p>
-    </div>
-
-    <div class="prose">
-      <h3>Three planets the search flagged, and what became of them</h3>
-      <p>In the first run three planets scored above anything chance produced. None of them passed the checks that follow from the idea: a lane must show on both sides of the transit and at every transit. We still looked at each one by eye to learn what had fooled the search. One was a fault in our own tool, and fixing it made the whole search better. <span class="tag tag-c">Worked out</span></p>
-    </div>
-
-    <figure class="fig" id="fig-case-3761">
-      <div class="fig-head"><h3 class="fig-title">K03761.01: the dip was three times longer than the catalogue said</h3><span class="verdict done">Explained · our own tool</span></div>
-      <div class="pad">
-        <div><p class="plot-h">How long the dip lasts, and how much of it the first run hid</p><div class="plot" id="case-3761"></div></div>
-        <div class="story">
-          <div><p class="lbl-s">What the search saw</p><p>A score of 32, more than four times the next highest, and a "bump" of 4.6%. It pointed down before the transit and up after it, so it failed the both-sides check at once.</p></div>
-          <div><p class="lbl-s">What the second look found</p><p>The search hides the transit and fits the light on either side of it. The catalogue lists this dip as 31 hours long. In the data it starts two days early and lasts about 108 hours, so most of it was left in view and the fit took the dip's own flanks for ramps.</p></div>
-          <div><p class="lbl-s">What we changed</p><p>The tool now measures each dip's real length and hides all of it. For 67 planets the hidden stretch grew. This planet's score fell from 32 to 0.6, and the 618 planets whose dips were listed correctly came out with exactly the same numbers as before.</p></div>
-        </div>
-      </div>
-      <figcaption>Real data from the Kepler telescope. Whatever makes this dip, it is not a planet's transit as listed. <span class="tag tag-c">Worked out</span></figcaption>
-    </figure>
-
-    <div class="pair">
-      <figure class="fig" id="fig-case-5896">
-        <div class="fig-head"><h3 class="fig-title">K05896.01: one transit carries it</h3><span class="verdict done">Explained · glitch</span></div>
-        <div class="pad">
-          <div><p class="plot-h">Height of the bump at each of its three transits</p><div class="plot" id="case-5896"></div></div>
-          <div class="story one">
-            <div><p class="lbl-s">What the search saw</p><p>A bump of 0.10% on both sides of the transit, score 7.3. Only three transits, too few to check that it repeats.</p></div>
-            <div><p class="lbl-s">What it turned out to be</p><p>A lane would be there at every transit. Here the first two transits are flat and the third has a burst of erratic points, jumping up and down by 0.2 to 0.4%, just before and inside the transit. It shows in the standard record and in the less processed one alike: a glitch in the record.</p></div>
-          </div>
-        </div>
-        <figcaption>Real data from the Kepler telescope. <span class="tag tag-c">Worked out</span></figcaption>
-      </figure>
-
-      <figure class="fig" id="fig-case-1192">
-        <div class="fig-head"><h3 class="fig-title">K01192.01: one transit, on a drifting record</h3><span class="verdict done">Explained · instrument drift</span></div>
-        <div class="pad">
-          <div><p class="plot-h">Height of the bump for each lane shape tried</p><div class="plot" id="case-1192"></div></div>
-          <div class="story one">
-            <div><p class="lbl-s">What the search saw</p><p>A bump of 0.06%, score 7.1, for one shape of lane only: a swarm at 0.15 of the planet's distance, measured at the single transit usable for that shape.</p></div>
-            <div><p class="lbl-s">What it turned out to be</p><p>At every other shape, where two transits could be used, there is no bump. And that one transit sits on a slow drift of 1% in the less processed record, which the standard processing removed almost wholly. What is left of the drift is the "bump".</p></div>
-          </div>
-        </div>
-        <figcaption>Real data from the Kepler telescope. The planet takes three and a half years to go round, so Kepler caught only two transits. <span class="tag tag-c">Worked out</span></figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<!-- ================= TESTS: IDEA 3 ================= -->
-<section class="chapter" id="tests-3">
-  <div class="wrap">
-    <header class="chapter-title">
-      <p class="eyebrow">Tests · idea 3</p>
-      <h2>Testing idea 3 on real data</h2>
-      <p class="deck">A trial on 45 stars, then every star in reach in seven patches of sky. No cliff. The eight stars that came closest are explained, and a fault of our own search is repaired.</p>
+      <p class="eyebrow">Idea 3 · what the test found</p>
+      <h2>No cliff in 436,483 stars</h2>
+      <p class="deck">A trial on 45 stars, then every star in reach in seven patches of sky. The eight stars that scored highest are explained, and a fault of our own search is repaired.</p>
     </header>
 
     <div class="prose">
@@ -1729,7 +1597,7 @@ a { color: inherit; text-decoration-color: var(--star); text-underline-offset: 3
 
     <div class="prose">
       <p><strong>The stars' own spectra.</strong> Hundreds of red stars show an apparent cliff of about 8% beyond 1.35 micrometres, and dozens of hot blue stars one of about 7% near 0.9. Those are the stars' own bands and hydrogen lines, shared by every star of that temperature. Judging each star against stars of its own colour removes them. <span class="tag tag-c">Worked out</span></p>
-      <p><strong>What is at the top of the final list.</strong> The highest score, 8.1, belongs to a star with a step of 11% at 0.84 micrometres, the place where hot stars have their hydrogen step. Our guess was a hot star reddened by dust, which would put it among cooler-looking stars. Gaia's own classification, looked up later, says the same: about 9,900 degrees, behind enough dust to give it the colour of a star like the Sun. <span class="tag tag-k">Known</span> Judged among hot stars it would not stand out. The next four are two hot stars, a red star and another hot star behind dust. None of them is a candidate. <span class="tag tag-c">Worked out</span></p>
+      <p><strong>What is at the top of the final list.</strong> The highest score, 8.1, belongs to a star with a step of 11% at 0.84 micrometres, the place where hot stars have their hydrogen step. Our guess was a hot star reddened by dust, which would put it among cooler-looking stars. Gaia's own classification, looked up later, says the same: about 9,900 degrees, behind enough dust to give it the colour of a star like the Sun. <span class="tag tag-k">Known</span> Judged among hot stars it would not stand out. The next four are two hot stars, a red star and another hot star behind dust. None of them shows a real cliff. <span class="tag tag-c">Worked out</span></p>
       <p><strong>Silicon would not make a sharp cliff.</strong> A silicon sheet stops absorbing gradually: an ordinary wafer takes 96% of the light at 0.95 micrometres, 72% at 1.00, 28% at 1.05 and 7% at 1.10. <span class="tag tag-c">Worked out</span> The search as it stands looks for sharp cliffs. Our first count said it would find an edge shaped like that wafer in about half of the stars if it hid 30% of their light, and in 84% at 40%. That count was too high: it skipped a rule that threw most such stars out, as described under "A fault of our own" further down. With the rule repaired those stars are judged, but how many would clear a bar has not been counted again. A thin sheet has no edge to speak of and would not be found at all.</p>
       <h3>Then four more patches, away from the Milky Way</h3>
       <p>The same reader and the same search, on four circles of sky far from the band of the Milky Way, where stars crowd each other less: 22,184 images and 172,546 more stars judged. The scores spread as they did in the Kepler field. Near 0.98 micrometres the search is sharper here: a cliff hiding 10% of the light is found in 73 to 83% of test stars, against 31% in the Kepler field. <span class="tag tag-c">Worked out</span></p>
@@ -1929,15 +1797,157 @@ a { color: inherit; text-decoration-color: var(--star); text-underline-offset: 3
       <p><strong>Hot stars near 0.86 micrometres: settled down to 15%.</strong> A hot star has a step of its own there, so a cliff adds to something that is already present. Judged against the trend with temperature and gravity, a cliff hiding 15% is found in 87% of 3,329 hot test stars, and one hiding 10% in a third. Before, nothing below 20% was found. <span class="tag tag-c">Worked out</span></p>
       <p><strong>Changes between visits.</strong> The 83 stars that changed between two visits in one detector alone are covered above: stars that vary, and crowded stars, with two not settled. <span class="tag tag-c">Worked out</span></p>
       <p><strong>What the search still lacks.</strong> Its check on the images next to a cutoff cannot work within 0.15 micrometres of either end of the spectrum, so a cliff that the fit invents there can still reach a bar, as with star H. It reads only two of the telescope's six detectors, although the longer wavelengths, taken in the same exposures, helped to tell the changing stars apart. In the crowded Kepler field its test for crowding lets through stars with a neighbour inside the measuring box. Close pairs of stars are still judged twice. Red dwarfs are judged against stars that are mostly less red. And fake edges with silicon's gradual shape have not yet gone through every rule, so we cannot say how deep such an edge must be to be found.</p>
-      <p><strong>What this does not cover.</strong> Seven patches of sky, 6.5% of it, holding under 3% of the stars in reach. Swarms that hide less than about a tenth of their star, or more than half, which we have not tested. The 11,335 stars whose images scatter by more than 4% even around their best curve. Cutoffs in the blind gap, where silicon's own cutoff lies, or redder than 1.56 micrometres. Idea 4 has not been tested.</p>
+      <p><strong>What this does not cover.</strong> Seven patches of sky, 6.5% of it, holding under 3% of the stars in reach. Swarms that hide less than about a tenth of their star, or more than half, which we have not tested. The 11,335 stars whose images scatter by more than 4% even around their best curve. Cutoffs in the blind gap, where silicon's own cutoff lies, or redder than 1.56 micrometres.</p>
     </div>
   </div>
 </section>
-<section class="chapter" id="tests-4">
+
+<!-- ================= IDEA 4 ================= -->
+<section class="chapter" id="radio">
+  <div class="wrap">
+    <header class="chapter-head">
+      <div class="chapter-title">
+        <p class="eyebrow">Idea 4 of 4 · the weakest survivor</p>
+        <h2>The radio glow that never switches off</h2>
+        <p class="deck">Metal moving through a magnetic field makes electricity. Close to a small red star, a swarm would be a generator.</p>
+      </div>
+    </header>
+
+    <div class="prose">
+      <p>Jupiter's moon Io does this. It ploughs through Jupiter's magnetic field, drives an electric current down to Jupiter's poles, and the poles light up with radio waves. <span class="tag tag-k">Known</span> Astronomers look for the same thing from planets that orbit close to small red stars. A planet sits at one point of its orbit, so its radio signal comes and goes as it circles.</p>
+      <p>Around a small red star, hot panels would have to sit so close that they are inside the star's magnetic field. <span class="tag tag-c">Worked out</span> A swarm of conducting panels would then drive current at every point of the orbit at once. The radio glow would never switch off, and it could be stronger than anything a planet small enough to hide there could make. <span class="tag tag-c">Worked out</span></p>
+    </div>
+
+    <figure class="fig" id="fig-radio">
+      <div class="fig-head">
+        <h3 class="fig-title">One planet blinks. A swarm stays on.</h3>
+        <div class="seg" role="group" aria-label="What orbits the star" data-seg>
+          <button type="button" id="radio-alone" data-v="alone" aria-pressed="false">Star alone</button>
+          <button type="button" id="radio-planet" data-v="planet" aria-pressed="false">One planet</button>
+          <button type="button" id="radio-swarm" data-v="swarm" aria-pressed="true">Swarm</button>
+        </div>
+      </div>
+      <div class="fig-body">
+        <div class="scene"><canvas role="img" aria-label="A small red star with its magnetic field drawn as loops. Whatever orbits inside the field drives electric current along the field lines to the star's poles, which then give off radio waves. In swarm mode a belt of small panels circles the star, the inner ones faster than the outer ones."></canvas></div>
+        <div class="side">
+          <div><p class="plot-h">Radio brightness of the star, seen from Earth</p><div class="plot" id="radio-strip"></div></div>
+          <p class="plot-h">Sketch · one orbit takes about a day this close to the star</p>
+        </div>
+      </div>
+      <p class="step" id="radio-step"></p>
+      <div class="ctl">
+        <button type="button" id="radio-play" data-play aria-pressed="true">Pause</button>
+        <button type="button" id="radio-restart" data-restart>Restart</button>
+        <input type="range" id="radio-scrub" data-scrub min="0" max="1000" value="0" aria-label="Move through the animation">
+      </div>
+      <figcaption>The faint loops are the star's magnetic field. The small squares are the swarm's panels, each on its own orbit round the star, the inner ones a little faster. Bright dashed lines carry electric current down to the star, and the arcs are radio waves leaving the poles. The graph is a sketch, not data.</figcaption>
+    </figure>
+
+    <div class="prose">
+      <p><strong>Where to look.</strong> The LOFAR radio telescope has detected 19 small red stars whose radio output does not follow how active the star is. Some of them are old and quiet. <span class="tag tag-k">Known</span> Those are the stars to check for a signal that keeps no orbital beat.</p>
+    </div>
+
+    <div class="pair">
+      <div class="note">
+        <h3>The catch that makes this the weakest idea</h3>
+        <p>The same effect works as a brake. It would drag thin conducting panels out of orbit within weeks to months. <span class="tag tag-c">Worked out</span></p>
+        <p>Builders would probably insulate their panels, and then there is no signal. The idea only survives if they use the push on purpose, to steer without fuel. <span class="tag tag-g">Guess</span></p>
+      </div>
+      <div class="note">
+        <h3>What would kill the idea</h3>
+        <p>The radio signal keeps time with a planet's orbit, or a planet big enough to cause it is found. An unseen small planet with a large magnetic field is the main natural look-alike.</p>
+      </div>
+    </div>
+
+    <div class="ask" id="radio-ask">
+      <div class="ask-head">
+        <div class="prose">
+          <h3>Three questions about this idea</h3>
+          <p>Is it really new, does the physics hold up, and would builders really do it? The numbers are our own judgement, not measurements. Each box says what its number rests on.</p>
+        </div>
+      <ul class="meters">
+        <li class="meters-h">How sure are we?</li>
+        <li class="meter"><span class="q"><a href="#radio-new">Is it really new?</a></span><span class="val">about 60% sure</span><span class="track"><span class="fill" style="width:60%"></span></span></li>
+        <li class="meter"><span class="q"><a href="#radio-physics">Does the physics hold up?</a></span><span class="val">about 50% sure</span><span class="track"><span class="fill" style="width:50%"></span></span></li>
+        <li class="meter"><span class="q"><a href="#radio-builders">Would builders really do it?</a></span><span class="val">15% · guess</span><span class="track"><span class="fill soft" style="width:15%"></span></span></li>
+      </ul>
+      </div>
+    <div class="basis">
+      <div class="note" id="radio-new">
+        <div class="basis-head"><h3>Is it really new?</h3><span class="sure">about 60% sure it is new</span></div>
+        <div class="cols">
+          <div>
+            <p class="sub">Existed already</p>
+            <ul>
+              <li>The effect itself, between natural bodies. Io lights up Jupiter&#39;s poles, and planets close to small red stars are expected to do the same to their stars. (<a href="https://arxiv.org/abs/1801.01324" target="_blank" rel="noopener">Turnpenney and others 2018</a>) Radio surveys look for it. (<a href="https://web3.arxiv.org/pdf/2110.03713" target="_blank" rel="noopener">Callingham and others 2021</a>)</li>
+              <li>Machines that draw on a star&#39;s wind or spin: a satellite that takes power from the solar wind (<a href="https://www.cambridge.org/core/journals/international-journal-of-astrobiology/article/abs/solar-wind-power-satellite-as-an-alternative-to-a-traditional-dyson-sphere-and-its-implications-for-remote-detection/DF6FBB8CDCA6C74B31EEF900494497DA" target="_blank" rel="noopener">Harrop and Schulze-Makuch 2010</a>), and structures that draw off a star&#39;s spin (<a href="https://arxiv.org/abs/2607.07781" target="_blank" rel="noopener">Torlakcik 2026</a>). Their proposed signs are a disturbed wind and a star that turns too slowly.</li>
+            </ul>
+          </div>
+          <div>
+            <p class="sub">New here</p>
+            <ul>
+              <li>The swarm as the body that drives the glow. Conductors spread round the whole orbit keep the star&#39;s poles lit all the time, with no orbital beat.</li>
+              <li>A strength test: more radio power than any planet small enough to have escaped notice could drive.</li>
+            </ul>
+          </div>
+        </div>
+        <p class="why"><strong>Why not 100%.</strong> Five differently worded searches, the fewest of the four, found no swarm that drives radio waves from its star.</p>
+      </div>
+      <div class="note" id="radio-physics">
+        <div class="basis-head"><h3>Does the physics hold up?</h3><span class="sure">about 50% sure</span></div>
+        <p class="lead">The effect is real. Whether a swarm produces it strongly enough has not been calculated, by us or in any paper we found. That is why this is the weakest idea.</p>
+        <div class="cols">
+          <div>
+            <p class="sub">On solid ground</p>
+            <ul>
+              <li>A conductor moving through a magnetic field drives a current. Io does it at Jupiter, and the radio waves are observed. <span class="tag tag-k">Known</span></li>
+              <li>Hot panels around a small red star sit inside its magnetic field: at 730 °C they orbit at about 7 times the star&#39;s radius. <span class="tag tag-c">Worked out</span></li>
+              <li>The power is there: 30 to 360 watts flow through each square metre at 10 star radii. <span class="tag tag-c">Worked out</span></li>
+            </ul>
+          </div>
+          <div>
+            <p class="sub">Where the doubt is</p>
+            <ul>
+              <li>Whether many separate thin panels act together like one large body. A planet is a single obstacle. Nobody has worked out what a cloud of small conductors does, and our figures simply assume that 3 to 100% of the ideal is reached. <span class="tag tag-g">Guess</span></li>
+              <li>How much comes out as radio waves. For planets the standard model predicts only a faint signal. (<a href="https://arxiv.org/abs/2508.20891" target="_blank" rel="noopener">Peña-Moñino and Pérez-Torres 2025</a>) <span class="tag tag-k">Known</span></li>
+              <li>The same force is a brake. It would drag thin conducting panels out of orbit within weeks to months. <span class="tag tag-c">Worked out</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="note" id="radio-builders">
+        <div class="basis-head"><h3>Would builders really do it?</h3><span class="sure">15% · a guess</span></div>
+        <p class="lead">The glow is a by-product, and an unwelcome one: the force that makes it also brakes the panels. Builders would have it only if they let the current flow on purpose.</p>
+        <div class="cols">
+          <div>
+            <p class="sub">What speaks for it</p>
+            <ul>
+              <li>People have designed machines for exactly this force. A long wire that moves through Earth's magnetic field carries a current and feels a force. NASA prepared a test in which 5 kilometres of bare wire were to brake a spent rocket stage with a drag of about 0.4 newtons and so bring it down. <span class="tag tag-k">Known</span> (<a href="https://ntrs.nasa.gov/citations/19980237460" target="_blank" rel="noopener">Johnson and Ballance 1998</a>)</li>
+              <li>A swarm this close to its star has to hold its orbits against the star's wind and light. A push that burns no fuel is worth having. <span class="tag tag-g">Guess</span></li>
+              <li>A solar panel conducts unless it is insulated on purpose. <span class="tag tag-g">Guess</span></li>
+            </ul>
+          </div>
+          <div>
+            <p class="sub">What speaks against it</p>
+            <ul>
+              <li>Left to itself the force drags thin conducting panels out of orbit within weeks to months. <span class="tag tag-c">Worked out</span> The cheap cure is to insulate them, and then there is no current and no glow.</li>
+              <li>To sit inside a red dwarf's magnetic field is to sit within a few star radii, at several hundred degrees, in the worst of its flares. Builders may simply stay further out. <span class="tag tag-g">Guess</span></li>
+              <li>Steering by this force means switching the current on and off as needed. A glow that never switches off assumes it is on most of the time. <span class="tag tag-g">Guess</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= IDEA 4: NOT TESTED YET ================= -->
+<section class="chapter found" id="tests-4">
   <div class="wrap">
     <header class="chapter-title">
-      <p class="eyebrow">Tests · idea 4</p>
-      <h2>Testing idea 4: not done yet, and what it would take</h2>
+      <p class="eyebrow">Idea 4 · not tested yet</p>
+      <h2>No test yet, and what it would take</h2>
       <p class="deck">No test has been run. The data exist, but they are not public. This is the test we would run, and whom we would have to ask.</p>
     </header>
 
@@ -1986,6 +1996,22 @@ a { color: inherit; text-decoration-color: var(--star); text-underline-offset: 3
     </div>
   </div>
 </section>
+
+<!-- ================= LAST: THE IDEAS THAT FELL, THEN EVERYTHING ELSE ================= -->
+<section class="chapter" id="graveyard">
+  <div class="wrap">
+    <header class="chapter-title">
+      <p class="eyebrow">The other 57</p>
+      <h2>The ideas that did not make it</h2>
+      <p class="deck">Most ideas die. That is the method working.</p>
+    </header>
+    <div class="prose">
+      <div class="units" id="units" role="img" aria-label="61 small squares, one per idea. Four are highlighted: the survivors."></div>
+      <p>Each tile is one idea. Tap it to see what it was and what killed it.</p>
+    </div>
+    <div id="wall"></div>
+  </div>
+</section>
 </main>
 
 <footer class="foot">
@@ -2008,7 +2034,7 @@ a { color: inherit; text-decoration-color: var(--star); text-underline-offset: 3
     </div>
     <div class="prose" id="repo">
       <h2 class="h-small">Where the work is</h2>
-      <p>The code of the three search tools, and a lab note for each of the 22 tests are in one repository: <a href="https://github.com/lchachurski/spotting-a-dyson-swarm" target="_blank" rel="noopener">github.com/lchachurski/spotting-a-dyson-swarm</a>.</p>
+      <p>The code of the three search tools, and a lab note for each of the 25 tests are in one repository: <a href="https://github.com/lchachurski/spotting-a-dyson-swarm" target="_blank" rel="noopener">github.com/lchachurski/spotting-a-dyson-swarm</a>.</p>
     </div>
     <div class="prose">
       <h2 class="h-small">What this page is, and what it is not</h2>
@@ -2020,13 +2046,14 @@ a { color: inherit; text-decoration-color: var(--star); text-underline-offset: 3
     </div>
     <ol class="sources">
       <li><a href="https://arxiv.org/abs/1510.04606v2" target="_blank" rel="noopener">Wright and others 2016</a>: the standard list of ways a megastructure could show up in a star's brightness.</li>
-      <li><a href="https://arxiv.org/pdf/2405.02927" target="_blank" rel="noopener">Project Hephaistos II</a> and <a href="https://arxiv.org/pdf/2607.09460" target="_blank" rel="noopener">IV</a>: a search for heat glow, and the follow-up that found two candidates were background galaxies.</li>
+      <li><a href="https://arxiv.org/pdf/2405.02927" target="_blank" rel="noopener">Project Hephaistos II</a> and <a href="https://arxiv.org/pdf/2607.09460" target="_blank" rel="noopener">IV</a>: a search for heat glow, and the follow-up that traced the glow of two of its stars to background galaxies.</li>
       <li><a href="https://arxiv.org/abs/2207.11039" target="_blank" rel="noopener">Pietras and others 2022</a>: 147,683 flares on 25,229 stars seen by TESS.</li>
       <li><a href="https://arxiv.org/abs/1411.3723v1" target="_blank" rel="noopener">Davenport and others 2014</a>: more than 6,100 flares on the red dwarf GJ 1243.</li>
       <li><a href="https://heasarc.gsfc.nasa.gov/docs/tess/telescope_information.html" target="_blank" rel="noopener">NASA's TESS instrument page</a>: how precisely TESS measures brightness.</li>
       <li><a href="https://arxiv.org/abs/2205.05706v1" target="_blank" rel="noopener">Tovar Mendoza and others 2022</a>: how flares are rescaled before they are averaged.</li>
-      <li><a href="https://mast.stsci.edu/" target="_blank" rel="noopener">NASA's MAST archive</a>: the public Kepler and TESS brightness records used in the trial. <a href="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/669/A15" target="_blank" rel="noopener">Yang and others 2023</a>: the catalogue of flare stars the trial's sample was drawn from. <a href="https://arxiv.org/abs/2412.12989" target="_blank" rel="noopener">Seli and others 2025</a>: the second catalogue of flare stars seen by TESS. <a href="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/168/234" target="_blank" rel="noopener">Lin and others 2024</a>: the third. <a href="https://exoplanetarchive.ipac.caltech.edu/" target="_blank" rel="noopener">NASA Exoplanet Archive</a>: the list of Kepler planets and candidates used for the corridor test. <a href="https://arxiv.org/abs/1905.10694" target="_blank" rel="noopener">Stassun and others 2019</a>: the TESS Input Catalog, where the sizes and distances of the stars looked at more closely come from. <a href="https://export.arxiv.org/abs/1903.01056v1" target="_blank" rel="noopener">Yang and Liu 2019</a>: the catalogue of flare stars seen by Kepler.</li>
+      <li><a href="https://mast.stsci.edu/" target="_blank" rel="noopener">NASA's MAST archive</a>: the public Kepler and TESS brightness records used in the trial. <a href="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/669/A15" target="_blank" rel="noopener">Yang and others 2023</a>: the catalogue of flare stars the trial's sample was drawn from. <a href="https://arxiv.org/abs/2412.12989" target="_blank" rel="noopener">Seli and others 2025</a>: the second catalogue of flare stars seen by TESS. <a href="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/168/234" target="_blank" rel="noopener">Lin and others 2024</a>: the third. <a href="https://exoplanetarchive.ipac.caltech.edu/" target="_blank" rel="noopener">NASA Exoplanet Archive</a>: the list of Kepler planets, confirmed and not yet confirmed, used for the corridor test. <a href="https://arxiv.org/abs/1905.10694" target="_blank" rel="noopener">Stassun and others 2019</a>: the TESS Input Catalog, where the sizes and distances of the stars looked at more closely come from. <a href="https://export.arxiv.org/abs/1903.01056v1" target="_blank" rel="noopener">Yang and Liu 2019</a>: the catalogue of flare stars seen by Kepler.</li>
       <li><a href="https://arxiv.org/pdf/1709.05348" target="_blank" rel="noopener">Lingam and Loeb 2017</a>: shields against flares as a sign of technology. The closest earlier idea to the flare reflex.</li>
+      <li><a href="https://arxiv.org/abs/1806.02828" target="_blank" rel="noopener">Alvarado-Gómez and others 2018</a>: computer models in which a star's magnetic field holds back the gas of all but its strongest flares.</li>
       <li><a href="https://arxiv.org/abs/2206.10851" target="_blank" rel="noopener">Arimatsu and Kamizuka 2022</a>: how plain material should glow after a flare.</li>
       <li><a href="https://doi.org/10.1029/2004GL019571" target="_blank" rel="noopener">Woods and others 2004</a>, <a href="https://doi.org/10.1029/2019SW002278" target="_blank" rel="noopener">Boteler 2019</a>, <a href="https://arxiv.org/abs/1505.07952" target="_blank" rel="noopener">Curdt and Fleck 2015</a> and <a href="https://doi.org/10.3847/1538-4357/ab0c98" target="_blank" rel="noopener">Li and Lee 2019</a>: what a storm on the Sun really does. How little the light changes, the Quebec blackout, the wear on a spacecraft's solar panels, and how fast protons spread out.</li>
       <li><a href="https://arxiv.org/pdf/2310.19316" target="_blank" rel="noopener">Yang and others 2023</a>, <a href="https://arxiv.org/pdf/2212.09079" target="_blank" rel="noopener">a review of stellar eruptions</a>, <a href="https://arxiv.org/abs/2107.05649v2" target="_blank" rel="noopener">Palumbo and others 2022</a> and <a href="https://arxiv.org/pdf/1302.2546" target="_blank" rel="noopener">Osten and others 2013</a>: the natural look-alikes for idea 1.</li>
@@ -2053,7 +2080,7 @@ a { color: inherit; text-decoration-color: var(--star); text-underline-offset: 3
       <li><a href="https://www.space.com/spacex-starlink-satellites-lost-geomagnetic-storm" target="_blank" rel="noopener">Space.com, February 2022</a>: the storm that cost SpaceX up to 40 new Starlink satellites, and the edge-on safe mode they were put into.</li>
       <li><a href="https://svs.gsfc.nasa.gov/12946" target="_blank" rel="noopener">NASA, Parker Solar Probe</a>: how the probe pulls its solar panels into the shadow of its heat shield near the Sun.</li>
       <li><a href="https://www.esa.int/Science_Exploration/Space_Science/PLATO" target="_blank" rel="noopener">ESA's PLATO page</a>: the PLATO telescope, its planned launch in April 2027 and the more than 200,000 stars it is to watch.</li>
-      <li>The <a href="https://mast.stsci.edu/" target="_blank" rel="noopener">TESS Input Catalog at the MAST archive</a> and the <a href="https://exoplanetarchive.ipac.caltech.edu/" target="_blank" rel="noopener">NASA Exoplanet Archive</a>: the width, temperature, light and distance of the two stars still standing. NASA's <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html" target="_blank" rel="noopener">Sun fact sheet</a> and <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/" target="_blank" rel="noopener">planetary fact sheet</a>: the Sun's size and temperature and the distances of the planets.</li>
+      <li>The <a href="https://mast.stsci.edu/" target="_blank" rel="noopener">TESS Input Catalog at the MAST archive</a> and the <a href="https://exoplanetarchive.ipac.caltech.edu/" target="_blank" rel="noopener">NASA Exoplanet Archive</a>: the width, temperature, light and distance of the two stars that came close. NASA's <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html" target="_blank" rel="noopener">Sun fact sheet</a> and <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/" target="_blank" rel="noopener">planetary fact sheet</a>: the Sun's size and temperature and the distances of the planets.</li>
       <li><a href="https://planet4589.org/space/con/star/stats.html" target="_blank" rel="noopener">Jonathan McDowell's Starlink statistics</a>: the number of Starlink satellites in orbit. <a href="https://en.wikipedia.org/wiki/Starlink" target="_blank" rel="noopener">Wikipedia's table of Starlink satellites</a>, taken from SpaceX's filings: their size and mass. <a href="https://spacenews.com/spacex-files-plans-for-million-satellite-orbital-data-center-constellation/" target="_blank" rel="noopener">SpaceNews</a> and <a href="https://www.geekwire.com/2026/spacex-fcc-million-data-center-satellites/" target="_blank" rel="noopener">GeekWire</a>: SpaceX's filing of January 2026 for up to a million satellites holding data centres. NASA's <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html" target="_blank" rel="noopener">Earth fact sheet</a>: Earth's radius.</li>
     </ol>
   </div>

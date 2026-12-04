@@ -1,0 +1,33 @@
+  seed 1, P=  5.2 d, T=2.0 h, lane at 0.15: 30 ppm: 3.7/3.7  60 ppm: 5.1/4.2  100 ppm: 6.1/5.6  200 ppm: 7.4/7.1  300 ppm: 8.2/8.1  600 ppm: 9.6/9.5  1000 ppm: 10.2/10.7  3000 ppm: 10.8/12.2  (predicted/measured)
+  seed 1, P=  5.2 d, T=2.0 h, lane at 0.30: 30 ppm: 1.9/1.6  60 ppm: 3.7/3.1  100 ppm: 6.2/5.9  200 ppm: 11.1/10.8  300 ppm: 14.6/12.9  600 ppm: 19.2/21.7  1000 ppm: 21.1/22.0  3000 ppm: 22.1/22.7  (predicted/measured)
+  seed 1, P=  5.2 d, T=2.0 h, lane at 0.50: 30 ppm: 0.3/0.3  60 ppm: 0.5/0.4  100 ppm: 0.6/0.6  200 ppm: 1.2/0.9  300 ppm: 1.9/1.5  600 ppm: 4.4/3.8  1000 ppm: 7.7/6.8  3000 ppm: 22.2/20.9  (predicted/measured)
+  seed 1, P= 12.0 d, T=3.0 h, lane at 0.15: 30 ppm: 3.6/3.2  60 ppm: 7.2/6.2  100 ppm: 10.9/9.3  200 ppm: 18.7/16.4  300 ppm: 25.7/24.2  600 ppm: 47.0/39.7  1000 ppm: 74.8/65.1  3000 ppm: 212.9/176.1  (predicted/measured)
+  seed 1, P= 12.0 d, T=3.0 h, lane at 0.30: 30 ppm: 1.9/1.7  60 ppm: 3.9/3.3  100 ppm: 6.5/5.4  200 ppm: 12.6/10.2  300 ppm: 18.3/15.6  600 ppm: 34.9/27.9  1000 ppm: 56.0/46.7  3000 ppm: 164.4/139.0  (predicted/measured)
+  seed 1, P= 12.0 d, T=3.0 h, lane at 0.50: 30 ppm: 0.8/0.7  60 ppm: 1.5/1.5  100 ppm: 2.4/2.5  200 ppm: 4.8/4.9  300 ppm: 7.2/7.3  600 ppm: 14.3/14.6  1000 ppm: 23.8/24.4  3000 ppm: 70.0/71.9  (predicted/measured)
+  seed 1, P= 40.0 d, T=5.0 h, lane at 0.15: 30 ppm: 2.4/2.3  60 ppm: 4.1/3.7  100 ppm: 6.2/5.7  200 ppm: 11.8/10.7  300 ppm: 17.3/15.7  600 ppm: 33.8/30.8  1000 ppm: 55.8/50.8  3000 ppm: 165.6/151.1  (predicted/measured)
+  seed 1, P= 40.0 d, T=5.0 h, lane at 0.30: 30 ppm: 2.0/1.8  60 ppm: 3.3/3.0  100 ppm: 5.3/4.8  200 ppm: 10.5/9.7  300 ppm: 15.7/14.5  600 ppm: 31.6/29.1  1000 ppm: 52.7/48.5  3000 ppm: 158.3/145.6  (predicted/measured)
+  seed 1, P= 40.0 d, T=5.0 h, lane at 0.50: 30 ppm: 1.3/1.2  60 ppm: 1.7/1.5  100 ppm: 2.5/2.0  200 ppm: 5.2/4.7  300 ppm: 8.1/7.4  600 ppm: 16.7/15.4  1000 ppm: 28.3/26.1  3000 ppm: 85.1/79.8  (predicted/measured)
+  seed 1, P=150.0 d, T=8.0 h, lane at 0.15: 30 ppm: 2.1/1.9  60 ppm: 2.6/2.4  100 ppm: 3.9/3.7  200 ppm: 7.8/7.7  300 ppm: 11.7/11.8  600 ppm: 23.7/23.8  1000 ppm: 39.8/39.9  3000 ppm: 120.2/120.4  (predicted/measured)
+  seed 1, P=150.0 d, T=8.0 h, lane at 0.30: 30 ppm: 2.7/2.6  60 ppm: 4.0/3.8  100 ppm: 5.8/5.4  200 ppm: 10.4/9.6  300 ppm: 15.0/13.7  600 ppm: 28.8/26.0  1000 ppm: 47.5/42.6  3000 ppm: 140.8/126.5  (predicted/measured)
+  seed 1, P=150.0 d, T=8.0 h, lane at 0.50: 30 ppm: 2.5/2.2  60 ppm: 3.3/3.0  100 ppm: 4.4/4.2  200 ppm: 7.3/7.0  300 ppm: 10.3/9.8  600 ppm: 19.2/18.3  1000 ppm: 31.2/29.5  3000 ppm: 90.6/85.9  (predicted/measured)
+  seed 2, P=  5.2 d, T=2.0 h, lane at 0.15: 30 ppm: 5.3/4.2  60 ppm: 6.5/5.7  100 ppm: 7.2/6.5  200 ppm: 8.1/8.0  300 ppm: 8.8/9.2  600 ppm: 9.9/10.6  1000 ppm: 10.4/12.0  3000 ppm: 10.9/12.7  (predicted/measured)
+  seed 2, P=  5.2 d, T=2.0 h, lane at 0.30: 30 ppm: 3.8/3.3  60 ppm: 5.9/5.8  100 ppm: 8.5/8.5  200 ppm: 13.0/12.0  300 ppm: 16.1/14.9  600 ppm: 19.9/23.4  1000 ppm: 21.7/23.0  3000 ppm: 22.3/24.8  (predicted/measured)
+  seed 2, P=  5.2 d, T=2.0 h, lane at 0.50: 30 ppm: 1.7/1.4  60 ppm: 1.9/1.6  100 ppm: 2.2/1.7  200 ppm: 2.9/2.3  300 ppm: 3.7/3.1  600 ppm: 6.1/5.4  1000 ppm: 9.3/8.4  3000 ppm: 22.8/21.9  (predicted/measured)
+  seed 2, P= 12.0 d, T=3.0 h, lane at 0.15: 30 ppm: 2.6/2.5  60 ppm: 5.3/4.7  100 ppm: 8.5/6.7  200 ppm: 15.5/14.0  300 ppm: 21.7/20.4  600 ppm: 39.9/36.3  1000 ppm: 64.8/57.0  3000 ppm: 185.6/154.7  (predicted/measured)
+  seed 2, P= 12.0 d, T=3.0 h, lane at 0.30: 30 ppm: 1.4/1.3  60 ppm: 3.4/3.0  100 ppm: 6.4/6.0  200 ppm: 13.9/13.3  300 ppm: 21.0/20.6  600 ppm: 41.3/42.9  1000 ppm: 68.2/70.9  3000 ppm: 202.5/194.4  (predicted/measured)
+  seed 2, P= 12.0 d, T=3.0 h, lane at 0.50: 30 ppm: 0.3/0.3  60 ppm: 0.9/0.8  100 ppm: 1.9/1.9  200 ppm: 4.9/4.7  300 ppm: 7.9/7.5  600 ppm: 16.8/15.0  1000 ppm: 28.6/26.1  3000 ppm: 86.2/82.2  (predicted/measured)
+  seed 2, P= 40.0 d, T=5.0 h, lane at 0.15: 30 ppm: 2.3/2.3  60 ppm: 4.1/4.1  100 ppm: 6.5/6.4  200 ppm: 12.5/12.1  300 ppm: 18.6/17.9  600 ppm: 37.0/35.2  1000 ppm: 61.4/58.3  3000 ppm: 183.5/173.5  (predicted/measured)
+  seed 2, P= 40.0 d, T=5.0 h, lane at 0.30: 30 ppm: 1.7/1.6  60 ppm: 3.1/2.7  100 ppm: 5.2/4.5  200 ppm: 10.6/9.4  300 ppm: 16.2/14.3  600 ppm: 32.8/29.0  1000 ppm: 55.1/48.5  3000 ppm: 166.6/146.2  (predicted/measured)
+  seed 2, P= 40.0 d, T=5.0 h, lane at 0.50: 30 ppm: 1.1/0.9  60 ppm: 1.9/1.9  100 ppm: 3.2/3.2  200 ppm: 6.6/6.4  300 ppm: 9.9/9.6  600 ppm: 19.9/19.3  1000 ppm: 33.4/32.2  3000 ppm: 100.4/96.8  (predicted/measured)
+  seed 2, P=150.0 d, T=8.0 h, lane at 0.15: 30 ppm: 1.4/1.4  60 ppm: 2.9/3.0  100 ppm: 5.1/5.1  200 ppm: 10.3/10.3  300 ppm: 15.6/15.6  600 ppm: 31.5/31.4  1000 ppm: 52.7/52.4  3000 ppm: 158.5/157.6  (predicted/measured)
+  seed 2, P=150.0 d, T=8.0 h, lane at 0.30: 30 ppm: 1.1/0.9  60 ppm: 2.3/2.1  100 ppm: 3.9/3.6  200 ppm: 8.1/7.3  300 ppm: 12.4/11.1  600 ppm: 25.1/22.6  1000 ppm: 42.2/38.0  3000 ppm: 127.2/115.2  (predicted/measured)
+  seed 2, P=150.0 d, T=8.0 h, lane at 0.50: 30 ppm: 0.6/0.5  60 ppm: 1.2/1.1  100 ppm: 2.1/2.0  200 ppm: 4.4/4.1  300 ppm: 6.7/6.2  600 ppm: 13.5/12.4  1000 ppm: 22.6/20.8  3000 ppm: 67.6/62.7  (predicted/measured)
+
+scores measured between 4 and 12 (the range of the thresholds): 56 comparisons
+predicted over measured: median 1.07, 90% point 1.17, largest 1.27, smallest 0.87
+   1.27 at seed 2, P=5.2 d, T=2 h, lane at 0.15, 30 ppm: predicted 5.3, measured 4.2
+   1.27 at seed 2, P=12 d, T=3 h, lane at 0.15, 100 ppm: predicted 8.5, measured 6.7
+   1.23 at seed 1, P=12 d, T=3 h, lane at 0.30, 200 ppm: predicted 12.6, measured 10.2
+   1.21 at seed 1, P=5.2 d, T=2 h, lane at 0.15, 60 ppm: predicted 5.1, measured 4.2
+   1.21 at seed 1, P=12 d, T=3 h, lane at 0.30, 100 ppm: predicted 6.5, measured 5.4
+../flarestack/.venv/bin/python extra/advocate/validate_response.py  419,54s user 0,52s system 99% cpu 7:00,39 total

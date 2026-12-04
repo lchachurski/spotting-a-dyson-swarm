@@ -40,6 +40,21 @@ viability, bandgap.
 Why only 50%: both halves are in print and the step between them is short. Of the four ideas this is the one
 most likely to sit in a paper we missed. The closest papers were opened again on 19 November 2026.
 
+**Checked again for an exact match on 28 November 2026** (asked by the owner). Four more searches: no exact
+match. What the sources say (*Known*):
+
+- The standard list of odd transits takes megastructures to block all colours alike ("achromatic transits",
+  [Wright and Kipping 2019](https://arxiv.org/abs/1907.07830), table 1, opened in full).
+- The main review of Dyson spheres uses a model that is the same at all colours
+  ([Wright 2020](https://arxiv.org/abs/2006.16734), read in part).
+- A 2026 review has the colour edge only for panels on a planet's surface
+  ([Vidal and others 2026](https://arxiv.org/abs/2605.21093), read in part).
+
+Not opened in full, so a match there cannot be excluded: the paper on a Dyson sphere built of solar cells
+([Peters 2025](https://cris.fau.de/publications/338714892); its abstract gives the sphere a black coating
+and says nothing about light that passes through) and
+[Wright 2023](https://arxiv.org/abs/2309.06564) on the thermodynamics of Dyson spheres.
+
 ## Does the physics hold up?
 
 Our judgement: about 80% sure (*Guess*). The cutoff is textbook physics. The open point is a design choice.
@@ -57,22 +72,32 @@ On solid ground:
 
 Where the doubt is:
 
-- **Only a see-through panel shows it.** A panel can also stay cool by mirroring the unusable light away. A
-  mirror sends that light off our line of sight too, and the star then looks equally dim in every colour.
-  Which design a builder picks is a *Guess*.
+- **A panel that soaks the unusable light up shows nothing.** *Corrected on 3 December 2026
+  ([test 09](test-09-argued-from-the-ideas-side.md), 5.2):* until then this line said that only a see-through
+  panel shows the cliff, because a mirror sends the unusable light off our line of sight. That is wrong for a
+  telescope that does not separate the swarm from its star. Mirrored light leaves our line of sight but not
+  the telescope's measuring box: panels beside and behind the star send it toward us. For matt mirrors all
+  around the star the cliff is as deep as for see-through panels. For a belt seen from its own plane it is a
+  fraction of the dimming (3.7% under a dimming of 15% for a belt within 10 degrees of its plane), and an
+  observer outside the plane sees a small cliff with no dimming at all (*Worked out*, geometry). No cliff:
+  panels that soak the light up, and flat mirrors that face the star squarely and send the light back onto
+  it. Which design a builder picks is a *Guess*.
 - **Real cutoffs are slopes.** Silicon fades out between about 0.95 and 1.1 micrometres
-  ([test 01](test-01-spherex-pilot-45-stars.md), 5.5). How well the search finds a slope of that shape is not
-  known at present. Test 02 said from 30 to 40% of the light; that count skipped a rule which threw most such
-  stars out, and it has not been repeated with every rule applied ([test 08](test-08-the-scatter-rule-and-deep-cliffs.md), 5.7).
+  ([test 01](test-01-spherex-pilot-45-stars.md), 5.5). With every rule applied, an edge shaped like a sheet
+  0.2 mm thick is found in 86 to 95% of the stars of the six patches when it hides 30% of the light, in 42 to
+  58% at 20%, and hardly ever below that ([test 09](test-09-argued-from-the-ideas-side.md), 5.7).
 - **Stars have small steps of their own** at this resolution (tests 02 to 04). They hide cliffs of a few
   percent.
 
 ## Would builders really do it?
 
-Our judgement: 30% (*Guess*), unchanged. Written out on 20 November 2026.
+Our judgement: 50% (*Guess*). It was 30% until 3 December 2026, when the reasoning below was found to rest
+on a mistake: mirroring the light away makes a cliff too ([test 09](test-09-argued-from-the-ideas-side.md),
+5.2). The page still shows 30% and the old reasoning; it changes only on the owner's word.
 
 Every panel has to get rid of the light it cannot use. It can let that light through, mirror it away, or soak
-it up as heat. Only the first makes a cliff.
+it up as heat. The first makes a cliff; so does the second, unless the mirrors are flat and send the light
+straight back onto the star.
 
 For:
 
@@ -86,18 +111,22 @@ For:
 
 Against:
 
-- **Our own space panels go the other way** (*Known*). Covers for space solar cells were qualified in the
+- **Our own space panels mirror that light away** (*Known*). Covers for space solar cells were qualified in the
   1990s that "reflect the ultraviolet energy (below 350 nm) and the near infrared energy (above 900 nm)", to
   lower the temperature of the array; modelling gave three percent or more of extra output
-  ([Beauchamp 1994](https://ntrs.nasa.gov/citations/19950014109), the record's summary). A mirror sends that
-  light away from our line of sight as well, so the star is dimmer in every colour and there is no cliff.
+  ([Beauchamp 1994](https://ntrs.nasa.gov/citations/19950014109), the record's summary). This stood here as
+  the main point against, on the mistaken ground that a mirror leaves no cliff. Corrected on 3 December: such
+  covers would put a cliff at 0.9 micrometres, inside the range we searched. It counts against only if the
+  panels are flat mirrors that face the star squarely, or if the swarm is a thin belt seen from its own plane.
 - **Better cells move the cliff** (*Guess*). Cells of several stacked materials use light further into the
   infrared, so their cutoff could lie beyond the 1.56 micrometres our search reaches. SPHEREx itself reaches
   5 micrometres; we have not searched there.
 - **A swarm of plain mirrors that heat a boiler** uses every colour and has no cutoff at all (*Guess*).
 
-Why about 30%: of the three ways to deal with unusable light two leave no cliff, and our own space panels use
-one of those two. The see-through way gets about a third because it is the lightest.
+Why about 50% (3 December): of the three ways to deal with unusable light one leaves no cliff for certain
+(soaking it up), and the way our own space panels use leaves one in most arrangements. Against stand better
+cells, whose cliff would lie beyond our range, and swarms of plain mirrors. Until 3 December this read "about
+30%: two of the three ways leave no cliff".
 
 Source opened on 20 November 2026: the NASA record of Beauchamp 1994 (summary only; the report is a scan).
 
@@ -113,6 +142,9 @@ Source opened on 20 November 2026: the NASA record of Beauchamp 1994 (summary on
 4. Silicon's cutoff is not sharp. A sheet 0.2 mm thick stops absorbing between 0.95 and 1.1 micrometres, a
    thinner one more gradually still (*Worked out*, [test 01](test-01-spherex-pilot-45-stars.md), 5.5). Other
    materials have other cutoffs; we have not looked up how sharp they are.
+5. Panels that mirror the unusable light away give the same cliff when the swarm surrounds its star, and a
+   cliff without any dimming for an observer outside the plane of a belt (*Worked out*,
+   [test 09](test-09-argued-from-the-ideas-side.md), 5.2; added 3 December).
 
 ## What would kill it
 
@@ -160,6 +192,7 @@ The dimming changes smoothly with colour (fine dust), or it is the same in every
 | [06](test-06-stars-that-changed-in-one-detector.md) | The 83 stars that changed between two visits in one detector alone, compared with the longer wavelengths taken in the same exposures | None is confined to the short wavelengths by the rules set beforehand: the longer wavelength changed too, by 0.44 of the short-wavelength change in the middle, same sign in 60 of 65 stars. Two ordinary causes: stars that vary (15 of the 16 away from the Milky Way), and crowded stars in the Kepler field whose neighbours' light moves in and out of the measuring box (of 50 stars that Gaia does not list, 45 are crowded). Two stars not settled. |
 | [07](test-07-second-look-as-rules.md) | The checks of the second look as rules: a score of 4 or more must show in the images next to its cutoff and in the star's core | Of 690 such stars, 28 scores are void, star G among them. Bars 5.4, 5.4, 6.1, 6.9. Star H stays above its bar (its cutoff is too close to the end of the spectrum for the check) and stays explained by hand. The rule took three forms, because the fake cliffs showed twice that it lost real cliffs. *The shares for 15% and 20% were too high: test 08.* |
 | [08](test-08-the-scatter-rule-and-deep-cliffs.md) | A fault of the search: the rule "scatter up to 4%" threw out stars with deep cliffs, and the fake cliffs never went through it. Rule 9 measures the scatter around the star's best curve, cliff allowed; fake cliffs now go through every rule | The search as it stood found a cliff hiding 20% in 28 to 47% of the stars of the six patches (printed: 96 to 100%) and one hiding 30 to 50% in 0 to 21%. With rule 9: 15% in 90 to 98%, 20 to 50% in 91 to 100%. Of 13,811 stars that had failed the rule, 2,476 are let in and 2,307 judged; none is above a bar. The three highest are red dwarfs, whose own step near 1.2 micrometres grows with their colour. |
+| [09](test-09-argued-from-the-ideas-side.md) | The paper argued from the idea's side: a second AI instance challenges the paper, each point is counted again and answered. Round 1 of 5 | Six points, five conceded, one in part. Mirrors show the cliff too. The gap at silicon's cutoff searched for the first time, through the offset between the two detectors: no star stands out; a sharp cliff hiding 15% at 1.11 micrometres would have been found in 91 to 96% of the stars of the six patches. An edge with silicon's gradual shape is found in most stars only from 30%. The reddest twentieth of the stars is found far less often (59 to 79% at 15%). The star that holds the highest bar shows a band, not a cliff; the band is not identified. 365 brief dimmings were never tested as eclipses, except three. |
 
 ## Data (assessed 18 November 2026)
 
@@ -186,7 +219,11 @@ The dimming changes smoothly with colour (fine dust), or it is the same in every
 
 ## Plan
 
-In the order I would take them (20 November 2026, after test 08):
+In the order I would take them (20 November 2026, after test 08). **3 December, after round 1 of test 09:**
+the second half of point 0 (fake edges with silicon's shape through every rule) is done; point 3 has had its
+first run (the gap searched through the stored joins, with fakes through the rules that decide whether a star
+is judged; a second check for stars above the bar is still to be made). New, waiting for the owner's yes: the
+partner detector for the 365 stars with brief dimmings (about 22 GB, three and a half hours).
 
 0. Before anything else is added: every fake goes through every rule, from the first selection on (test 08).
    Two things follow from test 08 itself: a trend with colour for the reddest stars, as test 05 made one for
@@ -222,3 +259,12 @@ variable stars in [test 05](test-05-hot-stars-and-gaia-variables.md); the stars 
 alone in [test 06](test-06-stars-that-changed-in-one-detector.md); the checks of the second look as rules in
 [test 07](test-07-second-look-as-rules.md); the scatter rule repaired and the fake cliffs put through every
 rule in [test 08](test-08-the-scatter-rule-and-deep-cliffs.md).
+
+## Paper
+
+A draft of a paper on this idea, written on 29 November 2026 and argued from the idea's side since 3 December
+([test 09](test-09-argued-from-the-ideas-side.md), round 1 of 5 done; round 2 stopped on the owner's word on 3 December, see its section 5.9):
+[`paper-3-color-cutoff/`](../../paper-3-color-cutoff/README.md), "The Color Cutoff: A Signature of
+Megastructures That Let Unused Light Pass". For it the abstract of Wright 2023 was read on 29 November: it
+does not mention collectors that are see-through at some wavelengths, a cutoff, or a step in the spectrum
+(*Known*, the abstract only).

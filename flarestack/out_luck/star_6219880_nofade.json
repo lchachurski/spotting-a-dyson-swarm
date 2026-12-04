@@ -1,0 +1,51 @@
+{
+ "id": "6219880",
+ "threshold": 5.97,
+ "nsim": 20000,
+ "jitter": 0.25,
+ "scatter": 0.0,
+ "windows": {
+  "short": {
+   "score": 1.19,
+   "fade_fit": {
+    "flare_shape": 0.0,
+    "tail_with_energy": 0.0,
+    "tail_common": 0.0,
+    "stretch": 2.25,
+    "tail_hours": 0.5
+   },
+   "sim_score_percentiles": {
+    "50": -0.28,
+    "90": 0.94,
+    "99": 2.17,
+    "99.9": 2.91
+   },
+   "sim_score_max": 3.85,
+   "n_above_threshold": 0,
+   "n_above_threshold_all_checks": 0,
+   "n_at_least_observed": 1356,
+   "n_at_least_observed_all_checks": 0
+  },
+  "long": {
+   "score": 6.11,
+   "fade_fit": {
+    "flare_shape": 0.0,
+    "tail_with_energy": 0.0,
+    "tail_common": 0.0,
+    "stretch": 3.5,
+    "tail_hours": 2.0
+   },
+   "sim_score_percentiles": {
+    "50": -0.63,
+    "90": 1.45,
+    "99": 2.96,
+    "99.9": 4.09
+   },
+   "sim_score_max": 5.19,
+   "n_above_threshold": 0,
+   "n_above_threshold_all_checks": 0,
+   "n_at_least_observed": 0,
+   "n_at_least_observed_all_checks": 0
+  }
+ }
+}

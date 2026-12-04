@@ -17,6 +17,7 @@ earlier papers. Four survived. This repository holds the tests of those four on 
 | `corridor/` | The tool for idea 2: fits the lane's shape around every transit of a planet |
 | `cutoff/` | The tool for idea 3: reads SPHEREx images, measures every star on them, searches the spectra for a cliff |
 | [`page/`](page/README.md) | Source of the public page that explains the four ideas with animations |
+| [`paper/`](paper/README.md) | The paper on idea 1, "The Flare Reflex" |
 
 The public page: https://claude.ai/artifact/WCfzHLkXSgUPzEsEWFVNb1. It stays high level; the notes hold the detail.
 
@@ -60,13 +61,13 @@ rebuild them.
 
 ## About this copy
 
-The work was done from 13 to 27 November 2026 in a private repository. This public repository is a copy of its
-files as of 27 November 2026, without the commit history. The project's dated journal is kept
-privately.
+The work has been done since 13 November 2026 in a private repository. This public repository is a copy of its
+files as of 4 December 2026, without the commit history. The project's dated journal is kept privately, and so
+are first drafts of papers on the other three ideas, which have not been reviewed.
 
 ## Licence
 
 The code (`flarestack/`, `corridor/`, `cutoff/` and the scripts of the page) is under the MIT licence; see
-`LICENSE`. The notes, the page text, the article and the reports are under
+`LICENSE`. The notes, the page text, the paper, the article and the reports are under
 [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/): reuse them freely, with credit.
 The telescope data are not ours; they belong to their archives and are public.

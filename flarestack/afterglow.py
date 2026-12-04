@@ -43,6 +43,14 @@ HALF_MIN, HALF_Z, HALF_RATIO = 12, 2.0, 2.0       # flares needed to split in tw
 SD_FLOOR = 0.5                                    # smallest spread of chance-only scores used when turning a fit into a score
 LEVEL = (0.5, 2.0)                                # allowed ratio of the excess early in the step to the excess late in it
 TURN = (-1.0, 2.0)                                # hours around a whole number of rotations where a step's end is not trusted
+# The repaired search of 28 November 2026. Switched on with FLARESTACK_REPAIR=1 in the environment, so that the worker
+# processes see it too; without it the search is the published one, number for number. Three repairs, after the review of
+# the paper: (1) many more no-flare sets behind each score, so that a score no longer depends on its random draws;
+# (2) the two halves of a star are fitted with the end of the full sample, so that "the same step" means the same end;
+# (3) a step that ends at a half turn of the star is rejected like one that ends at a whole turn.
+REPAIR = os.environ.get('FLARESTACK_REPAIR') == '1'
+NNULL_FULL, NNULL_HALF = (200, 120) if REPAIR else (40, 30)
+TABLE = 'stage2_repaired.csv' if REPAIR else 'stage2.csv'
 
 
 def nnls_grid(G, b):
@@ -70,9 +78,9 @@ def nnls_grid(G, b):
 class Star:
     """One star's curves in one window set (optionally only some of its flares), with the heavy sums done once."""
 
-    def __init__(self, z, w, rec, rng, keep=None, nnull=40):
+    def __init__(self, z, w, rec, rng, keep=None, nnull=None):
         W, cfg = fs.WINDOWS[w], SETS[w]
-        self.w, self.cfg, self.rec, self.rng, self.nnull, self._inj = w, cfg, rec, rng, nnull, {}
+        self.w, self.cfg, self.rec, self.rng, self.nnull, self._inj = w, cfg, rec, rng, (NNULL_FULL if nnull is None else nnull), {}
         idx = np.arange(len(z[w + '_resid'])) if keep is None else np.flatnonzero(keep)
         self.t = t = fs.lags(W)
         self.R = z[w + '_resid'][idx].astype(float)
@@ -126,18 +134,26 @@ class Star:
     def sumsq(self, y):
         return float((self.Wt * y * y).sum())
 
-    def fit(self, b, yy):
+    def fit(self, b, yy, hfix=None):
         """Best improvement from adding a step, over all trial end times, measured against the scatter the
         fade model leaves behind (so a star whose fade the model fits badly does not score high for that alone).
+        With hfix the step's end is not searched for: it is the trial end number hfix.
         Returns (score before calibration, end time, step size, details for plotting)."""
         g3, b3 = nnls_grid(self.G[:, :, 0, :3, :3], b[:, :, 0, :3])
         g4, b4 = nnls_grid(self.G, b)
         best4 = g4.reshape(-1, g4.shape[-1]).max(0)
         f = (best4 - g3.max()) / np.maximum((yy - best4) / self.dof, 1e-12)
-        h = int(np.argmax(f))
+        h = int(np.argmax(f)) if hfix is None else int(hfix)
         q, l = np.unravel_index(int(np.argmax(g4[:, :, h])), g4.shape[:2])
         q3, l3 = np.unravel_index(int(np.argmax(g3)), g3.shape)
         return float(np.sqrt(max(f[h], 0))), float(self.cfg['ends'][h]), float(b4[q, l, h, 3]), (q, l, h, b4[q, l, h], q3, l3, b3[q3, l3])
+
+    def stat_all(self, b, yy):
+        """The score before calibration for every trial end time at once."""
+        g3, _ = nnls_grid(self.G[:, :, 0, :3, :3], b[:, :, 0, :3])
+        g4, _ = nnls_grid(self.G, b)
+        best4 = g4.reshape(-1, g4.shape[-1]).max(0)
+        return np.sqrt(np.maximum((best4 - g3.max()) / np.maximum((yy - best4) / self.dof, 1e-12), 0))
 
     def level(self, y, det):
         """Excess over the fitted fade in the first third of the step, divided by the excess in its last third.
@@ -164,30 +180,50 @@ class Star:
                 d[i] = self.M[i, self.rng.choice(np.flatnonzero(self.have[i]))]
         return d
 
-    def run(self):
+    def run(self, hfix=None):
         self.b_obs, self.yy = self.rhs(self.y), self.sumsq(self.y)
-        s_obs, h_obs, tau_obs, det = self.fit(self.b_obs, self.yy)
-        null = np.array([self.fit(self.rhs(d), self.sumsq(d))[0] for d in (self.draw() for _ in range(self.nnull + 1))])
+        s_obs, h_obs, tau_obs, det = self.fit(self.b_obs, self.yy, hfix)
         # Chance-only fits often find no step at all and score exactly 0, so their spread can be tiny.
         # The floor (about the typical spread across stars) keeps a quiet star from turning a small number into a huge score.
-        self.norm = (null[:-1].mean(), max(null[:-1].std(), SD_FLOOR))
+        if hfix is None:
+            null = np.array([self.fit(self.rhs(d), self.sumsq(d))[0] for d in (self.draw() for _ in range(self.nnull + 1))])
+            self.norm = (null[:-1].mean(), max(null[:-1].std(), SD_FLOOR))
+        else:                                # a fixed end: calibrate every trial end, so that fake steps with other ends can be scored too
+            allh = np.array([self.stat_all(self.rhs(d), self.sumsq(d)) for d in (self.draw() for _ in range(self.nnull + 1))])
+            self.norm_h = (allh[:-1].mean(0), np.maximum(allh[:-1].std(0), SD_FLOOR))
+            self.norm = (float(self.norm_h[0][hfix]), float(self.norm_h[1][hfix]))
+            null = allh[:, hfix]
         return dict(n=self.n, z=(s_obs - self.norm[0]) / self.norm[1], end_h=h_obs, step_ppm=1e6 * tau_obs / self.rec,
                     z_control=(null[-1] - self.norm[0]) / self.norm[1], matched=self.matched, level=self.level(self.y, det))
 
-    def with_step(self, hold, tau_ppm):
+    def with_step(self, hold, tau_ppm, hfix=None):
         """Score and fitted step size after adding a fake step of tau_ppm (at the star) lasting `hold` hours."""
         if hold not in self._inj:
             step = np.broadcast_to(((self.t > 0) & (self.t < hold)).astype(float), self.y.shape)
             self._inj[hold] = (self.rhs(step), float((self.Wt * self.y * step).sum()), float((self.Wt * step).sum()))
         v, a1, a2 = self._inj[hold]
         c = 1e-6 * tau_ppm * self.rec
-        s, end, tau, det = self.fit(self.b_obs + c * v, self.yy + 2 * c * a1 + c * c * a2)
+        s, end, tau, det = self.fit(self.b_obs + c * v, self.yy + 2 * c * a1 + c * c * a2, hfix)
         step = ((self.t > 0) & (self.t < hold)).astype(float)[None, :]
-        return (s - self.norm[0]) / self.norm[1], tau, end, self.level(self.y + c * step, det)
+        norm = self.norm if hfix is None else (self.norm_h[0][hfix], self.norm_h[1][hfix])
+        return (s - norm[0]) / norm[1], tau, end, self.level(self.y + c * step, det)
 
 
 def halves_agree(zl, tl, zh, th):
     return zl >= HALF_Z and zh >= HALF_Z and tl > 0 and th > 0 and 1 / HALF_RATIO <= tl / th <= HALF_RATIO
+
+
+def end_index(w, end):
+    """Which trial end time of window set w a fitted end is."""
+    return int(np.argmin(np.abs(SETS[w]['ends'] - end)))
+
+
+def tied(end, rot_h):
+    """Does the step end where the star's turn alone could end it? Whole turns; in the repaired search half turns too."""
+    if not rot_h:
+        return False
+    marks = [k * rot_h / 2 for k in range(1, 7)] if REPAIR else [k * rot_h for k in (1, 2, 3)]
+    return any(m + TURN[0] <= end <= m + TURN[1] for m in marks)
 
 
 def verdict(z, end, level, rot_h, thr):
@@ -196,7 +232,7 @@ def verdict(z, end, level, rot_h, thr):
         return 'below threshold'
     if not (np.isfinite(level) and LEVEL[0] <= level <= LEVEL[1]):
         return 'not level'
-    if rot_h and any(k * rot_h + TURN[0] <= end <= k * rot_h + TURN[1] for k in (1, 2, 3)):
+    if tied(end, rot_h):
         return 'tied to rotation'
     return 'ok'
 
@@ -208,7 +244,7 @@ def build(z, w, rec, rng):
     group = [Star(z, w, rec, rng)]
     if len(ed) >= HALF_MIN:
         big, late = ed > np.median(ed), tp > np.median(tp)
-        group += [Star(z, w, rec, rng, keep=k, nnull=30) for k in (~big, big, ~late, late)]
+        group += [Star(z, w, rec, rng, keep=k, nnull=NNULL_HALF) for k in (~big, big, ~late, late)]
     return group
 
 
@@ -218,7 +254,8 @@ def smallest_found(group, hold, thr, rot_h):
         za, _, end, lev = group[0].with_step(hold, TAUS[i])
         if len(group) == 1 or verdict(za, end, lev, rot_h, thr) != 'ok':
             return False
-        r = [g.with_step(hold, TAUS[i]) for g in group[1:]]
+        hfix = end_index(group[0].w, end) if REPAIR else None
+        r = [g.with_step(hold, TAUS[i], hfix) for g in group[1:]]
         return halves_agree(r[0][0], r[0][1], r[1][0], r[1][1]) and halves_agree(r[2][0], r[2][1], r[3][0], r[3][1])
     if not found(len(TAUS) - 1):
         return None
@@ -254,7 +291,11 @@ def search(z, meta, rec, rng):
         if w + '_resid' not in z.files or len(z[w + '_resid']) < 8 or len(z[w + '_null']) < 30:
             continue
         g = groups[w] = build(z, w, rec.get(w, 1.0), rng)
-        r = [s.run() for s in g]
+        if REPAIR:                              # the halves get the end that the full sample chose
+            r = [g[0].run()]
+            r += [s.run(end_index(w, r[0]['end_h'])) for s in g[1:]]
+        else:
+            r = [s.run() for s in g]
         row.update({'n_' + w: r[0]['n'], 'z_' + w: round(r[0]['z'], 2), 'end_%s_h' % w: r[0]['end_h'], 'step_%s_ppm' % w: round(r[0]['step_ppm']),
                     'zc_' + w: round(r[0]['z_control'], 2), 'same_phase_noise_' + w: 'yes' if r[0]['matched'] else 'no',
                     'level_' + w: None if not np.isfinite(r[0]['level']) else round(float(r[0]['level']), 2)})
@@ -367,7 +408,7 @@ def main():
     if a.show:
         return show(a.out_dir, a.show)
     skip = {l.split()[0] for l in open(a.skip) if l.strip() and not l.startswith('#')} if a.skip else set()
-    table = os.path.join(a.out_dir, 'stage2.csv')
+    table = os.path.join(a.out_dir, TABLE)
     scores = lambda rs, kind: np.array([r[k] for r in rs for k in (kind + '_short', kind + '_long') if k in r])
     limit = lambda rs: a.threshold or max(5.0, float(scores(rs, 'zc').max()) + 0.5)          # above everything that chance produced
     if a.reuse:

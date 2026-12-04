@@ -26,7 +26,8 @@ Existed already (*Known*):
 - **Machines that draw on a star's wind or spin.** A satellite that takes power from the solar wind
   ([Harrop and Schulze-Makuch 2010](https://www.cambridge.org/core/journals/international-journal-of-astrobiology/article/abs/solar-wind-power-satellite-as-an-alternative-to-a-traditional-dyson-sphere-and-its-implications-for-remote-detection/DF6FBB8CDCA6C74B31EEF900494497DA)), to be found by the disturbance it leaves in the wind. Structures that
   draw off a star's spin ([Torlakcik 2026](https://arxiv.org/abs/2607.07781)), to be found by a star that turns
-  too slowly.
+  too slowly; for one of its three designs the paper also predicts a possible radio excess (see the check of
+  28 November below).
 - In the standard list of megastructure signs ([Wright and others 2016](https://arxiv.org/abs/1510.04606v2)) magnetic fields appear only as a
   force on the structures.
 
@@ -40,6 +41,19 @@ Searches of 12 and 13 November 2026, five, the fewest of the four; none found a 
 emission from its star: megastructure Alfvén wing, sub-Alfvénic obstacle · Dyson swarm magnetosphere, unipolar
 inductor · electrodynamic tether megastructure · auroral maser technosignature · solar-wind power satellite.
 The closest papers were opened again on 19 November 2026.
+
+**Checked again for an exact match on 28 November 2026** (asked by the owner). Four more searches: no exact
+match, but the nearest paper is nearer than we had written. [Torlakcik 2026](https://arxiv.org/abs/2607.07781)
+was opened in full (*Known*): of its three designs for drawing off a star's spin, one is a conducting array
+spread through the star's wind, and for that one the paper predicts a possible radio excess as a second sign,
+to be looked for with radio telescopes. It does not use the current system that Io drives, says nothing on
+whether the radio would be steady or come and go, and does not compare it with what a planet could do. So
+"a conducting array near a star may show extra radio" was in print in July 2026. Not found: a swarm that
+keeps the star's poles lit with no orbital beat, and the strength test against a hidden planet. A review of
+radio from stars and their planets notes, by a search result that we did not open, that even a bare
+conducting body such as a metal asteroid sets up the same current system
+([arXiv:2409.16038](https://arxiv.org/abs/2409.16038)). The page still describes Torlakcik's signs as "a star
+that turns too slowly" only; changing the page needs the owner's word.
 
 ## Does the physics hold up?
 
@@ -155,3 +169,35 @@ AI work for a reader of the files and the note.
 What it could show: a beat that matches a planet rules a swarm out for that star. A steady signal with no beat
 would not prove one, because an unseen small planet with a strong magnetic field is the natural look-alike and
 nobody has worked out what a swarm would really give.
+
+## The estimate written out (29 November 2026)
+
+The numbers above ("0.3 to 30 mJy", "30 to 360 watts", "weeks to months") come from a first rough calculation
+of 12 November that was not written down. For the note on this idea the calculation was made again with
+every input stated (`paper-4-radio-glow/figures/make_figures.py`, printout `paper-4-radio-glow/numbers.txt`).
+*Worked out*, with the formulas of [Turnpenney and others 2018](https://arxiv.org/abs/1801.01324)
+(equations 1, 3, 8, 9 and 10, read in the paper itself on 29 November):
+
+- Star: 0.3 of the Sun's mass and width, 3,200 K, turning once in 10 days, a magnetic field of 100 to
+  1,000 gauss at its surface that falls off as a dipole, a wind like the Sun's (2e-14 solar masses a year,
+  300 km/s).
+- Swarm at 10 star radii (2.1 million km): panels at 850 K; field 0.1 to 1 gauss; the wind passes a panel at
+  320 km/s, 0.03 to 0.3 of the speed of magnetic waves there, so the effect works. At 20 star radii and the
+  weaker field it no longer does.
+- Power carried off along the field: 16 to 160 watts for each square metre of panel, 0.03 to 0.3% of the
+  starlight falling on it.
+- A swarm that blocks a thousandth of the starlight, with one part in a hundred of that power turned into
+  radio waves: 21 mJy at 33 light-years, whatever the field, times a factor xi between 0 and 1 for how well
+  many thin panels couple to the wind. For xi from 0.03 to 1: 0.6 to 21 mJy. Planets: up to 0.01 mJy steadily
+  (*Known*, the same paper).
+- The brake: 19 to 190 millionths of a pascal along the orbit, about the pressure of the starlight there. A
+  panel of 5 grams per square metre spirals in within six weeks to a year; one of 1 kg per square metre
+  within 23 to 230 years.
+
+*Guess*, as before: xi. Nobody has worked out how a cloud of thin conductors exchanges current with the wind.
+
+## Paper
+
+A first draft of a short note, written on 29 November 2026 and not reviewed:
+[`paper-4-radio-glow/`](../../paper-4-radio-glow/README.md), "The Radio Glow That Never Switches Off: A
+Signature of Megastructures That Conduct". It reports no observation.

@@ -44,6 +44,22 @@ post-flare dip · flux below pre-flare level, statistical study · infrared flar
 Why not 100%: the neighbouring ideas are close, and a paper we missed could have joined them. The closest
 papers were opened again on 19 November 2026 to check the descriptions above.
 
+**Checked again for an exact match on 28 November 2026** (asked by the owner: "I know others are similar, I
+asking for exact match"). Seven more searches, and two reviews read in part: no exact match. The nearest
+things found (*Known* for what each source says):
+
+- The standard list of odd transits has "variable depths" from "changes in shape or orientation" of a
+  structure, with no trigger named ([Wright and Kipping 2019](https://arxiv.org/abs/1907.07830), table 1,
+  opened in full).
+- A 2026 review mentions transit depths that change through moving parts of a structure
+  ([Vidal and others 2026](https://arxiv.org/abs/2605.21093), read in part).
+- A simulation on GitHub in which the satellites of a made-up swarm dodge a gas cloud thrown out by the Sun
+  and return to their places, with nothing on how that looks from outside
+  ([quantum-dyson-swarm-3d](https://github.com/sc4nd1/quantum-dyson-swarm-3d), no date shown).
+
+So swarm parts that react to an outburst exist as an engineering notion. A star that is brighter by a fixed
+step after each big flare, used as a way to find a swarm, was not found.
+
 ## Does the physics hold up?
 
 Our judgement: about 75% sure that the signal would come out as described, if a swarm behaved this way
@@ -162,7 +178,13 @@ on the 2022 storm, NASA's page and Curdt and Fleck.
 1. **A flat step with a sudden end.** The star sits a fixed amount above normal, then snaps back.
 2. **The same step every time.** Its height is the share of starlight the swarm was blocking. A bigger flare
    does not make it taller. The reflex is all or nothing: below some danger level nothing happens.
-3. **Heat glow that falls below normal** while the panels are edge-on. Dust has to get hotter.
+3. **Heat glow that falls below normal** while the panels are edge-on. Dust has to get hotter. Since 3
+   December ([test 10](test-10-infrared-records.md), 5.13, *Worked out*): this drop would show from most
+   directions, not only from the swarm's plane, and for a thin belt it is about as large as the visible step
+   once the star's own uncovered light is counted. Tested once, at 3.4 and 4.6 micrometres
+   ([test 15](test-15-infrared-after-flares.md)): no drop after the flares of about 250 stars. At these
+   wavelengths only a warm swarm all around a star would show; for a belt seen from its plane and for cool
+   swarms the test cannot decide.
 
 ## What would kill it
 
@@ -193,6 +215,9 @@ on the 2022 storm, NASA's page and Curdt and Fleck.
 | [09 TESS flare stars from a third catalogue](test-09-tess-third-catalogue.md) | 776 new; 2,678 searched in all (1,999 testable) | done, open | Search over all TESS stars with all their data: TIC 176980970 still passes every check; TIC 420113351 newly passes and leans natural; TIC 270491761 no longer passes. |
 | [10 the heat glow: what infrared records exist](test-10-infrared-records.md) | the 8 flagged stars | done, open | The third sign is untested and cannot be tested with what exists: 2 of 280 big flares have one infrared exposure in the 8 hours after the peak, and one exposure is good to 1.5 to 4% where a swarm of this size could change the light by about 1%. The steady 12-micrometre brightness of TIC 176980970 is ordinary (+3%, spread 4.5%): against panels near room temperature, silent on hot ones. Added on 23 November (sections 5.10 and 5.11): what the infrared would show through a flare, what would improve each open case, and what a steady measurement can do. |
 | [11 is the end of the extra light tied to the star's turn?](test-11-half-turn-check.md) | TIC 176980970 | done, open | The turn of 14.7 hours is certain. A patch that turns out of sight should last a different time after each flare, and it does not: the average fits one length for every flare better, and flares for which a patch on the spotted side would be gone early still show the light late (2.9 sigma). Whether light comes back one turn later is not settled. The half-turn match looks like a coincidence, not a cause. |
+| [12 how often a fading afterglow passes for a step by luck](test-12-luck-check.md) | all 2,678 TESS and 2,236 Kepler stars, saved records only | done | A simulated control, the standard way to measure a search's false-alarm rate: fake stars with an ordinary fade, the star's real noise and no step. They score far above the no-flare curves the threshold was set on. About 1.0 star per TESS search and 1.6 per Kepler search pass all five checks by chance; we found two in each. The review of the paper then explained KIC 6219880 (its light lasts longer after bigger flares) and showed that the extra light of TIC 176980970 ends at half a turn of the star, which luck gives in 1.5% of cases: the star itself is the likeliest cause. The upper limits stand. |
+| [13 the search run again with its checks repaired](test-13-repaired-search.md) | all 2,678 TESS and 2,236 Kepler stars, saved records only | done | Three repairs (steadier calibration, both halves at one end, half turns of the star rejected) and a pass mark set against simulated afterglows: 9.2 for TESS, 8.3 for Kepler. No star passes. Nine stars score above the marks and each fails a check. The four stars flagged before score 7.7, 6.9, 6.0 and 5.3. Upper limits: fewer than 0.38% of testable TESS stars have a step of 0.2% lasting 3 hours; fewer than 0.29% of Kepler stars one of 0.1% lasting 6 hours. |
+| [15 the infrared after flares, and dips in the infrared alone](test-15-infrared-after-flares.md) | 4,889 of the 4,914 stars of the final search: 3.1 million WISE and NEOWISE exposures | done | No drop. After the largest flares of about 250 TESS stars the infrared is brighter by 1.3% (3.4 micrometres) and 0.9% (4.6) in the first hour and back at its level from hour 4 on (+0.02 ± 0.11% at 4.6 micrometres in hours 4 to 8). A warm swarm all around the star, of the example's size, would have given −0.84 to −0.92% there: at most 24% of these stars can have one. For a belt seen from its plane and for cool swarms both readings predict no visible change at these wavelengths: not settled. Runs of low infrared exposures of the swarm's sign: 31, against 25 by chance and 41 for the mirror image. Asked by the owner whether a dip could have eaten part of the flare's rise: from hour 1 on there is no sign of one (where the flare's visible light has faded the infrared is not low). In the first hour it cannot be decided: the infrared rise expected from the visible light changes threefold with the flare temperature assumed (10,000 K in visible light, below 5,300 K in the infrared by JWST), and the rise seen lies in between. |
 
 Tool: [`flarestack/`](../../flarestack/README.md).
 
@@ -238,6 +263,38 @@ Tool: [`flarestack/`](../../flarestack/README.md).
   side would be gone before 5.25 hours still show +0.17% ± 0.06% at 5.25 to 7.5 hours. Whether some light
   comes back one turn later is open: +0.05% ± 0.03%. So "it ends at half a turn" counts for less against a
   swarm than test 03 gave it; it does not count for one.
+
+- **The false-alarm check of 28 November and the review of the paper** ([test 12](test-12-luck-check.md))
+  change how the two open stars are read (*Worked out*).
+  - The search set its threshold on curves with no flare in them. Fake stars with an ordinary fading afterglow
+    and real noise, and no step, score far higher, and about one star per TESS search and 1.6 per Kepler search
+    pass all five checks by chance. So "chance alone never scored this high" (the telescope section below,
+    24 November) no longer holds: it was true only for no-flare curves.
+  - **KIC 6219880 is explained** and no longer open: its extra light lasts longer after its bigger flares
+    (3.1 sigma), as an afterglow does, and with one common end for both halves it fails the check "same after
+    smaller and bigger flares".
+  - **TIC 176980970 is the one star left.** A pass at its score somewhere among 2,000 stars turns up in 27% of
+    simulated searches, and its pass depends on single flares and on the random draws of the calibration (80%
+    of 60 reruns). But its extra light ends at half a turn of the star, which lucky steps do in only 1.5% of
+    cases and a swarm has no reason to do (a coincidence of about 1 in 10). Light that turns with the star
+    does not explain it better: it should last a different time after each flare, and it passes for the step
+    we see in about 1% of tries or fewer (tests 11 and 12; the owner's objection of 28 November). No reading
+    explains everything, and the three cannot be put in order by calculation. An order given earlier that day
+    ("something on the turning star" first, luck second, a swarm last) is withdrawn. The half turn itself
+    carries little weight (the owner's argument of 28 November, evening): for the same two end times a lucky
+    false step ends there in 1.5% of cases and a step of unrelated length in 12%, and the half-turn rule of
+    the final search decides nothing for this star (7.67 against a pass mark of 9.2). What keeps the star
+    from being a candidate is the 27%.
+  - The upper limits stand, with one change: for Kepler they are quoted at 0.1% lasting 6 hours (fewer than
+    0.25% of testable stars), because two flagged stars sit below 0.05%.
+  - **The search was run again on all stars with its checks repaired** ([test 13](test-13-repaired-search.md)):
+    no star passes. That is where idea 1 stands: no sign of the reflex at the sizes the search can see, and
+    one star, TIC 176980970, with real extra light after its big flares that ends at half a turn of the star.
+  - The paper (`paper/paper.pdf`) is written on this footing.
+  - **The third sign was tested once, in the infrared records that exist**
+    ([test 15](test-15-infrared-after-flares.md), 4 December): after the largest flares of about 250 TESS
+    stars the infrared rises by about 1% and returns to its level; there is no drop. That limits warm
+    swarms all around a star (at most 24% of these stars) and says nothing about belts and cool swarms.
 
 ## The two open stars beside the Sun, and where a swarm would sit (23 November 2026)
 
@@ -756,7 +813,9 @@ Sources, opened on 25 November 2026:
 | Check for steps that end at half a turn; steadier threshold | cleaner list of flagged stars | search step only, about 25 to 60 minutes |
 | Keep every flare in stage 1, then fit "switch or growth" for every star | the right test for a reflex with a danger level | everything fetched again: 65 GB and more, 2 hours and more |
 | Kepler 1-minute stars | a few stars with very many flares | not sized yet |
-| Infrared arm (prediction 3) with NEOWISE, all testable stars together | what ordinary flare stars do in the infrared in the hours after a big flare; it cannot test a single star | started as [test 10](test-10-infrared-records.md) for the eight flagged stars: 2 overlaps in 280 flares. For all stars: a few minutes of archive queries per hundred stars, not sized further |
+| Infrared arm (prediction 3) with NEOWISE, all testable stars together | what ordinary flare stars do in the infrared in the hours after a big flare; it cannot test a single star | started as [test 10](test-10-infrared-records.md) for the eight flagged stars: 2 overlaps in 280 flares. For all stars: done as [test 15](test-15-infrared-after-flares.md) |
+| The infrared alone, on our own 4,914 flare stars, from the NEOWISE exposures (the owner's idea of 3 December; `notes/questions.md`, section 8, follow-up) | (a) whether any visit of any star holds a run of low infrared measurements over three hours or more; (b) all exposures that fall in the hours after a recorded flare, added up over all stars: what the average flare star does, to roughly 0.1 to 0.2% (*Guess*). The first test of the third sign. It reaches only dips of about 5% in a single star | done on 3 and 4 December as [test 15](test-15-infrared-after-flares.md): no drop after flares (TESS stars, 4.6 micrometres, hours 4 to 8: +0.02 ± 0.11%); the infrared rises by about 1% in the first hour; runs of low exposures of the swarm's sign are no more frequent than chance. Not settled for belts and cool swarms |
+| The infrared in the hours after flares on a star that has the records: TRAPPIST-1, 20 days of Spitzer at 4.5 micrometres with three flares, five in all (looked up on 3 December; `notes/questions.md`, section 8) | whether the light sits below its level before the flare in the hours after; the infrared sign needs no visible step. One star that is not ours, three to five flares, and at 4.5 micrometres only panels hotter than about 600 K would show | not started, needs the owner's yes. Download not sized: about 4 GB if the raw frames are needed (*Guess*), far less if a ready-made light curve exists with the papers (not checked). AI work one to three hours with a ready-made light curve |
 | A JWST proposal for the steady heat glow of TIC 176980970 (5 to 21 micrometres, no flare needed) | excludes panels cooler than roughly 700 K if it finds no extra light; it cannot confirm a swarm, because dust glows too (test 10, 5.11) | a proposal to the Space Telescope Science Institute; nothing drafted |
 | More big flares of TIC 176980970 from TESS, and the search run again | whether the step keeps its height whatever the flare's size; about 50 big flares are needed, 14 are in hand | waiting: 4.4 to 6.4 more years of TESS data on this star; a re-run is minutes. TESS does not see the star from sector 99 to sector 120 (to August 2027), and no return is published (24 November, section above) |
 

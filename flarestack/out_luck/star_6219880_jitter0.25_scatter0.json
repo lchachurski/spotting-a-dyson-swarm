@@ -1,0 +1,153 @@
+{
+ "id": "6219880",
+ "threshold": 5.97,
+ "nsim": 20000,
+ "jitter": 0.25,
+ "scatter": 0.0,
+ "windows": {
+  "short": {
+   "score": 1.19,
+   "fade_fit": {
+    "flare_shape": 0.12160530237394368,
+    "tail_with_energy": 0.0,
+    "tail_common": 0.008455802931947394,
+    "stretch": 2.25,
+    "tail_hours": 0.5
+   },
+   "sim_score_percentiles": {
+    "50": 1.1,
+    "90": 2.41,
+    "99": 3.63,
+    "99.9": 4.56
+   },
+   "sim_score_max": 5.76,
+   "n_above_threshold": 0,
+   "n_above_threshold_all_checks": 0,
+   "n_at_least_observed": 9196,
+   "n_at_least_observed_all_checks": 2
+  },
+  "long": {
+   "score": 6.11,
+   "fade_fit": {
+    "flare_shape": 0.03240470273324084,
+    "tail_with_energy": 0.00011309650530441721,
+    "tail_common": 0.0006953637436246777,
+    "stretch": 3.5,
+    "tail_hours": 2.0
+   },
+   "sim_score_percentiles": {
+    "50": 2.16,
+    "90": 3.78,
+    "99": 5.19,
+    "99.9": 6.69
+   },
+   "sim_score_max": 8.17,
+   "n_above_threshold": 49,
+   "n_above_threshold_all_checks": 31,
+   "n_at_least_observed": 38,
+   "n_at_least_observed_all_checks": 25
+  }
+ },
+ "leave_one_out": {
+  "window": "long",
+  "n_flares": 15,
+  "scores": [
+   5.79,
+   6.58,
+   5.42,
+   6.74,
+   6.69,
+   5.87,
+   5.2,
+   5.88,
+   4.89,
+   5.68,
+   5.67,
+   5.36,
+   5.0,
+   4.79,
+   5.18
+  ],
+  "ends_h": [
+   5.0,
+   5.0,
+   5.0,
+   5.0,
+   5.0,
+   5.0,
+   5.0,
+   5.0,
+   5.0,
+   5.0,
+   5.0,
+   5.0,
+   5.0,
+   5.0,
+   5.0
+  ],
+  "steps_ppm": [
+   160,
+   172,
+   152,
+   146,
+   166,
+   176,
+   157,
+   160,
+   160,
+   173,
+   171,
+   173,
+   174,
+   159,
+   171
+  ],
+  "verdicts": [
+   "below threshold",
+   "candidate",
+   "below threshold",
+   "not the same every time",
+   "not the same every time",
+   "below threshold",
+   "below threshold",
+   "below threshold",
+   "below threshold",
+   "below threshold",
+   "below threshold",
+   "below threshold",
+   "below threshold",
+   "below threshold",
+   "below threshold"
+  ]
+ },
+ "bootstrap": {
+  "window": "long",
+  "n": 1000,
+  "score_percentiles": {
+   "2.5": 2.49,
+   "16": 3.57,
+   "50": 5.19,
+   "84": 6.61,
+   "97.5": 7.88
+  },
+  "share_above_threshold": 0.29,
+  "verdicts": {
+   "below threshold": 710,
+   "not level": 27,
+   "not the same every time": 85,
+   "candidate": 136,
+   "not repeatable": 42
+  },
+  "end_h_percentiles": {
+   "16": 5.0,
+   "50": 5.0,
+   "84": 5.0
+  },
+  "step_ppm_percentiles": {
+   "16": 107.0,
+   "50": 143.0,
+   "84": 174.0
+  },
+  "share_same_end": 0.923
+ }
+}

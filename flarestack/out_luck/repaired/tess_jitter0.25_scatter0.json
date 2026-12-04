@@ -1,0 +1,72 @@
+{
+ "out_dir": "out_v3",
+ "stars": 2680,
+ "nsim": 400,
+ "jitter": 0.25,
+ "scatter": 0.0,
+ "threshold": 6.67,
+ "seconds": 2491,
+ "draws": 2034000,
+ "score_percentiles": {
+  "50": 0.66,
+  "90": 2.72,
+  "99": 4.86,
+  "99.9": 7.28,
+  "99.99": 10.69
+ },
+ "score_max": 19.07,
+ "threshold_5": {
+  "draws_above": 17456,
+  "draws_all_checks": 1582,
+  "candidates_per_search_mean": 3.9475,
+  "searches_with_one_or_more": 0.9725,
+  "searches_with_two_or_more": 0.8925
+ },
+ "threshold_5.5": {
+  "draws_above": 10334,
+  "draws_all_checks": 970,
+  "candidates_per_search_mean": 2.4225,
+  "searches_with_one_or_more": 0.9,
+  "searches_with_two_or_more": 0.7075
+ },
+ "threshold_6": {
+  "draws_above": 6428,
+  "draws_all_checks": 586,
+  "candidates_per_search_mean": 1.465,
+  "searches_with_one_or_more": 0.7425,
+  "searches_with_two_or_more": 0.435
+ },
+ "threshold_6.67": {
+  "draws_above": 3438,
+  "draws_all_checks": 296,
+  "candidates_per_search_mean": 0.74,
+  "searches_with_one_or_more": 0.53,
+  "searches_with_two_or_more": 0.1625
+ },
+ "threshold_7": {
+  "draws_above": 2536,
+  "draws_all_checks": 209,
+  "candidates_per_search_mean": 0.5225,
+  "searches_with_one_or_more": 0.42,
+  "searches_with_two_or_more": 0.085
+ },
+ "threshold_7.5": {
+  "draws_above": 1684,
+  "draws_all_checks": 112,
+  "candidates_per_search_mean": 0.28,
+  "searches_with_one_or_more": 0.235,
+  "searches_with_two_or_more": 0.04
+ },
+ "threshold_8": {
+  "draws_above": 1161,
+  "draws_all_checks": 71,
+  "candidates_per_search_mean": 0.1775,
+  "searches_with_one_or_more": 0.1475,
+  "searches_with_two_or_more": 0.0275
+ },
+ "highest_score_per_search_percentiles": {
+  "5": 7.98,
+  "50": 10.2,
+  "95": 15.07
+ }
+}

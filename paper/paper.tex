@@ -1,0 +1,586 @@
+% The flare reflex: a signature of megastructures that react to their star.
+% Build: tectonic --keep-intermediates paper.tex
+% Numbers: paper_numbers.py (writes numbers_luck.tex) and ../flarestack/extra/review_checks.py; figures: figures/make_figures.py
+\documentclass[twocolumn]{aastex631}
+
+\usepackage{amsmath}
+\usepackage{xurl}
+% let text share a page with a large figure or table, so that no float sits alone on a half-empty page
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\dbltopfraction}{0.92}
+\renewcommand{\floatpagefraction}{0.95}
+\renewcommand{\dblfloatpagefraction}{0.95}
+\renewcommand{\textfraction}{0.06}
+\newcommand{\tess}{\textit{TESS}}
+\newcommand{\kepler}{\textit{Kepler}}
+\newcommand{\gaia}{\textit{Gaia}}
+\newcommand{\wise}{\textit{WISE}}
+\newcommand{\jwst}{\textit{JWST}}
+\newcommand{\teff}{T_{\rm eff}}
+\newcommand{\tend}{t_{\rm end}}
+\newcommand{\ED}{\mathrm{ED}}
+\newcommand{\rsun}{R_\odot}
+\newcommand{\lsun}{L_\odot}
+\newcommand{\msun}{M_\odot}
+\newcommand{\ticA}{TIC~176980970}
+\newcommand{\kicB}{KIC~6219880}
+
+% Numbers of the simulated searches and of the infrared estimate; written by paper_numbers.py
+\input{numbers_luck.tex}
+
+% Start a new column before a heading only if fewer than #1 lines are left in this one (no heading alone at the foot of a column)
+\newcommand{\roomfor}[1]{\par\vskip 0pt plus #1\baselineskip\penalty-200\vskip 0pt plus -#1\baselineskip}
+\let\origsection\section \let\origsubsection\subsection
+% A subsection that follows a section heading directly stays with it (no break between the two headings)
+\makeatletter
+\renewcommand{\section}{\roomfor{9}\origsection}
+\renewcommand{\subsection}{\if@nobreak\else\roomfor{6}\fi\origsubsection}
+\makeatother
+
+\shorttitle{The flare reflex}
+\shortauthors{Chachurski}
+
+\begin{document}
+
+\title{The Flare Reflex: A Signature of Megastructures That React to Their Star}
+
+\author{Lukasz Chachurski}
+\affiliation{Independent researcher}
+
+\begin{abstract}
+Searches for megastructures have sought passive signatures: infrared excess and anomalous transits. We propose and test an active one, the flare reflex. If a swarm of collectors turned edge-on for hours after each large flare, the star would brighten by the fraction of its disk they had covered: a plateau that is level, ends abruptly and, if the whole swarm reacted, repeats at the same height, where a flare's own decay fades. In the infrared the star would dim instead. We search the \tess\ and \kepler\ light curves of 4914 flare stars for the plateau, and three million \wise\ exposures of the same stars for the dimming. Fewer than 0.7\% of the stars with enough flares show a plateau of $0.2\%$ lasting 3 to 10\,hr (95\% confidence), and after flares the infrared rises and returns to its level with no dip. One star, \ticA, shows a level excess after its 14 largest flares that is within the reach of chance. It ends at half the star's rotation period: perhaps a coincidence, but one we cannot explain. More flares of that star, and infrared light followed through single flares, would decide.
+\end{abstract}
+
+\keywords{Stellar flares --- Flare stars --- Time domain astronomy --- Technosignatures --- Search for extraterrestrial intelligence}
+
+\section{Introduction} \label{sec:intro}
+
+\citet{dyson1960} pointed out that a civilization that collects a large part of its star's output would re-radiate it in the infrared, and searches for such waste heat, or for the dimming of the star itself, have used \textit{IRAS}, \gaia, 2MASS and \wise\ photometry \citep{carrigan2009, wright2014, zackrisson2018, suazo2024}. A second family of signatures concerns structures in transit \citep{arnold2005}; \citet{wright2016} listed ten ways in which megastructures would differ from planets there, with the natural sources of each. In these signatures the structure is passive: it absorbs, re-emits or occults. An active signature has been proposed for transits, in which lasers hide or advertise a planet \citep{kipping2016}. Stellar flares have been proposed as a probe of passive circumstellar material, through optical light echoes from disks \citep{king2025} and through the thermal echo of a debris disk heated by a superflare \citep{arimatsu2022}. \citet{lingam2017} proposed a magnetic shield against flare-driven particles and argued that shields built by others would be technosignatures; the shield stays in place and does not respond to individual events.
+
+Here we consider a structure that reacts to a flare. We call such a reaction a flare reflex, and use the same name for the signature it would leave in a light curve. Our own spacecraft change attitude or configuration to protect their solar arrays: Solar Orbiter tilts its arrays away from the Sun near perihelion, and Parker Solar Probe retracts most of its arrays behind its heat shield.\footnote{ESA, 2 April 2024, \url{https://www.esa.int/Enabling_Support/Operations/Solar_Orbiter_prepared_for_worst-case_scenario}; NASA, \url{https://svs.gsfc.nasa.gov/12946}. Both accessed in November 2026.} In a geomagnetic storm in February 2022 SpaceX flew newly launched Starlink satellites edge-on to reduce drag.\footnote{As reported by Space.com on 9 February 2022, \url{https://www.space.com/spacex-starlink-satellites-lost-geomagnetic-storm}; accessed in November 2026.} \citet{lacki2025} argued that a swarm dense enough to be detectable is destroyed by a collisional cascade once its guidance fails, so that a long-lived swarm implies active control of its elements. None of this shows that builders of a swarm would react to flares; it shows that our own spacecraft already react in this way, which makes the observable consequence worth a test.
+
+Whatever the reaction, if it changes the area that the collectors present to the star, it changes the area they present to an observer who sees them in transit, and the star brightens by the fraction of its disk that is uncovered. We are not aware of earlier work that proposes or searches for this signature.\footnote{Web and arXiv searches on 12, 13, 19 and 28 November 2026 combined megastructure or Dyson swarm with flare response, reorientation, edge-on collectors and space weather, and technosignature with post-flare light curves and stacking; the full list is in the repository.} It is not among the transit signatures of \citet{wright2016}. Stacking of flares is an established technique for building flare templates and studying average flare shapes \citep{davenport2014, tovarmendoza2022, seli2025}, but there each flare is first scaled to a common amplitude and duration, which would smear out an excess of fixed height.
+
+A first version of the search set its threshold on flare-free data and flagged four stars, about as many as ordinary flare decays produce by chance; that failure is one of the results (Section~\ref{sec:firstresults}). The final version sets its threshold against simulated decays and flags no star. One of the four, \ticA, is not explained by vetting and is examined in Section~\ref{sec:natural}. The signature has a counterpart in the infrared, of opposite sign to a flare, which we test with \wise\ exposures of the same stars (Section~\ref{sec:infrared}).
+
+\section{The prediction} \label{sec:prediction}
+
+\subsection{Geometry and height}
+
+Collectors in transit that face the star are seen face-on by the observer. If they cover a fraction $f$ of the disk (we neglect limb darkening), turning them edge-on to the star turns them edge-on to the observer and raises the observed flux by $f/(1-f)\simeq f$. Other reactions give the same signature at lower amplitude. A flat collector that tumbles about an axis perpendicular to the line of sight presents $2/\pi$ of its area on average, and one that tumbles isotropically presents half, so the flux rises by $0.36f$ and $0.5f$; folding reduces the area directly.
+
+\subsection{Signatures}
+
+A response that is switched on by a flare and switched off some hours later predicts the following (Figure~\ref{fig:prediction}).
+
+\begin{enumerate}
+\item \textit{A plateau.} The flux sits a constant amount $f$ above the pre-flare level and returns to it abruptly at a time $\tend$ after the flare.
+\item \textit{The same height every time.} The height is a property of the swarm and not of the flare. Above some flare energy every flare is followed by the same plateau; below it there is none.
+\item \textit{The color of the photosphere.} Opaque collectors uncover starlight, so the fractional excess is the same at all optical wavelengths. Flare continuum emission is much bluer than the photosphere of a cool star \citep{kowalski2024}.
+\item \textit{A drop in thermal emission.} Collectors that intercept less starlight cool. The thermal emission of a sheet with an areal density of 1\,kg\,m$^{-2}$ halves within about a minute at 300\,K and within seconds at 1000\,K, and that of a thinner sheet faster, so the infrared emission of the swarm falls for as long as the optical plateau lasts (Figure~\ref{fig:prediction}c). Heated dust does the opposite \citep{arimatsu2022}.
+\end{enumerate}
+
+The first two signatures are tested with single-band photometry in Sections~\ref{sec:method} to \ref{sec:natural}. The fourth is the most direct, because a swarm and a flare move the infrared flux in opposite directions; Section~\ref{sec:infrared} works it out and tests it with the infrared exposures that exist. The second assumes the simplest reaction, all or nothing. A swarm that turned only the collectors in the path of the ejecta would give a plateau after some flares only, and one that turned more of them after larger flares a plateau that grows with flare energy, as a decay does.
+
+\begin{figure*}
+\centering
+\includegraphics[width=0.92\textwidth]{figures/fig1_prediction.pdf}
+\caption{The prediction, schematically. (a) Collectors in transit cover a fraction $f$ of the stellar disk; after a large flare they present their edges to the star and therefore to the observer. (b) In the average of many flares the ordinary decay (orange) is joined by a plateau of height $f$ that ends abruptly at $\tend$ (blue). The height does not depend on the energy of the flare. (c) In the mid-infrared a flare adds light (orange), whereas collectors that have turned intercept less, cool and emit less, so the star with its swarm is fainter until $\tend$ (blue). The depth is the swarm's share of the light at that wavelength, less $f$ (Section~\ref{sec:infrared}). Panels (b) and (c) are not drawn to one scale.}
+\label{fig:prediction}
+\end{figure*}
+
+\subsection{Time scales}
+
+We do not predict $\tend$; two time scales bound what is plausible. A thin sheet can be turned by radiation pressure alone. For a square sheet of side $L$ and areal density $\sigma$ with one half reflecting and the other absorbing, the torque is $FL^{3}/8c$ in a flux $F$, and at constant torque a rest-to-rest turn through $90^\circ$ takes
+\begin{equation}
+\begin{split}
+t_{\rm turn}\simeq 3.6\,{\rm min}\;&\left(\frac{\sigma}{5\,{\rm g\,m^{-2}}}\right)^{1/2}\left(\frac{L}{10\,{\rm m}}\right)^{1/2}\\
+&\times\left(\frac{F}{1361\,{\rm W\,m^{-2}}}\right)^{-1/2}.
+\end{split}
+\end{equation}
+The torque falls as the sheet turns, so the true time is a few times longer: about ten minutes for sheets of tens of meters and several hours for sheets of 10\,km at the flux the Earth receives, and less closer to a star. A response within minutes of the flare peak is therefore possible for small collectors. The time to stay in the changed state is set by whatever hazard is being avoided. Solar coronal mass ejections (CMEs) leave the Sun at speeds from below 250 to nearly 3000\,km\,s$^{-1}$,\footnote{NOAA Space Weather Prediction Center, \url{https://www.spaceweather.gov/phenomena/coronal-mass-ejections}; accessed in November 2026.} so ejecta take between about an hour and a few days to reach a swarm at 0.05 to 0.5\,au. The search covers $\tend$ from 1.5 to 10.5\,hr.
+
+\subsection{Natural look-alikes} \label{sec:lookalikes}
+
+Several natural phenomena produce extra light in the hours after a flare.
+
+\textit{The decay phase.} Flares decay with a fast and a slow component, many are complex \citep{davenport2014, howard2022}, and their gradual phases can last hours \citep{kowalski2024}. Nearly every star in our samples shows a positive mean excess for hours after its largest flares (Section~\ref{sec:ordinary}).
+
+\textit{Line emission and post-flare loops.} The \tess\ band contains H$\alpha$ and the Ca\,{\sc ii} infrared triplet. Line emission can outlast the continuum of a flare and can occur without detectable continuum brightening \citep{maehara2021}. Emission from loops that stand above the surface is not foreshortened as the star turns and stays visible until the star occults it. Such emission need not be blue, and it can end at a time set by the rotation.
+
+\textit{Rotation.} The light of long flares on rapid rotators is modulated by the rotation \citep{ilin2021}. An active region that flares, or a region brightened by a flare, rotates out of view after at most half a period; such an excess would end at a time that depends on the longitude of the region and would recur one rotation later. Flares that prefer one rotational phase can also leave a residual at the rotation period in any detrending that compares the star with itself at other rotations (Section~\ref{sec:stage1}), if the spot pattern changes at the time of a large flare.
+
+\textit{Co-rotating material.} Young, rapidly rotating M dwarfs can hold clumps of material near the co-rotation radius that produce sharp periodic features in their light curves, and flares are observed to change these features abruptly \citep{stauffer2017, bouma2024}. A flare that removes or rearranges occulting material changes the light curve at fixed rotational phase and for many rotations.
+
+\textit{Dust.} Circumstellar dust responds to a flare with an echo \citep{king2025, arimatsu2022} that follows the flare's own time profile convolved with the light-travel delays, and dust destroyed by a flare does not come back within hours.
+
+\section{Data} \label{sec:data}
+
+\subsection{Target lists}
+
+Flare catalogs are used only to choose stars; for \tess\ the flares themselves are found again in all available data. \tess\ targets come from three catalogs of flares in 2-minute data: \citet{yang2023} (13,510 stars, sectors 1--30), \citet{seli2025} (15,130 stars, sectors 1--69; 6896 not in the first catalog) and \citet{lin2024} (18,032 stars, sectors 1--72; 4922 not in the first two). All stars of the first catalog were processed, the new stars of the second except 340 that it lists at 6500\,K or hotter, and the 776 new stars of the third that have at least 10 cataloged flares and are cooler than 6500\,K: 20,842 stars in all. \kepler\ targets are the 3420 flare stars of \citet{yang2019}.
+
+\subsection{Light curves}
+
+For \tess\ \citep{ricker2015} we use the 2-minute Presearch Data Conditioning Simple Aperture Photometry (PDCSAP) light curves of the Science Processing Operations Center \citep[SPOC;][]{jenkins2016} for every sector public in November 2026, and, for sectors in which a star has no 2-minute data, the TESS-SPOC full-frame light curves \citep{caldwell2020} where they are sampled every 200\,s (sector 56 onward). For \kepler\ \citep{borucki2010} we use the long-cadence (29.4 minute) PDCSAP light curves of all quarters \citep{jenkins2010}. Cadences flagged by the quality bitmask 175 (\tess) or 1130799 (\kepler) are removed; the flags for impulsive outliers, which fire on flares, are not used. Each light curve file is normalized by its median. All files were read from the Mikulski Archive for Space Telescopes (MAST).
+
+\subsection{Sample} \label{sec:sample}
+
+Table~\ref{tab:sample} follows the stars through the cuts. A \tess\ star needs 20 detected flares, and a star enters the search if at least eight of its largest flares are usable in at least one of two stacking windows (Section~\ref{sec:stage1}). Stars with catalog temperatures of 6500\,K or more are removed because a first pass over the \kepler\ sample returned two stars near 7100\,K, KIC~7838383 and KIC~3626325, whose cataloged flares sit on the crests of a smooth, pulsation-like variation of about $1\%$. Stars that fail the inverted-light-curve test of Section~\ref{sec:inverted} are removed because their flare lists are contaminated by periodic variability. The searched \tess\ sample is dominated by M dwarfs: 1963 of the 2678 stars (73\%) are cooler than 4000\,K according to the flare catalogs. The \kepler\ sample is dominated by G and K stars. We call a star \textit{searched} if the test statistic could be computed for it, and \textit{testable} in a window if at least 12 flares are stacked there, which is the number needed to apply all five conditions of Section~\ref{sec:checks}.
+
+\begin{deluxetable}{lrr}
+\tablecaption{The samples \label{tab:sample}}
+\tablehead{\colhead{} & \colhead{\tess} & \colhead{\kepler}}
+\startdata
+Catalog stars processed & 20,842 & 3420 \\
+With $\geq 8$ usable large flares in a window & 3564 & 2290 \\
+Removed: $\teff\geq6500$\,K & 104 & 54 \\
+Removed: inverted-light-curve test\tablenotemark{a} & 780 & \nodata \\
+Removed: no flare-free stacks & 2 & 0 \\
+Searched & 2678 & 2236 \\
+\quad rotation removed by self-comparison & 1460 & 1216 \\
+Testable, short window & 1999 & 1702 \\
+Testable, long window & 1624 & 1849 \\
+Testable in at least one window & 2009 & 1865 \\
+Flares stacked, short window & 43,715 & 39,254 \\
+Flares stacked, long window & 35,227 & 45,532 \\
+\enddata
+\tablenotetext{a}{Not counting 67 stars that fail it and are already removed as hot. The test is not applied to \kepler, where flares are taken from the catalog.}
+\end{deluxetable}
+
+\section{Method} \label{sec:method}
+
+The search has two stages. The first reduces each star to the flux in the hours around each of its largest flares, with the star's own variability removed in a way that does not remove a plateau. The second fits those curves with a model of flare decay, with and without a plateau. The code, \texttt{flarestack}, is public.
+
+\subsection{Flares} \label{sec:inverted}
+
+In \tess\ data a flare is a run of at least three consecutive points more than $3\sigma$ above a 3-hour running median, where the median is re-estimated with flare points bridged and $\sigma$ is the robust scatter of the flare-free residuals. The flare extends from the first point above $1\sigma$ to the last point before three consecutive points below $1\sigma$, for at most 8\,hr. Its amplitude $A$ is the peak of the residual and its equivalent duration $\ED$ the integral of the residual, in seconds.
+
+The same finder applied to the inverted light curve counts ``dips''. A flare star gives many flares and almost no dips; an eclipsing or pulsating star, or a rotator with a sharp-featured light curve, gives comparable numbers of both. We remove stars with 0.3 or more dips per flare. The rule removes 23\% of the stars that would otherwise be searched: 10\% of those cooler than 4000\,K and 45\% of those between 4000 and 6500\,K.
+
+In \kepler\ long-cadence data our finder mistook the rotational modulation of rapid rotators for flares, so we take the start and end times of flares from \citet{yang2019} and measure $A$ and $\ED$ against a straight line through the two points on either side of the flare. Isolated points that deviate by more than $3.5\sigma$ from the median of their four neighbors, and the point after each, are masked, which removes short flares that the catalog does not list. At this sampling the cataloged end of a flare is set by a detection threshold, so every flare re-enters the stack at about the same flux level, later for larger flares, and peak times are uncertain by about 15 minutes; both weaken the energy condition of Section~\ref{sec:checks} for plateaus of a few hours.
+
+\subsection{Stacks} \label{sec:stage1}
+
+\textit{Rotation.} A rotation period is measured with a Lomb--Scargle periodogram \citep{vanderplas2018} in each uninterrupted stretch of data and refined per stretch. If the period is at most 2.5\,d (\tess) or 6\,d (\kepler), the modulation is removed by subtracting from each point the mean of the same star's flux one to $K$ rotations earlier and later, with $K$ between 2 and 6. Flare points, and the half day after each flare in the top quarter by $\ED$, are never used as comparison data, so that neither a decay nor a plateau is subtracted from itself or echoed into the comparison. This removes spot modulation without local smoothing. One consequence is that the hours around a large flare are compared with a different set of rotations than the hours of the plateau, a pattern that flare-free stacks cut elsewhere do not share. For slower rotators no global detrending is applied.
+
+\textit{Large flares.} Flares are ranked by $\ED$. A \textit{flare class} is the top 5\%, 10\%, 25\% or 50\% of a star's flares (or, for \kepler, all cataloged flares). We use the most selective class that still leaves 15 usable flares in the short window, and, if none does, the class with the most usable flares. A flare is usable if no other flare of the class lies in its window and enough baseline data exist.
+
+\textit{Windows.} All detected flares of a star, of any size, are masked, the light curve is binned to 10 minutes (the median of the points in a bin; \kepler\ data keep their sampling), and a window is cut around each large flare with the time $t$ measured from the flare peak. The \textit{short} window tests $0<t\leq4$\,hr, with baseline intervals from 4\,hr before the peak to 0.5\,hr before the start of the flare and at $4<t\leq9$\,hr; the \textit{long} window tests $0<t\leq12$\,hr, with baseline intervals from 8\,hr before the peak to 0.5\,hr before the start and at $12<t\leq20$\,hr. A polynomial of order one (two for stars without rotation removal) is fitted to the baseline bins of each window and subtracted, so that an excess is measured against the level before the flare and after the window. The curves are neither scaled nor shifted in flux, so that an excess of fixed height adds coherently.
+
+\textit{Flare-free stacks.} The same recipe is applied at 4000 random epochs of each star, of which up to 150 with nearly complete coverage are kept, and at the same rotational phase as each flare one to eight rotations earlier or later, where no large flare is near. These curves carry the star's noise, including what the detrending leaves behind at that phase.
+
+\textit{Attenuation.} A step of $0.1\%$ is added to the raw light curve after each used flare, the stage is repeated, and the surviving fraction is recorded. Fitted heights are divided by this fraction; its median is 1.00 and its 10th percentile 0.98.
+
+\begin{figure*}
+\centering
+\includegraphics[width=0.95\textwidth]{figures/fig2_method.pdf}
+\caption{The method on an ordinary flare star, GJ~1243 in \tess\ data. (a) The unscaled stack of its 20 largest isolated flares in the long window, in 30-minute bins, with the fitted decay model. Error bars are from the star's flare-free stacks. The shaded intervals fix the baseline of each flare and are not tested; the flares themselves are masked. The test statistic is $z=-0.9$. (b) The same data with a plateau of $0.1\%$ lasting 6\,hr injected after every flare, and the fit of decay plus plateau.}
+\label{fig:method}
+\end{figure*}
+
+\subsection{Decay model and test statistic} \label{sec:statistic}
+
+Let $y_{ik}$ be the baseline-subtracted flux of flare $i$ in time bin $k$, at time $t_k$ after the peak (Figure~\ref{fig:method}a shows the mean over flares). Bins are used from 0.5\,hr after the end of flare $i$ to the end of the test window, with weights $w_{ik}=1/\sigma_k^{2}$, where $\sigma_k$ is the scatter of the star's flare-free stacks in bin $k$. The decay model is
+\begin{equation}
+D_{ik}=a_1A_i\,\mathcal{T}\!\left(\frac{t_k}{q\,t_{1/2,i}}\right)+\left(a_2S_i+a_3\right)e^{-t_k/\tau_s},
+\label{eq:decay}
+\end{equation}
+where $\mathcal{T}(x)=0.689\,e^{-1.6x}+0.303\,e^{-0.2783x}$ is the decay of the flare template of \citet{davenport2014}, $t_{1/2,i}=\ED_i/1.8A_i$ is the width that the template assigns to flare $i$ (limited to 0.01--3\,hr), and $S_i=\ED_i/{\rm median}(\ED)$. The first term is the standard flare shape at each flare's own amplitude and width, stretched by a common factor $q$. The second and third terms are slow exponential tails, one proportional to flare energy and one common to all flares. The plateau model adds one term,
+\begin{equation}
+P_{ik}=D_{ik}+a_4\,\Theta(\tend-t_k),
+\end{equation}
+with $\Theta$ the unit step. The amplitudes $a_1,\dots,a_4$ are non-negative and are fitted by weighted least squares on grids of $q$ (six values from 0.5 to 3.5), $\tau_s$ (0.5 to 4\,hr in the short window, 1 to 8\,hr in the long window, five values each) and $\tend$ (1.5 to 3.0\,hr in steps of 0.25\,hr; 2.5 to 10.5\,hr in steps of 0.5\,hr).
+
+With $\chi^2_D$ the minimum of the decay model over its grid and $\chi^2_P(\tend)$ that of the plateau model at fixed $\tend$, the raw statistic is
+\begin{equation}
+s=\max_{\tend}\left[\frac{\chi^2_D-\chi^2_P(\tend)}{\chi^2_P(\tend)/\nu}\right]^{1/2},
+\end{equation}
+where $\nu$ is the number of data points used (flares times bins) minus four. Dividing by the residual scatter of the plateau fit prevents a star from scoring high merely because the model fits its decay badly. The statistic is then standardized on the star itself: the same fit is made to 200 sets of flare-free stacks, each set as large as the flare sample and drawn at the flares' rotational phases where possible, and the test statistic is
+\begin{equation}
+z=\frac{s-\langle s_{\rm null}\rangle}{\max(\sigma_{s,{\rm null}},\,0.5)} .
+\label{eq:z}
+\end{equation}
+The test statistic is not in units of standard deviations of anything but the flare-free fits, and it is not by itself a significance: Section~\ref{sec:luck} shows that a decay raises it. For most stars the floor of 0.5 applies, so that $z\approx2s$.
+
+\subsection{Conditions} \label{sec:checks}
+
+A star is flagged by the search only if it meets five conditions in the same window:
+\begin{enumerate}
+\item $z\geq z_{\rm thr}$, with the threshold of Section~\ref{sec:lucksim};
+\item \textit{level}: the mean excess over the fitted decay in the first third of the plateau is between 0.5 and 2 times that in the last third;
+\item \textit{rotation}: $\tend$ does not lie between 1\,hr before and 2\,hr after a multiple of half the rotation period, up to three periods;
+\item \textit{energy}: the flares are split at the median $\ED$ and each half is fitted with the $\tend$ of the full sample and standardized on 120 flare-free sets; both halves have $z\geq2$, and their heights agree within a factor of two;
+\item \textit{date}: the same for the flares split at the median date.
+\end{enumerate}
+The third condition removes excesses that the rotation alone could end (Section~\ref{sec:lookalikes}). The fourth is the test of the second signature of Section~\ref{sec:prediction}: a decay that scales with energy gives unequal heights, provided the two halves differ in energy by more than the allowed factor of two, which they do in about seven stars out of ten. It does not reject a decay whose height depends only weakly on flare energy: the condition allows a factor of two, which any scaling flatter than about $\ED^{0.7}$ meets when the halves differ by 2.7 in energy (Section~\ref{sec:lucksim}). The last two conditions need 12 flares.
+
+\subsection{Simulated decays and the threshold} \label{sec:lucksim}
+
+The standardization of Section~\ref{sec:statistic} uses flare-free data, but the hours after a flare are not flare-free: nearly every star shows a decay there. To set a threshold that means something, we simulate each star with a decay and no plateau. The best-fitting decay model of the star's real stack, Equation~(\ref{eq:decay}), is taken as the truth; its two time scales $q$ and $\tau_s$ are multiplied by random factors $e^{u}$ with $u$ uniform in $(-0.25,0.25)$, so that the fitting grid cannot reproduce the input exactly; a set of the star's flare-free stacks is added; and the result is passed through the search. We do this 400 times for every star, so that each repetition is one simulated search of a whole sample. The threshold $z_{\rm thr}$ is the value that a star meeting conditions 2 to 5 reaches in 5\% of the simulated searches: 9.2 for \tess\ and 8.3 for \kepler.
+
+The simulations keep whichever slow tail the fit of the real star chose, and a decay does not always scale with flare energy in these stacks. Of the 1190 testable \tess\ stars with a clear slow tail in the long window (an improvement of the fit by 9 or more in $\chi^{2}$), 28\% have the common tail alone, 29\% the scaled tail alone and 43\% both, and 89\% of the simulated stars that meet all conditions of the first version have a common tail. The common tail is not strictly equal: the model offers only the powers 0 and 1 of the flare energy, and where the fit chooses the common tail alone, the level at 2--6\,hr is higher after the larger half of the flares in 61\% of the stars, by a factor of 1.3 for halves that differ by 2.8 in energy. The simulated decays belong to the model family and are fitted to the same flares that they are compared with. They give an estimate of the false-alarm rate, not a bound; Section~\ref{sec:luck} compares them with the real searches.
+
+\subsection{Injection and recovery}
+
+Sensitivity is measured by adding plateaus of known height and duration to the stacks of every testable star, after every flare and scaled by the attenuation of Section~\ref{sec:stage1}, and finding by bisection the smallest of 14 heights between $0.01\%$ and $2\%$ that meets all five conditions, on the assumption that larger plateaus are easier to find (Figure~\ref{fig:method}b). The injected plateaus begin at the flare peak, end on the grid of $\tend$, and are identical after every flare.
+
+\subsection{Vetting} \label{sec:vetting}
+
+Stars that meet all five conditions are examined one at a time. The star's light curves are read again and all of its flares, not only the largest, are placed in groups by $\ED$. The excess in the flagged hours is measured for each group, as the mean in those hours minus the mean in the three hours after them, together with the value that a plateau of the flagged height would produce there. The two halves of the stack are compared in the hours after the fitted end. We also inspect the hour-by-hour profile and the individual flares, and repeat the search with other random seeds, with each flare left out in turn, and with 1000 bootstrap resamples of the flares.
+
+\section{Results} \label{sec:results}
+
+\subsection{What flare stars do after large flares} \label{sec:ordinary}
+
+A positive excess for hours after large flares is the rule. In the \tess\ sample the median star lies above its baseline by 1760 parts per million (ppm) at 0.5--2\,hr after the peak, 830\,ppm at 2--4\,hr, 510\,ppm at 3--8\,hr and 130\,ppm at 8--12\,hr (2678 stars for the first two intervals and the 2407 with a long window for the last two); the excess is positive in 98\%, 93\%, 85\% and 64\% of the stars. In the \kepler\ sample the medians are 480, 410 and 120\,ppm in the last three intervals. In 85\% of the \tess\ stars and 83\% of the \kepler\ stars the excess at 2--4\,hr is larger after more energetic flares. A search for a plateau is therefore a search against a foreground of decays, and the excess of a flagged star is unremarkable in size: that of \ticA\ at 3--8\,hr exceeds that of about three quarters of the stars.
+
+\subsection{False alarms from flare decays} \label{sec:luck}
+
+The simulated decays reproduce the bulk of the distribution of the real stacks, though not its upper tail (Figure~\ref{fig:scores}). In the \tess\ sample their median and 99th percentile are 0.7 and 4.9, against 0.6 and 5.6 for the real stacks and $-0.3$ and 2.9 for the flare-free controls; in the \kepler\ sample they are 0.8 and 4.6, against 0.9 and 5.0 for the real stacks and $-0.3$ and 2.8 for the controls. A decay with no plateau therefore raises the statistic by itself. We attribute this to the fit: with a real decay in the data, the fit can absorb noise by trading the plateau against the decay, which the decay terms alone, held non-negative, cannot do.
+
+The highest flare-free controls of the searches are 5.2 (\tess) and 5.6 (\kepler). A threshold half a point above them lets 1.9 simulated stars per \tess\ search and 1.1 per \kepler\ search meet all five conditions, with at least one such star in 84\% and 66\% of the simulated searches. The rate falls to 0.5 and 0.4 per search at a threshold of 7, and to 0.05, by construction, at the adopted thresholds of 9.2 and 8.3.
+
+The real searches contain more stars above any given threshold than the simulated ones (Figure~\ref{fig:scores}), which we attribute to decays outside the model family; nearly all of those fail the conditions on shape. For stars that meet conditions 2 to 5, the real searches contain 2 and 1 (\tess) and 6 and 4 (\kepler) at $z\geq5.0$ and $z\geq5.5$, where the simulations give 3.9 and 2.4 (\tess) and 3.7 and 2.2 (\kepler). The simulations are thus good to about a factor of two. They do not describe every star: in the long window 19 of 1624 testable \tess\ stars lie above all 400 simulations of their own decay, where 4 are expected. A star's own simulations therefore cannot be turned into a probability for that star, and we use the simulations only for the search as a whole.
+
+\begin{figure*}
+\centering
+\includegraphics[width=0.95\textwidth]{figures/fig3_scores.pdf}
+\caption{The test statistic $z$ of the real flare stacks (blue), of the flare-free controls (gray), and of the simulated decays with noise of Section~\ref{sec:lucksim} (orange), for all stars and both windows of the \tess\ search (a) and the \kepler\ search (b). The dashed line is the threshold of the final search. Triangles mark the four stars that the first version of the search flagged, at their values in the final search.}
+\label{fig:scores}
+\end{figure*}
+
+\subsection{Sensitivity} \label{sec:sensitivity}
+
+In \tess\ data an injected plateau of $0.2\%$ that lasts 3\,hr meets all five conditions in 785 of 1999 testable stars (39\%) and one of $0.5\%$ in 72\% (Table~\ref{tab:recovery}, Figure~\ref{fig:sensitivity}). \kepler\ is more sensitive to long plateaus, with $0.05\%$ for 6\,hr recovered in 508 of 1849 stars (27\%) and $0.1\%$ in 57\%, and less sensitive to short ones, because 30-minute sampling leaves few points between the end of a flare and the end of a 3-hour plateau. Plateaus of 1.5\,hr cannot be separated from the decay and are not recovered at any height in either sample; in \kepler\ data the same holds for 2\,hr, with one exception, and nearly so for 2.5\,hr.
+
+\begin{deluxetable}{lrrrrrr}
+\tablecaption{Stars in which an injected plateau meets all five conditions \label{tab:recovery}}
+\tablehead{\colhead{Duration} & \multicolumn{5}{c}{Height of the plateau} & \colhead{Stars} \\
+\colhead{(hr)} & \colhead{$0.05\%$} & \colhead{$0.1\%$} & \colhead{$0.2\%$} & \colhead{$0.5\%$} & \colhead{$1\%$} & \colhead{tested}}
+\startdata
+\multicolumn{7}{c}{\tess} \\
+2.0 & 13 & 28 & 89 & 247 & 353 & 1999 \\
+2.5 & 38 & 182 & 521 & 1142 & 1451 & 1999 \\
+3.0 & 86 & 316 & 785 & 1442 & 1742 & 1999 \\
+4.0 & 14 & 116 & 431 & 1074 & 1352 & 1624 \\
+6.0 & 37 & 192 & 590 & 1137 & 1308 & 1624 \\
+8.0 & 52 & 230 & 641 & 1163 & 1294 & 1624 \\
+10.0 & 53 & 227 & 657 & 1161 & 1296 & 1624 \\
+\multicolumn{7}{c}{\kepler} \\
+2.5 & 14 & 23 & 46 & 64 & 64 & 1702 \\
+3.0 & 207 & 440 & 678 & 791 & 814 & 1702 \\
+4.0 & 285 & 668 & 1168 & 1469 & 1508 & 1849 \\
+6.0 & 508 & 1049 & 1538 & 1760 & 1788 & 1849 \\
+8.0 & 632 & 1230 & 1641 & 1785 & 1799 & 1849 \\
+10.0 & 640 & 1238 & 1642 & 1771 & 1787 & 1849 \\
+\enddata
+\tablecomments{The final search. Durations up to 3\,hr are tested in the short window, longer ones in the long window.}
+\end{deluxetable}
+
+\begin{figure*}
+\centering
+\includegraphics[width=0.95\textwidth]{figures/fig4_sensitivity.pdf}
+\caption{Fraction of testable stars in which an injected plateau meets all five conditions of the final search, against the height of the plateau, for four durations, in the \tess\ sample (a) and the \kepler\ sample (b). The 3-hour curve refers to the short window and the others to the long window (see Table~\ref{tab:recovery} for the numbers of stars).}
+\label{fig:sensitivity}
+\end{figure*}
+
+\subsection{Outcome of the search} \label{sec:outcome}
+
+The highest values of the test statistic are 12.8 (\tess) and 9.1 (\kepler). Seven \tess\ stars and two \kepler\ stars lie above the thresholds (Table~\ref{tab:outcome}). None meets all five conditions. Four fail the energy condition: in three the excess is larger after the larger flares, as a decay's is, and in the fourth the smaller half shows no significant plateau. Two end at 10.5\,hr, the last trial value, 1.4 and 1.5\,hr after half a rotation and so inside the window that the rotation condition rejects. Three have fewer than 12 flares and cannot be tested further; the two that end at half a rotation have fewer than 12 flares as well, so the rejection of half rotations decides no case in either sample at the adopted thresholds. These five stars lie outside the testable sample to which the limits of Section~\ref{sec:upper} refer. A first look at their stacks shows a steady decline in three and a hump that rises for six hours in one. The fifth, TIC~404012623, has a fitted plateau of $0.29\%$ until 5.5\,hr in 10 flares ($z=9.3$): hourly means of 2700 to 4200\,ppm from 2 to 5\,hr and negative ones from 6\,hr on, each uncertain by about 1800\,ppm. Its flares span a factor of 3.4 in energy, too little for the energy condition, and we have not vetted it further.
+
+Among stars that meet conditions 2 to 5, the highest values of $z$ are 6.9 in the \tess\ sample and 6.8 in the \kepler\ sample, far below the thresholds and inside the range that simulated decays populate.
+
+A response that grows with flare energy would fail the energy condition. Without it, thresholds set as in Section~\ref{sec:lucksim} are 10.7 and 8.8, and again no star is flagged: the highest, TIC~150188736 ($z=9.4$), is matched by simulated decays in 11\% of the searches, and the other three stars that fail the energy condition fail the date condition as well.
+
+\begin{deluxetable*}{llrrrrl}
+\tablecaption{Stars above the threshold in the final search \label{tab:outcome}}
+\tablehead{\colhead{Star} & \colhead{Window} & \colhead{$z$} & \colhead{Height} & \colhead{$\tend$} & \colhead{Flares} & \colhead{First condition failed} \\
+\colhead{} & \colhead{} & \colhead{} & \colhead{(ppm)} & \colhead{(hr)} & \colhead{} & \colhead{}}
+\startdata
+TIC~157835109 & long & 12.8 & 4654 & 10.5 & 9 & rotation (half period 9.1\,hr) \\
+TIC~388081074 & long & 11.9 & 384 & 7.5 & 16 & energy (0 and 609\,ppm) \\
+TIC~450060052 & long & 10.2 & 783 & 6.0 & 10 & fewer than 12 flares \\
+TIC~78055893 & long & 9.7 & 627 & 10.5 & 10 & fewer than 12 flares \\
+TIC~150188736 & long & 9.4 & 355 & 8.0 & 33 & energy (160 and 419\,ppm) \\
+TIC~250602194 & long & 9.3 & 432 & 10.5 & 10 & rotation (half period 9.0\,hr) \\
+TIC~404012623 & long & 9.3 & 2856 & 5.5 & 10 & fewer than 12 flares \\
+KIC~6035535 & long & 9.1 & 2097 & 10.5 & 13 & energy (915 and 3906\,ppm) \\
+KIC~11666309 & long & 8.4 & 802 & 10.5 & 23 & energy (smaller half has $z=0.4$) \\
+\enddata
+\tablecomments{Thresholds are 9.2 (\tess) and 8.3 (\kepler). Conditions are tested in the order level, rotation, number of flares, energy, date. For the energy condition the heights of the smaller and the larger half are given.}
+\end{deluxetable*}
+
+\subsection{The first version and its four stars} \label{sec:firstresults}
+
+The search was first run in a simpler form. It standardized the statistic on 40 flare-free sets instead of 200, set its threshold half a point above the highest flare-free control of the whole search (6.67 for \tess, 5.97 for \kepler), fitted each half of a star's flares with its own $\tend$, and rejected ends near whole rotations only. Two stars in each sample met all five conditions as they then stood (Table~\ref{tab:stars}). Simulated decays under those conditions give \NfpTess\ such stars per \tess\ search and \NfpKep\ per \kepler\ search, and \PobsTess\ of the simulated \tess\ searches contain one with $z$ at least as high as that of \ticA: the first version flagged about as many stars as ordinary decays produce by chance. Its list was also unstable under other random seeds (Table~\ref{tab:stars}).
+
+Three of the four stars behave as decays do. The excess of \textit{TIC~420113351} ($z=8.19$) is not level: it falls from $0.67\%$ in the second hour to zero in the seventh, a strong decay that the model of Equation~(\ref{eq:decay}) follows badly. The excess of \textit{KIC~6290811} ($z=6.03$) scales with energy: in five groups by energy it is 157, 148, 200, 433 and 684\,ppm. In both stars the two halves differ in energy by less than a factor of two, so the energy condition could not fail. \textit{\kicB} ($z=6.11$, $0.017\%$ until 5.0\,hr, all 15 of its cataloged flares) is not a plateau of one length (Figure~\ref{fig:kic}). In the 3.4\,hr after the fitted end the excess is $126\pm47$\,ppm after the eight larger flares and $-91\pm50$\,ppm after the seven smaller ones, a difference of $3.1\sigma$, while before 5\,hr the two agree ($226\pm54$ and $207\pm58$\,ppm). The excess lasts longer after larger flares, as a decay does. A hold that lasted longer after larger flares would give the same, and a stack cannot tell the two apart. The first version fitted each half with its own end; with the end at 5.0\,hr for both, the heights differ by a factor of 2.6 and the star fails the energy condition. This is the gap that the final version closes. \textit{\ticA} ($z=7.92$, $0.13\%$ until 7.5\,hr after 14 flares) is not explained by vetting and is the subject of Section~\ref{sec:natural}.
+
+In the final search the four stars of Table~\ref{tab:stars} have $z=7.7$, 6.9, 6.0 and 5.3, all below the thresholds; \ticA\ also fails the rotation condition and \kicB\ the energy condition.
+
+\begin{deluxetable*}{lcccc}
+\tablecaption{The four stars flagged by the first version of the search \label{tab:stars}}
+\tablehead{\colhead{} & \colhead{\ticA} & \colhead{TIC~420113351} & \colhead{\kicB} & \colhead{KIC~6290811}}
+\startdata
+Catalog $\teff$ (K) & 3257 & 3868 & 5965 & 3546 \\
+Rotation period (hr) & 14.7 & 41.9 & 159 & 68.2 \\
+Flares in the stack & 14 & 18 & 15 & 32 \\
+Plateau height (ppm) & 1258 & 2481 & 167 & 362 \\
+$\tend$ (hr) & 7.5 & 5.5 & 5.0 & 7.5 \\
+Half the rotation period (hr) & 7.4 & 21 & 79 & 34 \\
+Raw statistic $s$ & 4.18 & 5.23 & 3.60 & 3.26 \\
+\hline
+First version: $z$ (threshold) & 7.92 (6.67) & 8.19 (6.67) & 6.11 (5.97) & 6.03 (5.97) \\
+First version: $z$ over 60 seeds & $7.3\pm0.5$ & $7.3\pm1.6$ & $6.0\pm0.6$ & $5.6\pm0.5$ \\
+First version: flagged in (\% of seeds) & 80 & 52 & 62 & 17 \\
+Final version: $z$ (threshold) & 7.67 (9.2) & 6.88 (9.2) & 6.03 (8.3) & 5.25 (8.3) \\
+\hline
+Median $\ED$, larger over smaller half & 3.0 & 1.9 & 2.5 & 1.4 \\
+Smaller half, own end: height (ppm), $\tend$ (hr) & 1226, 6.0 & 2043, 6.0 & 164, 5.0 & 311, 7.5 \\
+Larger half, own end: height (ppm), $\tend$ (hr) & 1520, 7.5 & 2706, 5.0 & 89, 8.5 & 256, 6.5 \\
+Height ratio with the common $\tend$\tablenotemark{a} & 0.70 & 0.89 & 2.55 & 1.67 \\
+\hline
+One flare left out: range of $z$\tablenotemark{b} & 5.60--7.50 & \nodata & 4.79--6.74 & \nodata \\
+One flare left out: still flagged\tablenotemark{b} & 7 of 14 & \nodata & 1 of 15 & \nodata \\
+Bootstrap: flagged\tablenotemark{b} & 13\% & \nodata & 14\% & \nodata \\
+\hline
+Vetting & not explained & declines & longer after & scales with \\
+ & & & larger flares & energy \\
+Final version & rotation & below & below threshold; & below \\
+ & (half period) & threshold & energy & threshold \\
+\enddata
+\tablenotetext{a}{Smaller over larger half by energy, both fitted with the $\tend$ of the full sample; the condition allows 0.5 to 2.}
+\tablenotetext{b}{In the first version of the search.}
+\tablecomments{Temperatures are from the \tess\ Input Catalog \citep{stassun2019} for the first and third star and from the flare catalogs for the second and fourth. All four were flagged in the long window.}
+\end{deluxetable*}
+
+\begin{figure*}
+\centering
+\includegraphics[width=0.95\textwidth]{figures/fig5_kic6219880.pdf}
+\caption{\kicB. (a) The unscaled stack of its 15 cataloged flares at the 29.4-minute sampling of the data, with the fitted decay-only model (orange) and decay plus plateau (blue). (b) The same stack for the eight larger flares and the seven smaller ones separately. After the smaller flares the excess is gone by 5\,hr; after the larger ones it continues to about 9\,hr.}
+\label{fig:kic}
+\end{figure*}
+
+\section{The case of \ticA} \label{sec:natural}
+
+The final search does not flag this star, because its statistic is below the threshold. Its excess also ends at half its rotation period, which the final version rejects; that condition was introduced after this star had been inspected, and the status of the star does not depend on it. We examine it because it is the one star whose excess vetting did not explain. Table~\ref{tab:checks} lists the checks we made, in the order of \citet{boyajian2016}: the instrument and the processing, chance, the star, and its surroundings.
+
+\subsection{The excess}
+
+\ticA\ is an M dwarf at 81.6\,pc, 6$^\circ$ from the southern ecliptic pole, observed by \tess\ at 2-minute cadence in 40 sectors that hold 903 days of data spread over seven years. The \tess\ Input Catalog \citep{stassun2019} gives $\teff=3257\pm157$\,K, a radius of $0.42\pm0.01\,\rsun$ and a luminosity of $0.018\pm0.005\,\lsun$. The star rotates in 14.68\,hr with a modulation of 3\%.
+
+Figure~\ref{fig:tic} shows the stack of its 14 largest isolated flares. After the decay of the first three hours the hourly means of the excess are 1590, 1340, 1780 and 1130\,ppm from 3 to 7\,hr after the peak, each uncertain by about 540\,ppm. The excess is 1750\,ppm in the half hour before 7.5\,hr and $-400$\,ppm in the half hour after it, and the hourly means from 8 to 12\,hr are $-270$ to $-470$\,ppm. The plateau model gives $0.13\%$ (1258\,ppm) until 7.5\,hr.
+
+The excess is real at about four standard deviations ($1370\pm350$\,ppm at 3--7.5\,hr). It is present in both halves of the record and in a second reduction of the same sectors, and it is a steady level in each flare, not a series of shorter bumps at different times (Table~\ref{tab:checks}). Within the 14 flares, whose equivalent durations run from 71 to 741\,s, it does not grow with flare energy: the same excess after every flare is preferred to one that grows with $\ED$, as a plateau predicts, but by no more than about $2\sigma$. After the 42 smaller flares of the star there is none ($-70\pm240$\,ppm, where a plateau of the fitted height would give 1120\,ppm). That excludes the same plateau after every flare, and it is compatible with a response that switches on at a fixed energy, with one that grows with flare energy, and with a decay in proportion to energy; one band cannot tell the last two apart. A switch of that kind need not be arbitrary. In simulations a large-scale field of 75\,G confines ejecta with kinetic energies up to about $3\times10^{32}$\,erg, which flares need total energies above $6\times10^{32}$\,erg to exceed \citep{alvaradogomez2018}; the smallest stacked flare of this star emits $1.3\times10^{33}$\,erg in the \tess\ band alone. If only its largest flares send ejecta outward, a response to ejecta has a threshold that the star sets.
+
+\begin{figure*}
+\centering
+\includegraphics[width=0.95\textwidth]{figures/fig6_tic176980970.pdf}
+\caption{\ticA. (a) The unscaled stack of its 14 largest isolated flares in 30-minute bins, with the fitted decay-only model (orange) and decay plus plateau (blue). Error bars are from the star's flare-free stacks; the shaded intervals fix the baselines. Half the rotation period and the full period are marked. Model curves are averaged over the flares that have data in each bin, which changes from bin to bin in the first hours. (b) Hourly mean excess for all usable flares in three groups by energy.}
+\label{fig:tic}
+\end{figure*}
+
+\subsection{Chance} \label{sec:chance}
+
+Ordinary decays alone produce a star that meets all conditions of the first version at the $z$ of this star or higher in \PobsTess\ of the simulated searches (Section~\ref{sec:firstresults}). The star's status was also fragile under other random seeds, the removal of single flares and resampling of the flares (Table~\ref{tab:stars}), while the fitted end stayed at 7.5\,hr (Table~\ref{tab:checks}). None of this separates a chance product from a real plateau of this height. By the scaling of Section~\ref{sec:decide}, a real plateau would have $z\approx7.4$ with 14 flares: close enough to the first version's threshold for single flares and the random seed to decide its status, and below the threshold of the final search, which in this star recovers an injected plateau of 6\,hr only from $0.2\%$ upward and one of 8\,hr not at all, because the rotation condition rejects it.
+
+The \PobsTess\ is, moreover, carried by few stars. In the long window ten stars produce 38\% of the simulated stars that meet all conditions, and 92\% of the stars produce none, \ticA\ among them. The star lies 4.0 standard deviations above the mean of its own 400 simulated decays, and a simulated star that meets all conditions and lies that far above its own simulations occurs in 3.5\% of the simulated searches at $z\geq7.92$. That number is a floor. It holds only where the decay model describes the star, and the real sample contains 13 stars that far above their own simulations where the simulated searches contain 1.7 on average.
+
+The simulations also grant this star the second signature. Its fitted decay is a common tail alone, 1877\,ppm with a time constant of 5\,hr, so the simulated stars have equal heights by construction, and the simulations test only whether noise can make a fading tail look level. Equal height is not rare by itself: among 913 stars with a clear slow tail whose halves differ by a factor of two or more in energy, one in ten has a tail as independent of flare energy as this one. A level mean is not rare either. On the stacked curve between 3 and 12\,hr a plateau is preferred to a single exponential by the margin found for this star in 12 of the 1624 testable \tess\ stacks, of which this star is the weakest; in nine of the other eleven the single flares differ from each other beyond the noise, so what sets this star apart is the equality of its flares more than the shape of their mean.
+
+\subsection{Rotation} \label{sec:rotation}
+
+The plateau ends at 7.5\,hr, and half the rotation period is 7.34\,hr. Chance does not explain this well: in 20,000 simulations of the star's own decay model, the false plateaus that reach $z\geq4.5$ end at 7.0 or 7.5\,hr in 1.5\% of cases. If the end of a real plateau were unrelated to rotation, about two of the 17 trial values would count as a match, a chance near 0.1.
+
+An origin tied to the rotation makes the stacked excess vanish by half a rotation without a coincidence. It does not predict a level that ends at one time. A region on the surface is in view for at most half a rotation, and how long its light stays in view after a flare depends on where the region is at that moment: anywhere from zero to half a rotation, and the full half rotation only if the flare occurs as the region comes round the limb. Its excess should therefore last a different time after each flare, and the stack of many flares should decline steadily toward half a rotation. The large flares of this star are spread over six hours of rotational phase, and the forms of such an origin that we could test fit worse than a plateau (Table~\ref{tab:checks}). A bright region that rotates out of view passes for the observed plateau in at most 1.1\% of noise realizations, and a modulation at the rotation period that is locked to the flares in 1.7\%. Regions at high latitude, where the large flares of fully convective stars are found \citep{ilin2021}, and loops above the surface stay in view longer or do not set. They escape these tests, but the rotation then does not end their light at half a rotation either. How much of the excess could be line emission (Section~\ref{sec:lookalikes}) is untested, and single-band photometry cannot test it. Two weak signs speak for a modulation, a negative level after the plateau and a positive one a rotation later; neither is significant, and both depend on the baseline.
+
+One artificial schedule also ties the end to the rotation without tying it to the phase of the flare. If the collectors stay turned until the site of the flare has rotated out of view of every collector that saw it, and then return together, the hold lasts half a rotation as seen from the swarm: 7.5\,hr for a swarm in a prograde orbit at 24 million km and 8.4\,hr at 6 million km, the same after every flare. We thought of this schedule after seeing the match, so the agreement confirms nothing. It predicts that the end stays next to half a rotation as flares are added, and that other stars with such a hold show it at half their own rotation periods, which is the class that the final search rejects. Collectors that far out are cooler than about 440\,K, and an isotropic swarm that cool would add more than 8\% to the flux at 12\,$\mu$m, which is not seen (Table~\ref{tab:checks}); the schedule therefore needs a belt. A hold of half a rotation could also be chosen on purpose, as a mark that an observer can check against the star's own period; artificial transits have been proposed as attention-getting signals \citep{arnold2005}. That is speculative, it too was thought of after the match was seen, and it predicts the same thing: the same end after every large flare, whatever the rotational phase of the flare.
+
+\begin{deluxetable*}{p{0.36\textwidth}p{0.50\textwidth}}
+\tabletypesize{\footnotesize}
+\tablecaption{Checks on the excess of \ticA \label{tab:checks}}
+\tablehead{\colhead{Check} & \colhead{Result}}
+\startdata
+\multicolumn{2}{l}{\textit{Instrument and processing}} \\
+Earlier and later half of the record & $800\pm490$ and $1940\pm490$\,ppm, $1.6\sigma$ apart \\
+Second reduction of six flares, from full-frame images & $2300\pm750$ against $2970\pm640$\,ppm\tablenotemark{a} \\
+Contamination (pixels of $21''$) & 1.1\%; no neighbor brighter than $T=15.0$ within three pixels \\
+Flare list, inverted test & one dip for 79 flares \\
+\hline
+\multicolumn{2}{l}{\textit{Stability}} \\
+End of the plateau with one flare left out & 7.5\,hr in all 14 runs \\
+End of the plateau in 1000 bootstrap resamples & 7.5\,hr in 84\% \\
+Three large flares that the search did not use & $2840\pm900$ against $1840\pm420$\,ppm\tablenotemark{a} \\
+\hline
+\multicolumn{2}{l}{\textit{Shape of the mean at 3--12\,hr (18 half-hour points)}} \\
+$\chi^{2}$ of plateau, exponential, no excess & 8.6, 19.5, 48.7 \\
+A true exponential loses by this margin & in 3 of 2000 trials \\
+\hline
+\multicolumn{2}{l}{\textit{Flare energy}} \\
+14 large flares at 3--7.5\,hr: $\chi^{2}$ for equal, $\propto\ED^{0.75}$, $\propto\ED$, none & 13.4, 16.1, 18.7, 28.9 (13 degrees of freedom) \\
+Slope against $\log\ED$ & $730\pm1190$\,ppm per decade \\
+All 56 usable flares, five groups by $\ED$ & $-860$, $-140$, 580, 570, 2220\,ppm, each $\pm460$ \\
+42 smaller flares & $-70\pm240$\,ppm \\
+\hline
+\multicolumn{2}{l}{\textit{Rotation ($\chi^{2}$ on the 18 points; trials in which the form, if true, passes for the plateau)}} \\
+Bright region at any longitude & 18.9; 0.7\% \\
+The same, foreshortened & 24.3; 0\% \\
+Durations up to a free limit & 14.3; 1.1\% \\
+Region at the longitude of minimum light & 20.1; 0.4\% \\
+Sinusoid at the rotation period & 16.6; 1.7\% \\
+Eight flares whose region would have set by 5.25\,hr & still $0.17\pm0.06\%$ at 5.25--7.5\,hr \\
+Level after the plateau & $-400\pm330$\,ppm at 7.5--12\,hr; $420\pm350$\,ppm one rotation later\tablenotemark{b} \\
+Ends within 0.5\,hr of half a rotation, 251 \tess\ stars & 38, where $30\pm5$ are expected (chance 0.07) \\
+\hline
+\multicolumn{2}{l}{\textit{Timing within the plateau (three intervals of 1.5\,hr)}} \\
+One level in every flare & scatter as expected (larger in 54\% and 70\% of noise realizations) \\
+One bump of 1.5\,hr (3\,hr) per flare at a random time & as small a scatter in 0.3\% (4\%) \\
+\hline
+\multicolumn{2}{l}{\textit{Surroundings}} \\
+Shape of the modulation & power 0.01 at half the period, 0.8 at the period; odd and even rotations agree to 0.15\% \\
+Steady flux at 12\,$\mu$m, against 546 comparable stars & $+3\%$ relative to 3.4\,$\mu$m, $-3\%$ relative to $K$; scatter 4.5\% \\
+\enddata
+\tablenotetext{a}{By the measure used in vetting (Section~\ref{sec:vetting}). It includes the first hours, in which the decay of each flare dominates, so it confirms the excess and does not separate a plateau from a decay.}
+\tablenotetext{b}{In stacks rebuilt out to 30\,hr, whose baseline runs through the hours before the flare and 24--29.5\,hr.}
+\tablecomments{A true plateau gives the margins of the rotation tests in 21--32\% of trials. Comparable stars are those of the same \gaia\ color and absolute magnitude in the Gaia Catalogue of Nearby Stars \citep{gcns}. Every probability is for this star alone. The notes of each check are in the repository.}
+\end{deluxetable*}
+
+\subsection{Summary}
+
+No natural explanation is excluded, and none accounts for everything. The probabilities above are for one star, take no account of its selection, and do not rank the explanations. A plateau unrelated to rotation, which is what a swarm would give, has the level, the equal height and the common end by construction of the search, and meets half the rotation period with a chance near 0.1; how probable such a structure is beforehand cannot be calculated. An artificial origin is to be considered only when the natural ones are excluded, and here they are not. The star has no infrared measurement during a plateau (Section~\ref{sec:infrared}), and the search could neither flag nor refute a plateau of this size; a test on new flares, with the star and the end fixed in advance, can (Section~\ref{sec:decide}).
+
+\section{The infrared signature} \label{sec:infrared}
+
+\subsection{What it predicts}
+
+Collectors that take a fraction $f_{\rm int}$ of the star's output and re-radiate it as a blackbody of temperature $T_c$ emit, at wavelength $\lambda$, a fraction
+\begin{equation}
+g(\lambda)=f_{\rm int}\,\frac{B_\lambda(T_c)}{B_\lambda(T_\star)}\left(\frac{T_\star}{T_c}\right)^{4}
+\label{eq:g}
+\end{equation}
+of the photospheric flux, with the photosphere taken as a blackbody of temperature $T_\star$. While the collectors are edge-on this emission is missing, and an observer who sees the optical plateau also sees the uncovered photosphere, which adds $f$ at every wavelength. The flux changes by
+\begin{equation}
+\frac{\Delta F}{F}(\lambda)=f-\mathcal{R}\,g(\lambda),
+\label{eq:net}
+\end{equation}
+where $\mathcal{R}$ carries the direction. For a swarm in all directions $\mathcal{R}=1$ and $f_{\rm int}=f$. For a thin belt of flat collectors that face the star, $\mathcal{R}=(4/\pi)\cos b$ at latitude $b$ above its plane, $f_{\rm int}=fR_\star/d$ if the belt is as tall as the stellar disk, and the first term is absent for an observer outside the plane.
+
+Figure~\ref{fig:infrared}a shows $g$ for the example of Section~\ref{sec:swarm}. A swarm in all directions at 300, 600 or 1000\,K emits \IRticCold, \IRticMid\ or \IRticHot\ of the photospheric flux at 12\,$\mu$m, and the star would dim by that amount less $f$ for as long as the optical plateau lasts. A belt seen from its plane would dim by 0.1--0.3\% at 12\,$\mu$m and by 0.4--0.6\% at 21\,$\mu$m, comparable to the optical plateau and opposite in sign. At 4.6\,$\mu$m a swarm of 600--1000\,K in all directions gives a drop of 0.84--0.92\% and at 3.4\,$\mu$m one of 0.13--0.43\%, whereas a belt seen from its plane, or collectors near 300\,K, change the flux there by about 0.1\% of either sign.
+
+The emission leaves the whole swarm and not only the collectors in front of the disk, so the drop does not need a transit. For a thin belt it is at least half as deep as in the plane from 87\% of all directions, where the plateau is seen from 1.2\% to 13\% (Section~\ref{sec:swarm}); an observer outside the plane would see it without an optical plateau.
+
+A flare adds light at these wavelengths, as heated dust does \citep{arimatsu2022}. Flare light of temperature $T_{\rm fl}$ that raises the flux in the visible band by $V$ raises it at an infrared wavelength by $qV$, with
+\begin{equation}
+q(\lambda)=\frac{B_\lambda(T_{\rm fl})/B_\lambda(T_\star)}{B_{\rm vis}(T_{\rm fl})/B_{\rm vis}(T_\star)},
+\label{eq:q}
+\end{equation}
+where $B_{\rm vis}$ is the Planck function averaged over the \tess\ band. For $T_\star=3445$\,K, $q$ at 3.4\,$\mu$m is 0.11 for $T_{\rm fl}=10{,}000$\,K, 0.22 for 6000\,K and 0.29 for 5300\,K. The continuum of four flares of TRAPPIST-1 observed with \jwst\ at 1--3.5\,$\mu$m is described by blackbodies below 5300\,K, cooler than the temperatures typical at optical wavelengths \citep{howard2023}. Five flares of that star observed with \textit{Spitzer} at 4.5\,$\mu$m brightened it by 0.15--1.3\% for tens of minutes, with no fading below the pre-flare level reported \citep{ducrot2020}, and four large flares on three M dwarfs showed no change at $J$, $H$ and $K_s$ within 0.5--1.1\% \citep{tofflemire2012}.
+
+\subsection{A test with \wise\ exposures} \label{sec:wise}
+
+\wise\ and its continuation NEOWISE \citep{wright2010, mainzer2014} observed every star for about a day twice a year, in 2010--2011 and from 2013 to 2024, with one exposure every 95 minutes at 3.4 and 4.6\,$\mu$m. From the NASA/IPAC Infrared Science Archive we took every single-exposure detection within 3 arcsec of each star of the two samples, at its position at the time: 3.1 million exposures of 4889 of the 4914 stars. After cuts on frame quality, artifacts and blending, 488 stars have an exposure within 12\,hr of one of the flare peaks used by the search: 277 \tess\ stars and 211 \kepler\ stars.
+
+Each exposure is compared with the median of the exposures of the same visit that lie outside the interval from 1\,hr before to 12\,hr after every flare peak, at least four of them. The statistic is the weighted mean of these residuals in a window of time after the peak, minus that of the 12 to 1\,hr before it. Exposures more than $5\sigma$ from the baseline are left out, and errors are from a bootstrap over stars. With flare times placed at random in the same visits the statistic averages zero and scatters by the bootstrap error, and a drop of 1\% added to the exposures of one window is returned.
+
+\subsection{Result}
+
+In the first hour after the peak the \tess\ stars are brighter by $1.28\pm0.24\%$ at 3.4\,$\mu$m and by $0.88\pm0.25\%$ at 4.6\,$\mu$m (81 and 85 flares of 75 and 78 stars, with a median peak amplitude of 10\% in the \tess\ band), and at 4.6\,$\mu$m they stay brighter by $0.49\pm0.13\%$ from 1 to 4\,hr (Figure~\ref{fig:infrared}b). None of 500 random placements of the flare times reaches these values. From 4\,hr on the stars are at their earlier level: $+0.07\pm0.11\%$ and $+0.02\pm0.11\%$ at 4--8\,hr (about 280 flares of 220 stars). For the \kepler\ stars the errors are 0.2--0.3\% and no change is significant; the lowest value, $-0.45\pm0.24\%$ at 3.4\,$\mu$m and 4--8\,hr, occurs in 6\% of random placements and is not deeper at 4.6\,$\mu$m, as a swarm's would be. Nowhere is there a drop.
+
+A swarm of 600--1000\,K in all directions, of the size of the example, would lower the flux at 4.6\,$\mu$m by 0.84--0.92\% for as long as it stays turned, 7.5\,hr in the example. If a fraction $p$ of the stars had one, the mean at 4--8\,hr would be $-0.84p$ percent, and the measured mean excludes $p>0.24$ at two standard deviations. Without the flare as a clock the record says no more: outside the four months of 2010--2011 in which the telescope had run out of coolant and low values at 4.6\,$\mu$m are three times as frequent, runs of three or more consecutive exposures that are low in both bands and deeper at 4.6\,$\mu$m number 31, against $25\pm4$ when the exposures of each visit are shuffled in time and 41 for the mirror image.
+
+\subsection{What the test does not reach}
+
+A belt seen from its plane and collectors near 300\,K change the flux at 3.4 and 4.6\,$\mu$m by about 0.1\% of either sign, less than the errors: a swarm and no swarm predict what is seen, and the test cannot decide between them. The 12\,$\mu$m channel worked only in 2010, and its exposures of these stars are good to about 30\% each.
+
+In the first hours the flare's own light is in the way. With the visible excess at the moment of each exposure taken from the \tess\ light curve (a model while the flare lasts, the measured curve after it), the infrared rise follows the visible one (Figure~\ref{fig:infrared}c): in the first hour it is 0.25 of it at 3.4\,$\mu$m and 0.18 at 4.6\,$\mu$m, as Equation~(\ref{eq:q}) gives for light of about 6000\,K. Whether that is more or less than a flare alone gives depends on $T_{\rm fl}$, which is not known for these stars: the rise at 4.6\,$\mu$m is twice that expected for 10,000\,K and 0.7 of that for 5300\,K, so that a drop of up to about 0.9\% could hide in the first hour. Later it could not. In the exposures taken within 4\,hr of the peak when the visible excess had fallen below 0.5\%, the flux is not low ($+0.15\pm0.12\%$ and $+0.35\pm0.13\%$), and the band in which a drop would be deepest is the one with more excess.
+
+The star that came closest to the optical signature has no infrared measurement during a plateau. \ticA\ has 1366 exposures in 14 years and 18 recorded flares, and its only exposures within 12\,hr after a flare fall 7.9 and 11.0\,hr after one peak, both after the end of the plateau. Its steady flux at 12\,$\mu$m is ordinary (Table~\ref{tab:checks}), which disfavors a swarm in all directions near 300\,K and, referred to the $K$ band, one near 600\,K as well, and says nothing about 1000\,K or about a belt.
+
+\begin{figure*}
+\centering
+\includegraphics[width=0.98\textwidth]{figures/fig7_infrared.pdf}
+\caption{The infrared signature. (a) The thermal emission of a swarm as a fraction of the stellar flux, Equation~(\ref{eq:g}), for the example of Section~\ref{sec:swarm} ($f=0.13\%$, $T_\star=3257$\,K) and collectors of 1000, 600 and 300\,K: a swarm in all directions (solid) and a belt as tall as the stellar disk seen from its plane (dashed). While the collectors are turned the star loses this emission and gains $f$ (dotted), so it dims where a curve lies above the dotted line. Gray bands mark the \wise\ channels. (b) Mean change of the infrared flux of the \tess\ stars around the flare peaks used by the search, relative to the 12 to 1\,hr before the peak; horizontal bars span the windows. Shaded: what a swarm of 600--1000\,K in all directions would give at 4.6\,$\mu$m (orange) and 3.4\,$\mu$m (blue) if every star had one that stayed turned for 7.5\,hr. (c) The infrared rise against the rise in visible light at the moment of the exposure, for the exposures within 4\,hr of the peak in four groups (colors as in b); lines are Equation~(\ref{eq:q}) at 3.4\,$\mu$m for three flare temperatures and $T_\star=3445$\,K.}
+\label{fig:infrared}
+\end{figure*}
+
+\section{Discussion} \label{sec:discussion}
+
+\subsection{Limits on plateaus} \label{sec:upper}
+
+The final search flags no star, so if $N$ is the number of testable stars in which a plateau of given height and duration would have met all conditions, the fraction of such stars that show it is below $3.0/N$ at 95\% confidence. From Table~\ref{tab:recovery}, fewer than 0.38\% of the testable \tess\ flare stars show a plateau of $0.2\%$ or more that lasts 3\,hr after their largest flares, and fewer than 0.21\% one of $0.5\%$. The limits depend on the duration, which the idea does not predict: at $0.2\%$ they are 0.46--0.70\% for plateaus of 4 to 10\,hr, 0.58\% at 2.5\,hr and 3.4\% at 2\,hr, and no plateau of 1.5\,hr is recovered at that height. Fewer than 0.29\% of the testable \kepler\ flare stars show a plateau of $0.1\%$ or more that lasts 6\,hr; at that height the limits run from 0.24\% for 8 to 10\,hr to 0.45\% for 4\,hr and 0.68\% for 3\,hr.
+
+The limits hold for frequently flaring stars like those in which the plateau is recoverable, on the assumption that having a plateau is unrelated to whether it would be recovered, and for a plateau after every flare of the stacked class that starts at the flare peak. They refer to stars as observed: a swarm that does not cross the disk gives no plateau, so the fraction of stars with a reacting swarm can be larger by the inverse of the transit probability (Section~\ref{sec:swarm}). For a belt around a star of 0.42\,$\rsun$, the \tess\ limit of 0.38\% of stars as observed corresponds to 3\% of stars with such a belt at 2.2 million km and to 32\% at 24 million km. The limits do not apply to responses shorter than about 2\,hr (\tess) or 3\,hr (\kepler), to responses that leave the projected area unchanged, that need more energy than the smallest stacked flare or that begin well after the flare peak, to holds whose length differs from flare to flare, which a stack turns into a steady decline, or to plateaus that end next to a multiple of half the rotation period. That rejection removes on average 12\% of the trial ends of the long window in the \tess\ sample and 1\% in the \kepler\ sample; the recovery rates of Table~\ref{tab:recovery} include this loss.
+
+\subsection{What a plateau would imply} \label{sec:swarm}
+
+The height and duration of a plateau translate into properties of a swarm. We use the numbers of \ticA\ ($f=0.13\%$, $\tend=7.5$\,hr, $R_\star=2.9\times10^{5}$\,km) as an example of the scales, not as a claim about that star.
+
+The collectors in front of the star at any moment cover $f\pi R_\star^{2}$, here $3.4\times10^{8}$\,km$^{2}$, and a belt around the star that is as tall as the stellar disk has $4d/R_\star$ times that area at orbital distance $d$. The duration of the plateau constrains the distance only through an assumption about its cause. If the collectors stay turned until the ejecta of the flare have passed, the swarm lies within $v\,\tend$: 81 million km (0.54\,au) for the fastest solar CMEs, and less for slower ones. A fixed schedule says nothing about distance; one timed by the rotation (Section~\ref{sec:rotation}) would place the swarm beyond about 11 million km. A flat black sheet that faces the star and radiates from both sides has $T=\teff\,(R_\star/d)^{1/2}/2^{1/4}$: 1000\,K at 2.2 million km, 600\,K at 6.1 million km and 300\,K at 24 million km. We impose no upper temperature, because the materials of the builders are unknown. A belt at distance $d$ crosses the disk for a fraction of about $R_\star/d$ of all observers, 13\% at 2.2 million km and 1.2\% at 24 million km, and its collectors cross the disk in 1.0 to 3.4\,hr, so during a level plateau of 7.5\,hr the observer sees a succession of collectors, all of them turned.
+
+\subsection{Arguments against the reaction} \label{sec:against}
+
+Independent of the data, there are reasons to doubt that builders would react in this way. The most damaging component of a flare for solar arrays is energetic protons: about 40\% of the degradation of the arrays of \textit{SOHO} over 17 years came from proton events \citep{curdt2015}, and a change of attitude does not reduce the dose that penetrating particles deliver to a thin sheet. It does reduce what stops in the sheet: the bulk plasma of the ejecta deposits its charge, momentum and energy in proportion to the area presented. A turn also avoids the optical and ultraviolet flash, but rough estimates (in the repository) suggest that the flash of even the largest flares warms a collector near 300\,K by tens of kelvin at most. The push of the ejecta matters only for sail-like collectors and depends on a poorly known scaling: with the solar relation between flare energy and CME mass and speed \citep{takahashi2016} the ejecta of a typical large flare push 40--100 times harder than the starlight, but if stellar ejecta carry about a hundred times less kinetic energy \citep{moschou2019}, or are confined \citep{alvaradogomez2018}, the two are comparable or the ejecta are absent. Builders who settle at a flare star would plausibly build collectors that tolerate flares, and protection that leaves the projected area unchanged, such as a magnetic shield \citep{lingam2017}, is invisible to this test. So is a swarm that gives up collectors it can no longer control: its star brightens for good, and this search requires an excess that ends. These arguments make the prior for the reaction low; they do not affect the upper limits, which are independent of it.
+
+\section{Limits and next steps} \label{sec:limits}
+
+What limits these results is less the number of stars than what one star gives. This section says where the measurement stops, what would take it deeper on the same stars, and what limits the method itself.
+
+\subsection{Where the measurement stops} \label{sec:reach}
+
+Four numbers set how much this search can say. One star gives few large flares: \ticA\ gave 14 in 903 days of data. The noise of a stack is close to the size of what is sought: for that star 540\,ppm per hourly bin against an excess of 1300\,ppm, and for one flare 0.19--0.24\% per hour, of which 0.17\% is uncorrelated from one 10-minute bin to the next, as photon and sky noise are, and the rest is correlated: the star's own variability together with what the instrument and the detrending leave. Every large flare is followed by a decay of the same sign as a plateau, 510\,ppm at 3--8\,hr in the median \tess\ star (Section~\ref{sec:ordinary}), and noise can make a fading tail look level. That foreground, more than photon noise, is why about one star per search passes for a plateau by chance at a threshold set on flare-free data (Section~\ref{sec:luck}), and why the threshold had to rise until a real plateau of 0.13\% in 14 flares falls below it. And the infrared record holds one exposure every 95 minutes for about a day twice a year, each good to about 2\%.
+
+A null result of this kind removes little from what could exist, for two reasons. The first is the chain of conditions: a swarm is flagged only if it crosses the disk, reacts to flares by presenting less area, and is recovered, so that up to a third of the testable \tess\ flare stars could have a belt at 24 million km (Section~\ref{sec:upper}). The second is size. The smallest plateau we injected, $0.05\%$, is recovered in a third of the \kepler\ stars at best. In front of an M dwarf of 0.42\,$\rsun$ it is $1.3\times10^{8}$\,km$^{2}$, the cross-section of the Earth, or $10^{12}$ collectors of 100\,m$^{2}$ in view at once, and a whole belt at 2.2 to 24 million km holds 30 to 330 times as many. A billion such collectors would cover 0.4\,ppm of the disk and remain unseen however they reacted.
+
+Some forms of the Fermi paradox take the silence of past searches as a premise. \citet{wright2018} argued that radio searches have covered too small a part of what could be there to support it; the numbers above say the same of this search.
+
+New data will widen the search more than deepen it. \textit{PLATO} will observe one field for at least two years without interruption, with 24 of its 26 cameras read every 25\,s \citep{rauer2024}, and \textit{ET} is planned to observe the \kepler\ field for four years \citep{ge2022}: many more large flares per star than a \tess\ sector holds and, with \textit{PLATO}, a finer sampling than the 30 minutes that limit \kepler\ below 3\,hr. Neither brings a plateau of a part per million within reach, because it would have to be told from a decay several hundred times larger (Section~\ref{sec:ordinary}).
+
+\subsection{What would take it deeper} \label{sec:decide}
+
+\textit{More flares.} For a real plateau $z$ grows roughly as the square root of the number of flares, while a chance product regresses toward the null. The final search would still not flag \ticA, because it rejects an end at half a rotation at any $z$. The fair test uses new flares only, with the star and the end fixed now, so that neither the selection among 2009 stars nor the rotation condition enters. We propose, for each new isolated flare with an equivalent duration of at least 71\,s, the mean excess at 3--7.5\,hr minus the mean excess at 7.5--12\,hr. The plateau model fitted to the 14 flares predicts 1340\,ppm for it and the fitted decay 560\,ppm; one flare measures it to 1560\,ppm, so 16 new flares separate the two by $2\sigma$ and 36 by $3\sigma$. The same flares would show whether the end stays at half a rotation and whether the excess returns one rotation later. At the observed rate of 14 such flares in 903 days of data, and with \tess\ on the star for a third of the time, these are 8 and 19 calendar years; \tess\ does not return to the star in the pointings published through sector 120 (August 2027). Continuous coverage would make them 2.8 and 6.4 years. The first field of \textit{PLATO}, which is set to launch at the beginning of 2027, is about $49^\circ$ across and centered $23^\circ$ from the star;\footnote{ESA, \url{https://www.cosmos.esa.int/web/plato/first-observation-field} and, for the launch, \url{https://www.esa.int/ESA_Multimedia/Videos/2026/03/Plato_s_launch_on_Ariane_6} (25 March 2026); read on 1 December 2026.} we have not established whether the star falls on its detectors or is among its targets.
+
+\textit{Timing the end flare by flare.} A source that rotates with the star and a hold of fixed length differ most in single flares: for the first the excess ends when the region sets, at a time that moves with the rotational phase of the flare, and for the second it ends at the same time after every flare. For a region on the equator of a star seen equator-on that flares at a random moment of its passage, the time left in view is uniform between zero and half a rotation. The excess of one flare then lasts to within 0.34\,hr of half a rotation with probability 0.046, that of three flares with probability $10^{-4}$, and that of all 14 with $2\times10^{-19}$. These are probabilities of an observation under one model, not of a natural origin: a region at high latitude or a loop above the surface stays in view, and long before such numbers it is the assumptions of the model, not the counting, that limit what can be concluded. Three flares are the useful statement. The observation is out of reach of the present data, in which one hour of one flare is measured less precisely than the excess is high. A telescope of 30\,cm with arcsecond pixels, pointed at this one star, would bring the uncorrelated part of that noise from 0.17\% to a few hundredths of a percent per hour (\tess\ collects the light of this $T=13.3$ star through a lens of about 10\,cm into pixels of 21 arcsec, with 40\% as much light from the sky). How far single flares then become readable depends on how much of the correlated part is the star's. In the test above, removing the uncorrelated part alone would halve the number of new flares needed, to 8 and 17.
+
+\textit{Color and spectra.} For a flare-like source at 6000--10,000\,K on a 3257\,K photosphere, an excess of $0.13\%$ at 800\,nm corresponds to 0.9--2.1\% at 450\,nm in the blackbody approximation, whereas uncovered photosphere has the star's own color. Simultaneous two-band photometry through several large flares would therefore separate the two; separating uncovered photosphere from line emission needs spectra, or photometry in H$\alpha$. A single high-resolution spectrum at any time would give the projected rotation velocity, which is 35\,km\,s$^{-1}$ if the star is seen equator-on, as a belt in its equatorial plane that crosses the disk requires. The same two bands would give the temperature of the flare light, which the infrared comparison of Section~\ref{sec:infrared} lacks.
+
+\textit{Infrared.} What the infrared record lacks is not stars but time resolution and wavelength. A time series with the mid-infrared instrument of \jwst\ \citep{bouwman2023} has the precision for a drop at the percent level and reaches the wavelengths at which a belt or cool collectors would show, but a large flare of \ticA\ occurs about once in 45--65 days of observation and cannot be scheduled. On a star that flares several times a day a time series of one or two days would contain many flares, and a drop that ends abruptly would stand out from the fading light of the flare itself. None of the stars flagged here is such a star, but the infrared signature does not need an optical plateau to start from (Section~\ref{sec:infrared}).
+
+\subsection{Limitations of the method}
+
+Limitations that are stated where they arise are not repeated here: the simulated decays behind the threshold (Sections~\ref{sec:lucksim} and \ref{sec:luck}), the energy condition (Section~\ref{sec:checks}), the two ways in which flares are found (Section~\ref{sec:inverted}), the stars with too few flares (Section~\ref{sec:outcome}), and the form of the injected plateaus (Section~\ref{sec:upper}). Six others remain.
+\begin{enumerate}
+\item The final version was designed after the first version had been run and its flagged stars inspected: the threshold, the common end for the two halves and the rejection of half rotations were all introduced then, as were the temperature cut, the inverted-light-curve test and the steps of vetting. No star was flagged by the final version, so nothing was selected with it; but the conditions were not fixed in advance.
+\item The level condition compares only the two ends of the plateau and let a declining star pass in the first version. A stricter, model-free condition that we tried rejects half of the injected plateaus at the smallest recoverable heights and was not adopted.
+\item The window and $\tend$ are chosen per star on the data that are tested.
+\item Injected plateaus were not passed through vetting, and a response that follows only a fraction of the large flares enters the stack at that fraction of its height.
+\item Stellar parameters are taken from catalogs. We have no spectra, and we have not examined the binarity or youth of \ticA, the centroids of its flares, or light curves from simple aperture photometry or another pipeline.
+\item The analysis and text were produced by an AI system under the author's direction (see the Acknowledgments) and have not been reviewed by a specialist in stellar flares. Independent reproduction is invited.
+\end{enumerate}
+
+\section{Conclusions} \label{sec:conclusions}
+
+We have defined the flare reflex, a signature that a megastructure would produce if it reacted to stellar flares: a plateau of fixed height in the light curve after each large flare and, for the same hours, a drop in the infrared. In public photometry of 2678 \tess\ and 2236 \kepler\ flare stars a search for the plateau, with its threshold set against simulated flare decays, flags no star. Fewer than about one testable flare star in 140 to 260 shows a plateau of $0.2\%$ lasting 3 to 10\,hr (\tess), and fewer than one in 220 to 420 one of $0.1\%$ lasting 4 to 10\,hr (\kepler). In three million infrared exposures of the same stars the flux rises by about 1\% in the hour after a large flare and is back at its level from 4\,hr on, without a drop. That limits a warm swarm in all directions, of the size that gives a plateau of $0.13\%$, to fewer than a quarter of these stars, and says nothing about a belt seen from its plane or about cool collectors. All these limits concern only very large structures, of more than about $10^{8}$\,km$^{2}$ in front of the star. We find no evidence for the signature.
+
+One star is left unexplained. \ticA\ shows a real excess that stays near $0.13\%$ from 3 to 7.5\,hr after its 14 largest flares. It is not a detection: simulated decays produce a star with its statistic in \PobsTess\ of searches, and the final search does not flag it. The excess ends at half the rotation period of the star, which neither chance nor a source that rotates with the star accounts for well, and the star has no infrared measurement during a plateau. Nothing in the data requires a swarm.
+
+What limits the result is not the number of stars but what one star gives: few large flares, a noise per flare as large as the excess, and flare decays that imitate a plateau. The next step is therefore deeper and not wider: sixteen to 36 new large flares of this one star, tested with the star and the end fixed in advance; photometry that can time the end of the excess flare by flare; a second color; and infrared light followed through single flares. More generally, a search for structure in the hours after flares must be calibrated against flare decays and not against flare-free data, and a feature that ends at a simple fraction of the rotation period must be tested against rotation before it is read either way.
+
+\section*{Acknowledgments}
+
+The idea for this project is the author's. The analysis, the code, the figures and the text were produced by an AI system (Claude Fable 5.2, Anthropic) in November and December 2026 under the author's direction, and were criticized before release by three further instances of the same system, whose findings changed the conclusions. The author posed the questions, directed the work and takes responsibility for the content.
+
+This paper includes data collected by the \tess\ and \kepler\ missions and obtained from the MAST data archive at the Space Telescope Science Institute (STScI). Funding for the \tess\ mission is provided by the NASA Explorer Program and funding for the \kepler\ mission by the NASA Science Mission Directorate. STScI is operated by the Association of Universities for Research in Astronomy, Inc., under NASA contract NAS 5--26555. This work has made use of data from the European Space Agency (ESA) mission \gaia\ (\url{https://www.cosmos.esa.int/gaia}), processed by the \gaia\ Data Processing and Analysis Consortium (DPAC, \url{https://www.cosmos.esa.int/web/gaia/dpac/consortium}). Funding for the DPAC has been provided by national institutions, in particular the institutions participating in the \gaia\ Multilateral Agreement. This publication makes use of data products from the \textit{Wide-field Infrared Survey Explorer}, which is a joint project of the University of California, Los Angeles, and the Jet Propulsion Laboratory/California Institute of Technology, funded by the National Aeronautics and Space Administration, and from NEOWISE, which is a project of the Jet Propulsion Laboratory/California Institute of Technology, funded by the Planetary Science Division of the National Aeronautics and Space Administration. This research has made use of the NASA/IPAC Infrared Science Archive, which is funded by the National Aeronautics and Space Administration and operated by the California Institute of Technology, and of the VizieR catalogue access tool, CDS, Strasbourg, France.
+
+\facilities{TESS, Kepler, WISE, NEOWISE, Gaia}
+
+\software{astropy 8.0 \citep{astropy2013, astropy2018, astropy2022}, NumPy 2.5 \citep{harris2020}, SciPy 1.18 \citep{virtanen2020}, Matplotlib 3.11 \citep{hunter2007}}
+
+\section*{Data and code availability}
+
+The code (\texttt{flarestack}), the per-star search tables of both samples with every quantity used here, the lists of stars removed, the simulation results, the scripts that produce the figures and the numbers quoted in the text, and the notes of each test are available at \url{https://github.com/lchachurski/spotting-a-dyson-swarm} under the MIT license (code) and CC~BY~4.0 (text). The per-star stacks that the simulations and the figures read (0.55\,GB) and the infrared exposures (0.4\,GB) are not in the repository: the code rebuilds the stacks from MAST and fetches the exposures from IRSA, and both are available on request through the repository. All input data are public at MAST, IRSA and VizieR. A star's result depends only on its own data and a random seed; with the fixed seed a repeated search reproduces the tables exactly.
+
+\bibliographystyle{aasjournal}
+\bibliography{refs}
+
+\end{document}

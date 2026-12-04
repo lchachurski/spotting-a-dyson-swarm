@@ -148,6 +148,8 @@ Pictures in `corridor/out_look/`.
   and in the less processed data alike. That is a glitch in the record, not a ramp.
 - **K01192.01.** Its single usable transit sits on a slow ramp of 1% in the less processed data (10,116 ppm),
   which the standard processing took out almost wholly (621 ppm). An instrument drift.
+  (1 December: for a brightening of 14.5 days this reason does not separate the readings. What does: the
+  transit's data are one stretch between two gaps, and the two transits differ. Test 04, section 5.6, point 4.2.)
 
 ### 5.5 The run that stands: masks fitted to the dips (18:11)
 
@@ -219,7 +221,9 @@ K01574.02 (Kepler-87 c) is the one that looks like "a bump the processing remove
 8.7 days long, gone in the standard data. Looked at transit by transit (`K01574.02_epochs.png`), three of its
 four transits fall within a few days of the monthly gaps in Kepler's record (26, 34, 51 and 60 days into
 their quarters; the gaps come near days 31 and 62), and the extra light in the less processed data is the
-slow drift that follows each gap. An instrument effect. K05775.01 is weak in both.
+slow drift that follows each gap. An instrument effect. K05775.01 is weak in both. (2 December: not in the less processed data, where its
+score is 7.15; its first transit sits on a step of 0.2% that the standard processing takes out. See test 04,
+section 5.7, point 5.2.)
 
 No candidate in the less processed data either.
 

@@ -8,7 +8,7 @@
 | Data | Kepler 30-minute light curves from MAST for the 123 stars cooler than 4,500 K that have planets or candidates on orbits of 5 to 20 days: 159 planets (NASA Exoplanet Archive, cumulative Kepler list) |
 | Cost | expected: about 0.9 GB, a few minutes; no money. Real: 94 seconds |
 | Tool | `corridor/corridor.py` version 2 and `corridor/search.py`, unchanged |
-| Result in one line | No planet scores above chance. With this, all 610 Kepler planets that get between 0.2 and 5 times Earth's light have been tested. For these short transits Kepler's 30-minute sampling lets only swarms far inside be tested well. |
+| Result in one line | No planet scores above chance. With this, all 610 Kepler planets that get between 0.2 and 5 times Earth's light have been tested (corrected on 2 December: 609 of 612, see section 9). For these short transits Kepler's 30-minute sampling lets only swarms far inside be tested well. |
 
 ## 1. Question
 
@@ -96,7 +96,16 @@ How small a bump would have reached the threshold:
 
 ## 9. Corrections and changes
 
-None.
+- **2 Dec 2026, 20:15.** "All 610 Kepler planets that get between 0.2 and 5 times Earth's light" was wrong in
+  two ways, found while the paper was read sentence by sentence. Counted again from the saved catalogue
+  (*Worked out*, printed by `paper-2-sunlit-corridor/figures/make_figures.py`): 612 planets and candidates get
+  0.2 to 5 times Earth's light. The three samples hold 609 of them (474 on orbits longer than 100 days, 118 on
+  orbits of 20 to 100 days, 17 on orbits of 5 to 20 days). The other three are on orbits shorter than 5 days
+  around very cool stars (K02704.01, K04290.01, K06863.01) and were not run. The 610 was 592 plus the 18 of the
+  table in section 3, and that row counts planets that get *less than 5 times* Earth's light: one of the 18
+  (K03138.02) gets 0.16. Of the 609, 602 have a score. No result changes: every limit in the paper is counted
+  over the 602. The table in section 3 is right as it stands; the paper is corrected; the public page still
+  says "all 610" and is changed only on the owner's word.
 
 ## 10. Sources
 

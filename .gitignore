@@ -100,3 +100,21 @@ cutoff/changers5.npy
 
 # Idea 3, test 08: the list of the stars that rule 9 lets in is kept
 !cutoff/out_patch_*/search7.csv
+
+# Paper on idea 1: the simulated searches of extra/luck_check.py. The summaries (.json) and the two stars' files are kept;
+# the star-by-star score arrays of the whole samples can be made again in about an hour
+flarestack/out_luck/tess_*.npz
+flarestack/out_luck/kepler_*.npz
+flarestack/out_luck/*.log
+paper/*.aux
+paper/*.out
+paper/*.log
+paper/*.blg
+paper/figures/*.png
+flarestack/out_luck/repaired/*.npz
+flarestack/out_luck/repaired/*.log
+!flarestack/out_v3/stage2_repaired.csv
+!flarestack/out_kepler/stage2_repaired.csv
+
+# the files packed for arXiv (made from paper/, see paper/README.md)
+paper/arxiv-submission.tar.gz

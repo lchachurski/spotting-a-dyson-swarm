@@ -1,0 +1,477 @@
+exposures in the table: 3136258 of 4889 stars
+stars with a flare file: 4912; flare peaks in them: 92756
+cuts at 3.4 micrometres: magnitude and error present: -2741; frame quality above 0: -239277; outside the South Atlantic Anomaly: -46166; no moonlight flag in this band: -9815; no artefact flag in this band: -226570; not blended: -36560; left: 2575129 exposures of 4761 stars
+cuts at 4.6 micrometres: magnitude and error present: -6355; frame quality above 0: -238684; outside the South Atlantic Anomaly: -46151; no moonlight flag in this band: -13927; no artefact flag in this band: -99349; not blended: -37782; left: 2694010 exposures of 4809 stars
+cuts at 12 micrometres: magnitude and error present: -3004859; frame quality above 0: -4933; outside the South Atlantic Anomaly: -2767; no moonlight flag in this band: -1459; no artefact flag in this band: -2006; not blended: -1836; left: 118398 exposures of 4649 stars
+
+======================================================================================================================================================
+PART B. THE FLARE AS THE CLOCK: the infrared in the hours before and after recorded flare peaks. Percent of flux, minus = fainter.
+
+TESS stars, 3.4 micrometres: 270 stars with good exposures in the windows (saturated among them: 21); sigma per exposure, middle value 1.7%
+   window                         exposures  left out flares stars | mean, error      | minus 'before'   | made-up flare times, 500 repeats, 'minus before': | all exposures, nothing left out:
+                                       used  low/high              |                  |                  |   mean   spread  (16-84%)/2  share below real      | minus 'before', error, made-up spread
+   12 to 1 h before                    1029    0/2       332   240 |  -0.055 +- 0.054 |        .         | mean of the window itself +0.044, spread 0.058      | mean -0.007
+   0 to 1 h after                        91    0/0        81    75 |  +1.226 +- 0.239 |  +1.281 +- 0.243 |  -0.006   0.184    0.183      100.0%              |  +1.233 +- 0.246, 0.652
+   1 to 4 h after                       288    1/3       259   205 |  +0.100 +- 0.097 |  +0.155 +- 0.113 |  -0.005   0.122    0.127       92.0%              |  +0.219 +- 0.138, 0.444
+   4 to 8 h after                       378    1/1       272   219 |  +0.017 +- 0.100 |  +0.073 +- 0.110 |  +0.002   0.117    0.115       71.2%              |  +0.058 +- 0.128, 0.326
+   8 to 12 h after                      411    2/2       305   233 |  -0.096 +- 0.086 |  -0.040 +- 0.100 |  +0.005   0.110    0.114       34.4%              |  -0.095 +- 0.123, 0.371
+   1 to 8 h after (two together)        666    2/4       325   240 |  +0.054 +- 0.072 |  +0.109 +- 0.089 |  -0.001   0.097    0.099       86.0%              |  +0.130 +- 0.106, 0.311
+   4 to 12 h after (two together)       789    3/3       334   246 |  -0.043 +- 0.072 |  +0.013 +- 0.087 |  +0.003   0.093    0.097       52.6%              |  -0.024 +- 0.102, 0.291
+   0 to 12 h after (all four)          1168    4/6       351   251 |  +0.097 +- 0.060 |  +0.153 +- 0.079 |  +0.000   0.083    0.087       96.8%              |  +0.140 +- 0.093, 0.279
+   planted drop of 1% in the 1-to-4-hour window: that window's mean moves by -1.001% (must be -1), the window before by +0.000%
+   single stars with 3 or more exposures 0 to 8 hours after flares: 134; mean lower than 3 errors: 1, higher than 3 errors: 3; with made-up flare times: 0.7 lower and 0.9 higher on average (of 124 stars)
+      tess 33878971: 5 exposures, mean +3.22%, 4.0 errors; own scatter 1.4%, median magnitude 10.23
+      tess 219790151: 11 exposures, mean -17.08%, -4.0 errors; own scatter 13.6%, median magnitude 6.36
+      tess 167042097: 5 exposures, mean +2.60%, 3.4 errors; own scatter 1.2%, median magnitude 9.65
+      tess 150431617: 3 exposures, mean +3.29%, 3.1 errors; own scatter 1.5%, median magnitude 10.51
+
+TESS stars without the saturated ones, 3.4 micrometres: 249 stars with good exposures in the windows (saturated among them: 0); sigma per exposure, middle value 1.6%
+   window                         exposures  left out flares stars | mean, error      | minus 'before'   | made-up flare times, 500 repeats, 'minus before': | all exposures, nothing left out:
+                                       used  low/high              |                  |                  |   mean   spread  (16-84%)/2  share below real      | minus 'before', error, made-up spread
+   12 to 1 h before                     962    0/2       310   224 |  -0.061 +- 0.054 |        .         | mean of the window itself +0.044, spread 0.057      | mean -0.012
+   0 to 1 h after                        85    0/0        76    70 |  +1.244 +- 0.240 |  +1.304 +- 0.244 |  -0.008   0.184    0.178      100.0%              |  +1.256 +- 0.247, 0.661
+   1 to 4 h after                       262    1/3       237   189 |  +0.106 +- 0.094 |  +0.167 +- 0.112 |  -0.005   0.123    0.128       93.4%              |  +0.232 +- 0.137, 0.448
+   4 to 8 h after                       340    1/1       250   202 |  +0.014 +- 0.099 |  +0.075 +- 0.109 |  +0.002   0.117    0.116       72.2%              |  +0.061 +- 0.133, 0.329
+   8 to 12 h after                      379    2/2       281   215 |  -0.100 +- 0.086 |  -0.039 +- 0.101 |  +0.005   0.110    0.109       35.6%              |  -0.095 +- 0.125, 0.373
+   1 to 8 h after (two together)        602    2/4       299   221 |  +0.055 +- 0.070 |  +0.116 +- 0.088 |  -0.001   0.096    0.097       88.4%              |  +0.137 +- 0.110, 0.314
+   4 to 12 h after (two together)       719    3/3       308   227 |  -0.047 +- 0.071 |  +0.014 +- 0.087 |  +0.003   0.093    0.094       52.2%              |  -0.023 +- 0.106, 0.294
+   0 to 12 h after (all four)          1066    4/6       325   232 |  +0.099 +- 0.059 |  +0.159 +- 0.079 |  +0.000   0.083    0.088       97.8%              |  +0.146 +- 0.097, 0.282
+   planted drop of 1% in the 1-to-4-hour window: that window's mean moves by -1.001% (must be -1), the window before by +0.000%
+   single stars with 3 or more exposures 0 to 8 hours after flares: 122; mean lower than 3 errors: 0, higher than 3 errors: 3; with made-up flare times: 0.4 lower and 0.7 higher on average (of 114 stars)
+      tess 33878971: 5 exposures, mean +3.22%, 4.0 errors; own scatter 1.4%, median magnitude 10.23
+      tess 167042097: 5 exposures, mean +2.60%, 3.4 errors; own scatter 1.2%, median magnitude 9.65
+      tess 150431617: 3 exposures, mean +3.29%, 3.1 errors; own scatter 1.5%, median magnitude 10.51
+
+Kepler stars, 3.4 micrometres: 205 stars with good exposures in the windows (saturated among them: 2); sigma per exposure, middle value 2.5%
+   window                         exposures  left out flares stars | mean, error      | minus 'before'   | made-up flare times, 500 repeats, 'minus before': | all exposures, nothing left out:
+                                       used  low/high              |                  |                  |   mean   spread  (16-84%)/2  share below real      | minus 'before', error, made-up spread
+   12 to 1 h before                     835    4/1       173   169 |  -0.020 +- 0.109 |        .         | mean of the window itself -0.116, spread 0.142      | mean -0.068
+   0 to 1 h after                        61    0/0        57    55 |  +0.373 +- 0.294 |  +0.393 +- 0.293 |  +0.002   0.482    0.478       78.2%              |  +0.441 +- 0.297, 1.011
+   1 to 4 h after                       225    2/0       132   130 |  -0.052 +- 0.256 |  -0.032 +- 0.260 |  -0.010   0.312    0.311       47.2%              |  -0.077 +- 0.269, 0.629
+   4 to 8 h after                       322    1/0       155   151 |  -0.470 +- 0.209 |  -0.451 +- 0.236 |  +0.008   0.279    0.269        6.0%              |  -0.492 +- 0.251, 0.525
+   8 to 12 h after                      261    4/1       133   129 |  -0.287 +- 0.225 |  -0.267 +- 0.249 |  -0.010   0.271    0.260       16.6%              |  -0.384 +- 0.286, 0.500
+   1 to 8 h after (two together)        547    3/0       166   161 |  -0.299 +- 0.184 |  -0.279 +- 0.205 |  -0.000   0.242    0.251       12.8%              |  -0.321 +- 0.213, 0.442
+   4 to 12 h after (two together)       583    5/1       164   158 |  -0.389 +- 0.181 |  -0.370 +- 0.212 |  -0.002   0.229    0.228        5.6%              |  -0.444 +- 0.224, 0.411
+   0 to 12 h after (all four)           869    7/1       173   167 |  -0.245 +- 0.157 |  -0.226 +- 0.182 |  -0.003   0.206    0.191       13.6%              |  -0.284 +- 0.193, 0.371
+   planted drop of 1% in the 1-to-4-hour window: that window's mean moves by -0.999% (must be -1), the window before by +0.000%
+   single stars with 3 or more exposures 0 to 8 hours after flares: 114; mean lower than 3 errors: 4, higher than 3 errors: 1; with made-up flare times: 1.7 lower and 1.0 higher on average (of 80 stars)
+      kepler 5608037: 3 exposures, mean -6.28%, -5.0 errors; own scatter 1.6%, median magnitude 11.07
+      kepler 11968008: 4 exposures, mean -4.94%, -4.0 errors; own scatter 2.0%, median magnitude 11.06
+      kepler 4245449: 6 exposures, mean -3.50%, -3.4 errors; own scatter 1.8%, median magnitude 10.88
+      kepler 10745663: 3 exposures, mean +5.77%, 3.1 errors; own scatter 2.9%, median magnitude 12.69
+      kepler 6609906: 4 exposures, mean -4.49%, -3.1 errors; own scatter 2.0%, median magnitude 11.82
+
+Kepler stars without the saturated ones, 3.4 micrometres: 203 stars with good exposures in the windows (saturated among them: 0); sigma per exposure, middle value 2.5%
+   window                         exposures  left out flares stars | mean, error      | minus 'before'   | made-up flare times, 500 repeats, 'minus before': | all exposures, nothing left out:
+                                       used  low/high              |                  |                  |   mean   spread  (16-84%)/2  share below real      | minus 'before', error, made-up spread
+   12 to 1 h before                     823    4/1       171   167 |  -0.025 +- 0.112 |        .         | mean of the window itself -0.115, spread 0.143      | mean -0.074
+   0 to 1 h after                        61    0/0        57    55 |  +0.373 +- 0.300 |  +0.398 +- 0.303 |  +0.000   0.483    0.476       78.6%              |  +0.447 +- 0.303, 1.016
+   1 to 4 h after                       222    2/0       130   128 |  -0.070 +- 0.255 |  -0.045 +- 0.260 |  -0.009   0.314    0.310       46.4%              |  -0.089 +- 0.269, 0.635
+   4 to 8 h after                       317    1/0       153   149 |  -0.451 +- 0.205 |  -0.425 +- 0.230 |  +0.008   0.279    0.273        6.2%              |  -0.467 +- 0.244, 0.529
+   8 to 12 h after                      257    4/1       131   127 |  -0.288 +- 0.225 |  -0.262 +- 0.250 |  -0.009   0.271    0.266       17.4%              |  -0.381 +- 0.297, 0.502
+   1 to 8 h after (two together)        539    3/0       164   159 |  -0.294 +- 0.184 |  -0.269 +- 0.203 |  +0.001   0.243    0.249       13.8%              |  -0.312 +- 0.211, 0.446
+   4 to 12 h after (two together)       574    5/1       162   156 |  -0.379 +- 0.180 |  -0.353 +- 0.209 |  -0.001   0.228    0.231        7.0%              |  -0.429 +- 0.226, 0.414
+   0 to 12 h after (all four)           857    7/1       171   165 |  -0.242 +- 0.155 |  -0.217 +- 0.180 |  -0.002   0.206    0.199       14.4%              |  -0.276 +- 0.194, 0.374
+   planted drop of 1% in the 1-to-4-hour window: that window's mean moves by -0.999% (must be -1), the window before by +0.000%
+   single stars with 3 or more exposures 0 to 8 hours after flares: 113; mean lower than 3 errors: 4, higher than 3 errors: 1; with made-up flare times: 1.7 lower and 1.0 higher on average (of 79 stars)
+      kepler 5608037: 3 exposures, mean -6.28%, -5.0 errors; own scatter 1.6%, median magnitude 11.07
+      kepler 11968008: 4 exposures, mean -4.94%, -4.0 errors; own scatter 2.0%, median magnitude 11.06
+      kepler 4245449: 6 exposures, mean -3.50%, -3.4 errors; own scatter 1.8%, median magnitude 10.88
+      kepler 10745663: 3 exposures, mean +5.77%, 3.1 errors; own scatter 2.9%, median magnitude 12.69
+      kepler 6609906: 4 exposures, mean -4.49%, -3.1 errors; own scatter 2.0%, median magnitude 11.82
+   (3.4 micrometres done, 30 s)
+
+TESS stars, 4.6 micrometres: 275 stars with good exposures in the windows (saturated among them: 6); sigma per exposure, middle value 1.7%
+   window                         exposures  left out flares stars | mean, error      | minus 'before'   | made-up flare times, 500 repeats, 'minus before': | all exposures, nothing left out:
+                                       used  low/high              |                  |                  |   mean   spread  (16-84%)/2  share below real      | minus 'before', error, made-up spread
+   12 to 1 h before                    1055    4/3       340   244 |  -0.011 +- 0.057 |        .         | mean of the window itself +0.020, spread 0.061      | mean -0.013
+   0 to 1 h after                        95    0/0        85    78 |  +0.871 +- 0.246 |  +0.882 +- 0.246 |  -0.010   0.202    0.204      100.0%              |  +0.884 +- 0.246, 0.307
+   1 to 4 h after                       300    0/3       271   214 |  +0.480 +- 0.122 |  +0.491 +- 0.132 |  -0.004   0.130    0.130      100.0%              |  +0.598 +- 0.143, 0.210
+   4 to 8 h after                       395    0/1       282   225 |  +0.006 +- 0.092 |  +0.017 +- 0.111 |  -0.017   0.117    0.112       61.6%              |  +0.047 +- 0.113, 0.171
+   8 to 12 h after                      430    0/2       318   241 |  +0.126 +- 0.088 |  +0.137 +- 0.098 |  -0.008   0.116    0.119       89.0%              |  +0.282 +- 0.164, 0.190
+   1 to 8 h after (two together)        695    0/4       341   248 |  +0.215 +- 0.077 |  +0.226 +- 0.096 |  -0.011   0.098    0.104       99.6%              |  +0.291 +- 0.101, 0.150
+   4 to 12 h after (two together)       825    0/3       346   254 |  +0.068 +- 0.066 |  +0.079 +- 0.085 |  -0.013   0.094    0.092       83.2%              |  +0.169 +- 0.115, 0.142
+   0 to 12 h after (all four)          1220    0/6       365   259 |  +0.240 +- 0.062 |  +0.251 +- 0.079 |  -0.010   0.084    0.086      100.0%              |  +0.338 +- 0.096, 0.129
+   planted drop of 1% in the 1-to-4-hour window: that window's mean moves by -0.972% (must be -1), the window before by +0.000%
+   single stars with 3 or more exposures 0 to 8 hours after flares: 140; mean lower than 3 errors: 0, higher than 3 errors: 3; with made-up flare times: 0.7 lower and 0.8 higher on average (of 128 stars)
+      tess 33878971: 4 exposures, mean +3.77%, 4.2 errors; own scatter 1.6%, median magnitude 10.03
+      tess 441734910: 3 exposures, mean +2.85%, 3.5 errors; own scatter 1.4%, median magnitude 8.84
+      tess 229935880: 3 exposures, mean +4.97%, 3.3 errors; own scatter 2.4%, median magnitude 11.18
+
+TESS stars without the saturated ones, 4.6 micrometres: 269 stars with good exposures in the windows (saturated among them: 0); sigma per exposure, middle value 1.7%
+   window                         exposures  left out flares stars | mean, error      | minus 'before'   | made-up flare times, 500 repeats, 'minus before': | all exposures, nothing left out:
+                                       used  low/high              |                  |                  |   mean   spread  (16-84%)/2  share below real      | minus 'before', error, made-up spread
+   12 to 1 h before                    1031    4/3       331   239 |  -0.010 +- 0.057 |        .         | mean of the window itself +0.018, spread 0.061      | mean -0.012
+   0 to 1 h after                        92    0/0        83    76 |  +0.860 +- 0.249 |  +0.870 +- 0.248 |  -0.009   0.201    0.207      100.0%              |  +0.872 +- 0.247, 0.308
+   1 to 4 h after                       293    0/3       265   210 |  +0.472 +- 0.123 |  +0.483 +- 0.133 |  -0.004   0.130    0.127      100.0%              |  +0.591 +- 0.143, 0.210
+   4 to 8 h after                       385    0/1       275   220 |  +0.010 +- 0.095 |  +0.021 +- 0.113 |  -0.017   0.117    0.113       62.8%              |  +0.050 +- 0.114, 0.172
+   8 to 12 h after                      418    0/2       310   236 |  +0.128 +- 0.087 |  +0.138 +- 0.099 |  -0.008   0.116    0.117       89.4%              |  +0.284 +- 0.161, 0.190
+   1 to 8 h after (two together)        678    0/4       332   243 |  +0.214 +- 0.079 |  +0.224 +- 0.096 |  -0.011   0.098    0.102       99.6%              |  +0.289 +- 0.100, 0.151
+   4 to 12 h after (two together)       803    0/3       337   249 |  +0.071 +- 0.067 |  +0.082 +- 0.087 |  -0.013   0.094    0.091       84.4%              |  +0.172 +- 0.113, 0.142
+   0 to 12 h after (all four)          1188    0/6       356   254 |  +0.239 +- 0.064 |  +0.249 +- 0.081 |  -0.010   0.084    0.085      100.0%              |  +0.337 +- 0.096, 0.129
+   planted drop of 1% in the 1-to-4-hour window: that window's mean moves by -0.972% (must be -1), the window before by +0.000%
+   single stars with 3 or more exposures 0 to 8 hours after flares: 138; mean lower than 3 errors: 0, higher than 3 errors: 3; with made-up flare times: 0.6 lower and 0.7 higher on average (of 124 stars)
+      tess 33878971: 4 exposures, mean +3.77%, 4.2 errors; own scatter 1.6%, median magnitude 10.03
+      tess 441734910: 3 exposures, mean +2.85%, 3.5 errors; own scatter 1.4%, median magnitude 8.84
+      tess 229935880: 3 exposures, mean +4.97%, 3.3 errors; own scatter 2.4%, median magnitude 11.18
+
+Kepler stars, 4.6 micrometres: 211 stars with good exposures in the windows (saturated among them: 0); sigma per exposure, middle value 3.7%
+   window                         exposures  left out flares stars | mean, error      | minus 'before'   | made-up flare times, 500 repeats, 'minus before': | all exposures, nothing left out:
+                                       used  low/high              |                  |                  |   mean   spread  (16-84%)/2  share below real      | minus 'before', error, made-up spread
+   12 to 1 h before                     854    4/2       178   174 |  -0.047 +- 0.158 |        .         | mean of the window itself -0.119, spread 0.163      | mean +0.238
+   0 to 1 h after                        61    0/1        57    55 |  +0.854 +- 0.427 |  +0.901 +- 0.441 |  +0.020   0.580    0.575       92.6%              |  +0.870 +- 0.599, 0.618
+   1 to 4 h after                       232    1/0       136   133 |  +0.118 +- 0.288 |  +0.165 +- 0.308 |  +0.012   0.377    0.400       64.6%              |  -0.174 +- 0.493, 0.411
+   4 to 8 h after                       330    0/0       159   155 |  -0.261 +- 0.271 |  -0.213 +- 0.299 |  +0.011   0.331    0.329       27.2%              |  -0.498 +- 0.501, 0.344
+   8 to 12 h after                      274    1/2       138   134 |  +0.140 +- 0.321 |  +0.187 +- 0.317 |  +0.001   0.349    0.347       69.8%              |  +0.289 +- 0.587, 0.379
+   1 to 8 h after (two together)        562    1/0       171   166 |  -0.101 +- 0.231 |  -0.053 +- 0.259 |  +0.012   0.283    0.281       40.4%              |  -0.361 +- 0.472, 0.301
+   4 to 12 h after (two together)       604    1/2       169   163 |  -0.084 +- 0.241 |  -0.037 +- 0.256 |  +0.007   0.276    0.269       41.8%              |  -0.146 +- 0.478, 0.292
+   0 to 12 h after (all four)           897    2/3       179   173 |  +0.038 +- 0.219 |  +0.085 +- 0.239 |  +0.010   0.248    0.246       60.0%              |  -0.080 +- 0.457, 0.264
+   planted drop of 1% in the 1-to-4-hour window: that window's mean moves by -0.886% (must be -1), the window before by +0.000%
+   single stars with 3 or more exposures 0 to 8 hours after flares: 117; mean lower than 3 errors: 4, higher than 3 errors: 2; with made-up flare times: 1.1 lower and 0.7 higher on average (of 83 stars)
+      kepler 9203794: 12 exposures, mean -2.26%, -3.6 errors; own scatter 1.5%, median magnitude 9.79
+      kepler 8847759: 3 exposures, mean -7.75%, -3.4 errors; own scatter 3.6%, median magnitude 11.60
+      kepler 6844101: 3 exposures, mean -4.01%, -3.3 errors; own scatter 1.9%, median magnitude 10.53
+      kepler 12406908: 7 exposures, mean +2.88%, 3.2 errors; own scatter 2.2%, median magnitude 9.76
+      kepler 3330684: 3 exposures, mean +3.50%, 3.1 errors; own scatter 1.4%, median magnitude 9.92
+      kepler 8249139: 5 exposures, mean -4.80%, -3.0 errors; own scatter 2.7%, median magnitude 11.44
+   (4.6 micrometres done, 60 s)
+
+Kepler stars, 12 micrometres: 68 stars with good exposures in the windows (saturated among them: 0); sigma per exposure, middle value 29.4%
+   window                         exposures  left out flares stars | mean, error      | minus 'before'   | made-up flare times, 500 repeats, 'minus before': | all exposures, nothing left out:
+                                       used  low/high              |                  |                  |   mean   spread  (16-84%)/2  share below real      | minus 'before', error, made-up spread
+   12 to 1 h before                     207    0/1        52    51 |  +0.381 +- 1.053 |        .         | mean of the window itself +1.030, spread 1.108      | mean +0.473
+   0 to 1 h after                        14    0/0        12    12 |  +3.274 +- 2.805 |  +2.893 +- 2.838 |  +0.596   4.240    3.131       80.8%              |  +2.801 +- 2.830, 4.769
+   1 to 4 h after                        60    0/0        38    38 |  +0.897 +- 1.802 |  +0.515 +- 1.251 |  +0.181   2.185    2.007       57.2%              |  +0.424 +- 1.266, 2.628
+   4 to 8 h after                        97    0/0        51    50 |  +2.567 +- 2.327 |  +2.186 +- 1.834 |  +0.179   2.230    1.806       87.4%              |  +2.094 +- 1.814, 2.475
+   8 to 12 h after                       70    0/0        42    41 |  +0.636 +- 0.830 |  +0.254 +- 0.983 |  +0.093   2.266    2.041       52.0%              |  +0.162 +- 1.024, 3.037
+   1 to 8 h after (two together)        157    0/0        54    53 |  +1.913 +- 1.830 |  +1.532 +- 1.248 |  +0.093   1.809    1.542       82.8%              |  +1.440 +- 1.238, 2.063
+   4 to 12 h after (two together)       167    0/0        54    53 |  +1.688 +- 1.388 |  +1.307 +- 0.986 |  +0.037   1.846    1.589       80.2%              |  +1.215 +- 0.985, 2.291
+   0 to 12 h after (all four)           241    0/0        57    56 |  +1.573 +- 1.321 |  +1.192 +- 0.821 |  -0.028   1.567    1.378       80.4%              |  +1.100 +- 0.823, 1.791
+   planted drop of 1% in the 1-to-4-hour window: that window's mean moves by -1.009% (must be -1), the window before by +0.000%
+   single stars with 3 or more exposures 0 to 8 hours after flares: 31; mean lower than 3 errors: 0, higher than 3 errors: 1; with made-up flare times: 0.0 lower and 0.2 higher on average (of 18 stars)
+      kepler 4069222: 3 exposures, mean +77.84%, 4.8 errors; own scatter 23.2%, median magnitude 10.82
+   (12 micrometres done, 63 s)
+
+single stars whose mean 0 to 8 hours after flares is off by more than 3 errors in either band (both bands shown; wild exposures left out):
+   tess    33878971   | 3.4 um:  5 exposures, mean  +3.22%,  +4.0 errors | 4.6 um:  4 exposures, mean  +3.77%,  +4.2 errors
+   tess    150431617  | 3.4 um:  3 exposures, mean  +3.29%,  +3.1 errors | 4.6 um:  4 exposures, mean  +0.40%,  +0.4 errors
+   tess    167042097  | 3.4 um:  5 exposures, mean  +2.60%,  +3.4 errors | 4.6 um:  4 exposures, mean  +0.96%,  +1.2 errors
+   tess    219790151  | 3.4 um: 11 exposures, mean -17.08%,  -4.0 errors | 4.6 um: 11 exposures, mean  -0.87%,  -0.6 errors
+   tess    229935880  | 3.4 um:  3 exposures, mean  -0.37%,  -0.3 errors | 4.6 um:  3 exposures, mean  +4.97%,  +3.3 errors
+   tess    441734910  | 3.4 um:  3 exposures, mean  +1.44%,  +1.5 errors | 4.6 um:  3 exposures, mean  +2.85%,  +3.5 errors
+   kepler  3330684    | 3.4 um:  3 exposures, mean  -0.44%,  -0.4 errors | 4.6 um:  3 exposures, mean  +3.50%,  +3.1 errors
+   kepler  4245449    | 3.4 um:  6 exposures, mean  -3.50%,  -3.4 errors | 4.6 um:  6 exposures, mean  -1.89%,  -1.7 errors
+   kepler  5608037    | 3.4 um:  3 exposures, mean  -6.28%,  -5.0 errors | 4.6 um:  3 exposures, mean  +0.25%,  +0.2 errors
+   kepler  6609906    | 3.4 um:  4 exposures, mean  -4.49%,  -3.1 errors | 4.6 um:  4 exposures, mean  -2.48%,  -1.2 errors
+   kepler  6844101    | 3.4 um:  3 exposures, mean  -2.46%,  -2.0 errors | 4.6 um:  3 exposures, mean  -4.01%,  -3.3 errors
+   kepler  8249139    | 3.4 um:  5 exposures, mean  +2.96%,  +2.6 errors | 4.6 um:  5 exposures, mean  -4.80%,  -3.0 errors
+   kepler  8847759    | 3.4 um:  3 exposures, mean  -1.78%,  -1.0 errors | 4.6 um:  3 exposures, mean  -7.75%,  -3.4 errors
+   kepler  9203794    | 3.4 um: 11 exposures, mean  -0.90%,  -1.3 errors | 4.6 um: 12 exposures, mean  -2.26%,  -3.6 errors
+   kepler  10745663   | 3.4 um:  3 exposures, mean  +5.77%,  +3.1 errors | 4.6 um:  3 exposures, mean  -0.79%,  -0.2 errors
+   kepler  11968008   | 3.4 um:  4 exposures, mean  -4.94%,  -4.0 errors | 4.6 um:  4 exposures, mean  +2.03%,  +1.4 errors
+   kepler  12406908   | 3.4 um:  7 exposures, mean  +2.50%,  +2.9 errors | 4.6 um:  7 exposures, mean  +2.88%,  +3.2 errors
+
+------------------------------------------------------------------------------------------------------------------------------------------------------
+THE KEPLER STARS AGAIN, the cold and the warm months of the first mission apart (the telescope ran out of coolant on 29 September 2010)
+
+Kepler stars, cold months (January to September 2010), 3.4 micrometres: 114 stars with good exposures in the windows (saturated among them: 2); sigma per exposure, middle value 2.6%
+   window                         exposures  left out flares stars | mean, error      | minus 'before'   | made-up flare times, 500 repeats, 'minus before': | all exposures, nothing left out:
+                                       used  low/high              |                  |                  |   mean   spread  (16-84%)/2  share below real      | minus 'before', error, made-up spread
+   12 to 1 h before                     466    0/2        93    92 |  +0.148 +- 0.114 |        .         | mean of the window itself -0.076, spread 0.150      | mean +0.242
+   0 to 1 h after                        35    0/0        32    32 |  +0.172 +- 0.481 |  +0.023 +- 0.498 |  +0.015   0.560    0.573       51.6%              |  -0.071 +- 0.503, 0.986
+   1 to 4 h after                       118    0/0        67    67 |  +0.401 +- 0.288 |  +0.252 +- 0.279 |  -0.004   0.339    0.325       78.2%              |  +0.158 +- 0.280, 0.618
+   4 to 8 h after                       180    0/0        81    80 |  -0.264 +- 0.288 |  -0.412 +- 0.320 |  +0.028   0.335    0.337        9.6%              |  -0.507 +- 0.286, 0.505
+   8 to 12 h after                      155    1/2        73    72 |  -0.076 +- 0.305 |  -0.225 +- 0.328 |  +0.025   0.336    0.324       21.4%              |  -0.212 +- 0.375, 0.488
+   1 to 8 h after (two together)        298    0/0        85    84 |  +0.001 +- 0.234 |  -0.148 +- 0.252 |  +0.014   0.277    0.279       28.4%              |  -0.242 +- 0.229, 0.462
+   4 to 12 h after (two together)       335    1/2        85    84 |  -0.179 +- 0.264 |  -0.328 +- 0.295 |  +0.025   0.278    0.275       10.2%              |  -0.371 +- 0.288, 0.406
+   0 to 12 h after (all four)           488    1/2        89    88 |  -0.010 +- 0.213 |  -0.158 +- 0.238 |  +0.017   0.245    0.237       23.6%              |  -0.219 +- 0.237, 0.398
+   planted drop of 1% in the 1-to-4-hour window: that window's mean moves by -1.004% (must be -1), the window before by +0.000%
+   single stars with 3 or more exposures 0 to 8 hours after flares: 61; mean lower than 3 errors: 0, higher than 3 errors: 0; with made-up flare times: 0.3 lower and 0.3 higher on average (of 41 stars)
+
+Kepler stars without the saturated ones, cold months (January to September 2010), 3.4 micrometres: 112 stars with good exposures in the windows (saturated among them: 0); sigma per exposure, middle value 2.6%
+   window                         exposures  left out flares stars | mean, error      | minus 'before'   | made-up flare times, 500 repeats, 'minus before': | all exposures, nothing left out:
+                                       used  low/high              |                  |                  |   mean   spread  (16-84%)/2  share below real      | minus 'before', error, made-up spread
+   12 to 1 h before                     454    0/2        91    90 |  +0.135 +- 0.116 |        .         | mean of the window itself -0.074, spread 0.152      | mean +0.232
+   0 to 1 h after                        35    0/0        32    32 |  +0.172 +- 0.515 |  +0.037 +- 0.536 |  +0.019   0.572    0.571       51.4%              |  -0.060 +- 0.539, 1.018
+   1 to 4 h after                       115    0/0        65    65 |  +0.366 +- 0.291 |  +0.231 +- 0.283 |  -0.005   0.341    0.335       75.8%              |  +0.134 +- 0.282, 0.636
+   4 to 8 h after                       175    0/0        79    78 |  -0.193 +- 0.295 |  -0.328 +- 0.319 |  +0.027   0.342    0.348       16.0%              |  -0.425 +- 0.289, 0.520
+   8 to 12 h after                      152    1/1        71    70 |  +0.050 +- 0.309 |  -0.085 +- 0.329 |  +0.022   0.345    0.339       37.4%              |  -0.193 +- 0.388, 0.505
+   1 to 8 h after (two together)        290    0/0        83    82 |  +0.031 +- 0.243 |  -0.104 +- 0.257 |  +0.013   0.281    0.275       34.4%              |  -0.202 +- 0.235, 0.476
+   4 to 12 h after (two together)       327    1/1        83    82 |  -0.083 +- 0.268 |  -0.218 +- 0.293 |  +0.024   0.284    0.287       19.8%              |  -0.319 +- 0.296, 0.418
+   0 to 12 h after (all four)           477    1/1        87    86 |  +0.047 +- 0.216 |  -0.087 +- 0.238 |  +0.016   0.249    0.257       36.0%              |  -0.188 +- 0.243, 0.410
+   planted drop of 1% in the 1-to-4-hour window: that window's mean moves by -1.004% (must be -1), the window before by +0.000%
+   single stars with 3 or more exposures 0 to 8 hours after flares: 60; mean lower than 3 errors: 0, higher than 3 errors: 0; with made-up flare times: 0.2 lower and 0.3 higher on average (of 39 stars)
+   (3.4 micrometres, cold months (January to September 2010) done, 67 s)
+
+Kepler stars, cold months (January to September 2010), 4.6 micrometres: 116 stars with good exposures in the windows (saturated among them: 0); sigma per exposure, middle value 3.9%
+   window                         exposures  left out flares stars | mean, error      | minus 'before'   | made-up flare times, 500 repeats, 'minus before': | all exposures, nothing left out:
+                                       used  low/high              |                  |                  |   mean   spread  (16-84%)/2  share below real      | minus 'before', error, made-up spread
+   12 to 1 h before                     471    0/2        94    93 |  +0.188 +- 0.165 |        .         | mean of the window itself +0.027, spread 0.186      | mean +1.201
+   0 to 1 h after                        34    0/1        31    31 |  +1.929 +- 0.739 |  +1.741 +- 0.751 |  +0.107   0.717    0.677       98.4%              |  +1.172 +- 1.261, 0.874
+   1 to 4 h after                       120    0/0        69    69 |  +0.494 +- 0.404 |  +0.306 +- 0.411 |  +0.054   0.451    0.459       72.2%              |  -0.707 +- 1.097, 0.488
+   4 to 8 h after                       182    0/1        83    82 |  -0.111 +- 0.307 |  -0.300 +- 0.352 |  +0.012   0.412    0.410       21.4%              |  -1.164 +- 1.100, 0.474
+   8 to 12 h after                      157    1/2        74    73 |  +0.716 +- 0.301 |  +0.528 +- 0.334 |  +0.005   0.404    0.403       88.8%              |  -0.092 +- 1.226, 0.451
+   1 to 8 h after (two together)        302    0/1        88    87 |  +0.124 +- 0.285 |  -0.065 +- 0.318 |  +0.031   0.343    0.349       36.6%              |  -0.988 +- 1.084, 0.382
+   4 to 12 h after (two together)       339    1/3        87    86 |  +0.255 +- 0.224 |  +0.067 +- 0.274 |  +0.008   0.331    0.326       56.0%              |  -0.682 +- 1.069, 0.374
+   0 to 12 h after (all four)           493    1/4        92    91 |  +0.437 +- 0.216 |  +0.249 +- 0.256 |  +0.028   0.292    0.283       76.6%              |  -0.549 +- 1.045, 0.321
+   planted drop of 1% in the 1-to-4-hour window: that window's mean moves by -1.005% (must be -1), the window before by +0.000%
+   single stars with 3 or more exposures 0 to 8 hours after flares: 62; mean lower than 3 errors: 1, higher than 3 errors: 2; with made-up flare times: 0.0 lower and 0.1 higher on average (of 42 stars)
+      kepler 11862915: 3 exposures, mean +6.95%, 4.6 errors; own scatter nan%, median magnitude 10.11
+      kepler 8784119: 3 exposures, mean -7.72%, -3.9 errors; own scatter nan%, median magnitude 11.14
+      kepler 2692708: 3 exposures, mean +4.89%, 3.3 errors; own scatter nan%, median magnitude 8.95
+   (4.6 micrometres, cold months (January to September 2010) done, 72 s)
+
+Kepler stars, cold months (January to September 2010), 12 micrometres: 68 stars with good exposures in the windows (saturated among them: 0); sigma per exposure, middle value 29.4%
+   window                         exposures  left out flares stars | mean, error      | minus 'before'   | made-up flare times, 500 repeats, 'minus before': | all exposures, nothing left out:
+                                       used  low/high              |                  |                  |   mean   spread  (16-84%)/2  share below real      | minus 'before', error, made-up spread
+   12 to 1 h before                     207    0/1        52    51 |  +0.381 +- 1.024 |        .         | mean of the window itself +1.044, spread 1.085      | mean +0.473
+   0 to 1 h after                        14    0/0        12    12 |  +3.274 +- 2.787 |  +2.893 +- 2.825 |  +1.586   5.991    3.773       74.4%              |  +2.801 +- 2.813, 6.785
+   1 to 4 h after                        60    0/0        38    38 |  +0.897 +- 1.816 |  +0.515 +- 1.274 |  +0.074   2.178    1.879       60.8%              |  +0.424 +- 1.283, 2.557
+   4 to 8 h after                        97    0/0        51    50 |  +2.567 +- 2.202 |  +2.186 +- 1.755 |  +0.113   2.161    1.942       85.0%              |  +2.094 +- 1.741, 2.409
+   8 to 12 h after                       70    0/0        42    41 |  +0.636 +- 0.833 |  +0.254 +- 0.936 |  -0.020   2.313    1.963       56.0%              |  +0.162 +- 0.963, 2.512
+   1 to 8 h after (two together)        157    0/0        54    53 |  +1.913 +- 1.751 |  +1.532 +- 1.205 |  +0.041   1.722    1.522       85.0%              |  +1.440 +- 1.197, 1.926
+   4 to 12 h after (two together)       167    0/0        54    53 |  +1.688 +- 1.298 |  +1.307 +- 0.927 |  -0.049   1.847    1.590       80.4%              |  +1.215 +- 0.926, 2.019
+   0 to 12 h after (all four)           241    0/0        57    56 |  +1.573 +- 1.259 |  +1.192 +- 0.775 |  -0.076   1.592    1.326       82.8%              |  +1.100 +- 0.773, 1.764
+   planted drop of 1% in the 1-to-4-hour window: that window's mean moves by -1.009% (must be -1), the window before by +0.000%
+   single stars with 3 or more exposures 0 to 8 hours after flares: 31; mean lower than 3 errors: 0, higher than 3 errors: 1; with made-up flare times: 0.0 lower and 0.2 higher on average (of 18 stars)
+      kepler 4069222: 3 exposures, mean +77.84%, 4.8 errors; own scatter 23.2%, median magnitude 10.82
+   (12 micrometres, cold months (January to September 2010) done, 75 s)
+
+Kepler stars, warm months (October 2010 to January 2011), 3.4 micrometres: 94 stars with good exposures in the windows (saturated among them: 0); sigma per exposure, middle value 3.1%
+   window                         exposures  left out flares stars | mean, error      | minus 'before'   | made-up flare times, 500 repeats, 'minus before': | all exposures, nothing left out:
+                                       used  low/high              |                  |                  |   mean   spread  (16-84%)/2  share below real      | minus 'before', error, made-up spread
+   12 to 1 h before                     368    2/2        81    78 |  -0.301 +- 0.185 |        .         | mean of the window itself -0.275, spread 0.238      | mean -0.225
+   0 to 1 h after                        26    0/0        25    23 |  +0.273 +- 0.384 |  +0.574 +- 0.378 |  +0.027   0.994    0.960       68.8%              |  +0.498 +- 0.388, 2.928
+   1 to 4 h after                       107    2/0        65    64 |  -0.193 +- 0.383 |  +0.109 +- 0.424 |  -0.079   0.602    0.584       64.4%              |  -0.524 +- 0.651, 1.589
+   4 to 8 h after                       141    2/0        73    71 |  -0.446 +- 0.317 |  -0.145 +- 0.364 |  -0.054   0.535    0.521       44.6%              |  -0.900 +- 0.668, 1.446
+   8 to 12 h after                      106    2/0        60    58 |  -0.858 +- 0.418 |  -0.557 +- 0.463 |  -0.054   0.537    0.531       17.6%              |  -1.054 +- 0.545, 1.430
+   1 to 8 h after (two together)        248    4/0        81    78 |  -0.336 +- 0.261 |  -0.035 +- 0.317 |  -0.065   0.440    0.434       52.4%              |  -0.738 +- 0.602, 1.164
+   4 to 12 h after (two together)       247    4/0        78    75 |  -0.616 +- 0.268 |  -0.315 +- 0.326 |  -0.054   0.430    0.413       24.6%              |  -0.964 +- 0.475, 1.130
+   0 to 12 h after (all four)           380    6/0        84    81 |  -0.423 +- 0.212 |  -0.122 +- 0.275 |  -0.052   0.385    0.378       44.2%              |  -0.724 +- 0.455, 0.999
+   planted drop of 1% in the 1-to-4-hour window: that window's mean moves by -0.998% (must be -1), the window before by +0.000%
+   single stars with 3 or more exposures 0 to 8 hours after flares: 52; mean lower than 3 errors: 0, higher than 3 errors: 0; with made-up flare times: 0.4 lower and 0.1 higher on average (of 32 stars)
+   (3.4 micrometres, warm months (October 2010 to January 2011) done, 79 s)
+
+Kepler stars, warm months (October 2010 to January 2011), 4.6 micrometres: 98 stars with good exposures in the windows (saturated among them: 0); sigma per exposure, middle value 4.7%
+   window                         exposures  left out flares stars | mean, error      | minus 'before'   | made-up flare times, 500 repeats, 'minus before': | all exposures, nothing left out:
+                                       used  low/high              |                  |                  |   mean   spread  (16-84%)/2  share below real      | minus 'before', error, made-up spread
+   12 to 1 h before                     382    3/2        83    80 |  -0.140 +- 0.335 |        .         | mean of the window itself -0.235, spread 0.282      | mean -0.344
+   0 to 1 h after                        27    0/0        26    24 |  -0.324 +- 0.675 |  -0.183 +- 0.729 |  -0.053   1.063    1.077       44.8%              |  +0.020 +- 0.736, 1.149
+   1 to 4 h after                       113    0/0        67    65 |  +0.155 +- 0.384 |  +0.295 +- 0.410 |  +0.014   0.650    0.637       66.6%              |  +0.499 +- 0.547, 0.713
+   4 to 8 h after                       147    0/0        76    74 |  -0.592 +- 0.456 |  -0.451 +- 0.457 |  +0.029   0.603    0.593       20.2%              |  -0.247 +- 0.609, 0.667
+   8 to 12 h after                      117    0/0        63    61 |  -0.552 +- 0.441 |  -0.412 +- 0.485 |  +0.108   0.641    0.626       22.2%              |  -0.208 +- 0.517, 0.719
+   1 to 8 h after (two together)        260    0/0        83    80 |  -0.267 +- 0.360 |  -0.127 +- 0.369 |  +0.028   0.499    0.469       37.6%              |  +0.077 +- 0.534, 0.554
+   4 to 12 h after (two together)       264    0/0        82    79 |  -0.575 +- 0.318 |  -0.434 +- 0.344 |  +0.072   0.500    0.500       16.0%              |  -0.231 +- 0.475, 0.567
+   0 to 12 h after (all four)           404    0/0        87    84 |  -0.350 +- 0.287 |  -0.210 +- 0.319 |  +0.052   0.447    0.438       27.8%              |  -0.006 +- 0.459, 0.503
+   planted drop of 1% in the 1-to-4-hour window: that window's mean moves by -1.002% (must be -1), the window before by +0.000%
+   single stars with 3 or more exposures 0 to 8 hours after flares: 55; mean lower than 3 errors: 0, higher than 3 errors: 1; with made-up flare times: 0.4 lower and 0.0 higher on average (of 33 stars)
+      kepler 7102500: 3 exposures, mean +4.61%, 3.3 errors; own scatter nan%, median magnitude 10.32
+   (4.6 micrometres, warm months (October 2010 to January 2011) done, 83 s)
+
+======================================================================================================================================================
+PART A. THE INFRARED ALONE: runs of 3 or more exposures in a row that are all low (or all high) at 4.6 micrometres.
+exposures good in both bands: 2561095; in pieces of 8 or more, of stars with 30 or more such exposures: 2464007 exposures, 111641 pieces, 4510 stars
+
+ALL STARS, ALL YEARS: 2464007 exposures, 111641 pieces, 4510 stars; own scatter per exposure, middle value: 1.6% at 3.4 and 2.0% at 4.6 micrometres
+   single exposures lower than 2 scatters at 4.6: 4.68%; higher: 4.89% (bell curve: 2.28% each)
+   runs of 3 or more LOW  exposures:  613 on  534 stars | seen at 3.4 too: 161 (deeper at 4.6:  80, not deeper at 4.6:  81) | not seen at 3.4: 452
+      after shuffling each piece in time (20 times):   504.3 (spread 26.6)   | seen at 3.4 too: 115.7 (14.5)  (deeper at 4.6:  66.7 ( 9.4), not:  49.0 ( 7.2)) | not seen at 3.4: 388.6 (22.2)
+   runs of 3 or more HIGH exposures:  574 on  488 stars | seen at 3.4 too: 158 (higher at 4.6:  54, not higher at 4.6: 104) | not seen at 3.4: 416
+      after shuffling each piece in time (20 times):   439.2 (spread 17.5)   | seen at 3.4 too:  93.2 ( 9.7)  (higher at 4.6:  39.2 ( 6.4), not:  54.0 ( 8.5)) | not seen at 3.4: 346.1 (13.7)
+   stars with the most low runs: tess 277102246 (5), tess 167602025 (4), tess 219787770 (4), tess 233738219 (4), tess 149475559 (3), tess 150066550 (3), tess 179381768 (3), tess 219757125 (3)
+   stars with the most high runs: tess 233738348 (7), tess 327551575 (5), tess 167344029 (4), tess 149603524 (3), tess 220432563 (3), tess 233074272 (3), tess 236757919 (3), tess 271795905 (3)
+   the 10 deepest LOW runs seen in both bands and deeper at 4.6 (the sign a warm swarm would give); "of" = exposures in the piece:
+      star               date       exp.    of  hours |    at 4.6    at 3.4 | scat 4.6 scat 3.4 | mag4.6   sharp
+      tess 158318859     2015-04-21    3    22    4.7 |    -40.3%    -16.3% |     8.9%     7.3% |  15.44     all
+      kepler 10742131    2018-10-21    3    24    3.1 |    -31.9%     -5.7% |    10.4%     4.8% |  13.93  0 of 3
+      tess 350297825     2018-02-06    4    39    3.1 |    -30.5%    -12.6% |    11.3%     8.5% |  13.98  3 of 4
+      kepler 3100568     2015-04-18    3    22    3.2 |    -22.7%     -4.2% |     7.8%     3.6% |  13.35     all
+      kepler 7107311     2022-04-20    4    27    3.1 |    -19.8%     -3.2% |     5.4%     3.0% |  12.83  1 of 4
+      kepler 7506027     2023-09-27    3    22    3.1 |    -12.8%     -3.0% |     3.9%     2.2% |  12.21  1 of 3
+      tess 219771690     2024-07-19    3    57    3.1 |    -12.3%     -2.5% |     1.9%     1.5% |  10.34  1 of 3
+      tess 55387764      2010-12-31    5    49   12.7 |    -10.9%     -1.8% |     1.7%     1.6% |  10.15  2 of 5
+      kepler 12690208    2020-05-03    3    20    6.3 |    -10.9%     -2.7% |     3.5%     2.3% |  12.09  0 of 3
+      kepler 6542087     2020-05-04    4    19    6.3 |    -10.9%     -3.6% |     4.9%     2.6% |  12.50  0 of 4
+   the 10 deepest LOW runs seen in both bands and not deeper at 4.6 (what an eclipse gives):
+      star               date       exp.    of  hours |    at 4.6    at 3.4 | scat 4.6 scat 3.4 | mag4.6   sharp
+      tess 369705840     2023-05-31    4    21   14.0 |    -35.8%    -38.3% |    11.6%    11.9% |  12.53     all
+      tess 339812943     2015-02-16    3    18    6.3 |    -18.9%    -26.0% |     7.2%    18.1% |   6.22  2 of 3
+      tess 99653557      2021-03-07    3    17    6.3 |    -12.1%    -13.4% |     4.2%     3.4% |  11.01     all
+      kepler 7033830     2019-04-30    3    18    4.7 |     -8.7%     -5.2% |     3.0%     2.3% |  11.80  0 of 3
+      tess 264767454     2010-12-02    3    42    3.2 |     -6.7%     -5.0% |     1.7%     1.5% |   9.85     all
+      kepler 6535050     2022-10-14    3    17    3.1 |     -6.7%     -3.0% |     2.8%     1.9% |  11.66  1 of 3
+      tess 340065447     2010-11-22    3    45    3.2 |     -6.7%     -5.8% |     1.9%     1.5% |  10.17     all
+      tess 58544652      2010-08-30    3     9    6.4 |     -6.5%     -6.2% |     2.0%     2.4% |   7.03     all
+      tess 229742951     2011-01-23    3    88    3.2 |     -6.5%     -7.3% |     1.5%     5.2% |   7.53  2 of 3
+      tess 29779122      2010-11-21    3    64    3.2 |     -6.4%     -4.5% |     1.8%     1.5% |  10.52     all
+   the 10 highest HIGH runs seen in both bands:
+      star               date       exp.    of  hours |    at 4.6    at 3.4 | scat 4.6 scat 3.4 | mag4.6   sharp
+      tess 233738348     2022-11-14   14    71   40.7 |   +125.3%   +150.9% |    21.6%    13.0% |  13.32 9 of 14
+      kepler 7434867     2019-10-03    3    19    6.3 |    +94.1%    +16.0% |    22.6%     9.9% |  14.26  2 of 3
+      tess 233738348     2010-11-22    6    77   19.0 |    +92.8%   +119.7% |    21.6%    13.0% |  13.85     all
+      tess 233738348     2022-11-13    3    71    6.3 |    +81.8%    +81.7% |    21.6%    13.0% |  13.59  2 of 3
+      tess 233738348     2021-11-13    4    71    9.4 |    +79.9%    +93.5% |    21.6%    13.0% |  13.77  3 of 4
+      tess 233738348     2010-11-23    4    77    9.5 |    +61.5%    +75.9% |    21.6%    13.0% |  14.02     all
+      tess 233738348     2020-11-05    4    69    9.4 |    +60.9%    +76.9% |    21.6%    13.0% |  13.70     all
+      tess 158318859     2022-09-30    3    20    3.1 |    +59.3%    +21.1% |     8.9%     7.3% |  14.42     all
+      tess 233738348     2023-11-05    7    64   24.8 |    +55.9%    +85.5% |    21.6%    13.0% |  13.73  5 of 7
+      tess 20325775      2015-12-20    3     9    4.7 |    +44.0%     +4.7% |     1.1%     1.1% |   8.85     all
+
+runs per 100,000 exposures, by phase of the mission (LOW: all, of the swarm sign = seen at 3.4 too and deeper at 4.6 | HIGH: all, mirrored)
+   NEOWISE, 2013 to 2024                                     2210620 exposures |  257 (  11.6)   26 ( 1.18) |  326 (  14.7)   31 ( 1.40)
+   first mission, cold, 4 bands (January to August 2010)      136244 exposures |   67 (  49.2)    5 ( 3.67) |   82 (  60.2)   10 ( 7.34)
+   first mission, 3 bands (August and September 2010)          21374 exposures |    7 (  32.8)    0 ( 0.00) |   16 (  74.9)    0 ( 0.00)
+   first mission, warm (October 2010 to January 2011)          95769 exposures |  282 ( 294.5)   49 (51.16) |  150 ( 156.6)   13 (13.57)
+
+ALL STARS, WITHOUT THE WARM MONTHS OF THE FIRST MISSION: 2368238 exposures, 107704 pieces, 4510 stars; own scatter per exposure, middle value: 1.6% at 3.4 and 2.0% at 4.6 micrometres
+   single exposures lower than 2 scatters at 4.6: 4.33%; higher: 4.71% (bell curve: 2.28% each)
+   runs of 3 or more LOW  exposures:  331 on  310 stars | seen at 3.4 too:  82 (deeper at 4.6:  31, not deeper at 4.6:  51) | not seen at 3.4: 249
+      after shuffling each piece in time (20 times):   245.9 (spread 16.7)   | seen at 3.4 too:  49.8 ( 7.4)  (deeper at 4.6:  24.6 ( 4.3), not:  25.1 ( 5.6)) | not seen at 3.4: 196.2 (15.2)
+   runs of 3 or more HIGH exposures:  424 on  373 stars | seen at 3.4 too: 132 (higher at 4.6:  41, not higher at 4.6:  91) | not seen at 3.4: 292
+      after shuffling each piece in time (20 times):   319.8 (spread 15.0)   | seen at 3.4 too:  72.1 ( 7.3)  (higher at 4.6:  29.6 ( 4.4), not:  42.5 ( 6.9)) | not seen at 3.4: 247.7 (13.8)
+   stars with the most low runs: tess 277102246 (4), tess 359641042 (3), tess 118807628 (2), tess 148841573 (2), tess 153046829 (2), tess 160142472 (2), tess 179381768 (2), tess 207142605 (2)
+   stars with the most high runs: tess 233738348 (5), tess 327551575 (5), tess 167344029 (4), tess 149603524 (3), tess 236757919 (3), tess 271795905 (3), tess 288344202 (3), tess 289726188 (3)
+   the 10 deepest LOW runs seen in both bands and deeper at 4.6 (the sign a warm swarm would give); "of" = exposures in the piece:
+      star               date       exp.    of  hours |    at 4.6    at 3.4 | scat 4.6 scat 3.4 | mag4.6   sharp
+      tess 158318859     2015-04-21    3    22    4.7 |    -40.3%    -16.3% |     8.9%     7.3% |  15.44     all
+      kepler 10742131    2018-10-21    3    24    3.1 |    -31.9%     -5.7% |    10.4%     4.8% |  13.93  0 of 3
+      tess 350297825     2018-02-06    4    39    3.1 |    -30.5%    -12.6% |    11.3%     8.5% |  13.98  3 of 4
+      kepler 3100568     2015-04-18    3    22    3.2 |    -22.7%     -4.2% |     7.8%     3.6% |  13.35     all
+      kepler 7107311     2022-04-20    4    27    3.1 |    -19.8%     -3.2% |     5.4%     3.0% |  12.83  1 of 4
+      kepler 7506027     2023-09-27    3    22    3.1 |    -12.8%     -3.0% |     3.9%     2.2% |  12.21  1 of 3
+      tess 219771690     2024-07-19    3    57    3.1 |    -12.3%     -2.5% |     1.9%     1.5% |  10.34  1 of 3
+      kepler 12690208    2020-05-03    3    20    6.3 |    -10.9%     -2.7% |     3.5%     2.3% |  12.09  0 of 3
+      kepler 6542087     2020-05-04    4    19    6.3 |    -10.9%     -3.6% |     4.9%     2.6% |  12.50  0 of 4
+      kepler 8030499     2024-04-28    3    20    6.2 |    -10.1%     -3.0% |     3.9%     2.3% |  12.23  1 of 3
+   the 10 deepest LOW runs seen in both bands and not deeper at 4.6 (what an eclipse gives):
+      star               date       exp.    of  hours |    at 4.6    at 3.4 | scat 4.6 scat 3.4 | mag4.6   sharp
+      tess 369705840     2023-05-31    4    21   14.0 |    -35.8%    -38.3% |    11.6%    11.9% |  12.53     all
+      tess 339812943     2015-02-16    3    18    6.3 |    -18.9%    -26.0% |     7.2%    18.1% |   6.22  2 of 3
+      tess 99653557      2021-03-07    3    17    6.3 |    -12.1%    -13.4% |     4.2%     3.4% |  11.01     all
+      kepler 7033830     2019-04-30    3    18    4.7 |     -8.7%     -5.2% |     3.0%     2.3% |  11.80  0 of 3
+      kepler 6535050     2022-10-14    3    17    3.1 |     -6.7%     -3.0% |     2.8%     1.9% |  11.66  1 of 3
+      tess 58544652      2010-08-30    3     9    6.4 |     -6.5%     -6.2% |     2.0%     2.4% |   7.03     all
+      tess 229949340     2014-06-01    4    31    9.5 |     -6.2%     -3.9% |     1.7%     1.6% |   9.97  0 of 4
+      kepler 1573138     2010-04-22    4    21    7.9 |     -6.2%     -7.9% |     1.9%     2.0% |   9.82     all
+      tess 382720578     2016-02-26    3    11    3.1 |     -6.0%     -4.4% |     1.8%     1.9% |   8.71     all
+      kepler 9405969     2024-05-03    3    19    4.6 |     -5.6%     -4.3% |     1.9%     1.6% |  10.53  0 of 3
+   the 10 highest HIGH runs seen in both bands:
+      star               date       exp.    of  hours |    at 4.6    at 3.4 | scat 4.6 scat 3.4 | mag4.6   sharp
+      tess 233738348     2022-11-14   14    71   40.7 |   +125.3%   +150.9% |    21.6%    13.0% |  13.32 9 of 14
+      kepler 7434867     2019-10-03    3    19    6.3 |    +94.1%    +16.0% |    22.6%     9.9% |  14.26  2 of 3
+      tess 233738348     2022-11-13    3    71    6.3 |    +81.8%    +81.7% |    21.6%    13.0% |  13.59  2 of 3
+      tess 233738348     2021-11-13    4    71    9.4 |    +79.9%    +93.5% |    21.6%    13.0% |  13.77  3 of 4
+      tess 233738348     2020-11-05    4    69    9.4 |    +60.9%    +76.9% |    21.6%    13.0% |  13.70     all
+      tess 158318859     2022-09-30    3    20    3.1 |    +59.3%    +21.1% |     8.9%     7.3% |  14.42     all
+      tess 233738348     2023-11-05    7    64   24.8 |    +55.9%    +85.5% |    21.6%    13.0% |  13.73  5 of 7
+      tess 20325775      2015-12-20    3     9    4.7 |    +44.0%     +4.7% |     1.1%     1.1% |   8.85     all
+      tess 369705840     2021-05-30    3    25    1.6 |    +41.8%    +24.8% |    11.6%    11.9% |  12.63     all
+      tess 307986891     2010-01-17    3    28    9.5 |    +32.9%    +23.6% |     8.4%    11.0% |   8.15     all
+
+ALL STARS, THE WARM MONTHS ONLY (October 2010 to January 2011): 95769 exposures, 3937 pieces, 3538 stars; own scatter per exposure, middle value: 1.8% at 3.4 and 2.2% at 4.6 micrometres
+   single exposures lower than 2 scatters at 4.6: 13.33%; higher: 9.39% (bell curve: 2.28% each)
+   runs of 3 or more LOW  exposures:  282 on  256 stars | seen at 3.4 too:  79 (deeper at 4.6:  49, not deeper at 4.6:  30) | not seen at 3.4: 203
+      after shuffling each piece in time (20 times):   269.8 (spread 17.7)   | seen at 3.4 too:  68.5 ( 7.7)  (deeper at 4.6:  40.5 ( 6.1), not:  27.9 ( 5.2)) | not seen at 3.4: 201.3 (15.3)
+   runs of 3 or more HIGH exposures:  150 on  144 stars | seen at 3.4 too:  26 (higher at 4.6:  13, not higher at 4.6:  13) | not seen at 3.4: 124
+      after shuffling each piece in time (20 times):   125.0 (spread 11.6)   | seen at 3.4 too:  21.5 ( 5.3)  (higher at 4.6:  12.1 ( 2.2), not:   9.4 ( 4.2)) | not seen at 3.4: 103.5 ( 9.5)
+   stars with the most low runs: tess 167602025 (3), tess 219787770 (3), tess 233738219 (3), tess 393490554 (3), tess 38461453 (2), tess 149475559 (2), tess 150066550 (2), tess 177115978 (2)
+   stars with the most high runs: tess 220432563 (2), tess 233074272 (2), tess 233738348 (2), tess 335719772 (2), tess 349944772 (2), tess 406857100 (2), tess 31852565 (1), tess 33714944 (1)
+   the 10 deepest LOW runs seen in both bands and deeper at 4.6 (the sign a warm swarm would give); "of" = exposures in the piece:
+      star               date       exp.    of  hours |    at 4.6    at 3.4 | scat 4.6 scat 3.4 | mag4.6   sharp
+      tess 55387764      2010-12-31    5    49   12.7 |    -10.9%     -1.8% |     1.7%     1.6% |  10.15  2 of 5
+      tess 219223683     2011-01-16    3    36    3.2 |     -9.8%     -2.4% |     1.5%     1.2% |   9.47     all
+      tess 341729008     2010-12-11    4    41    4.8 |     -9.7%     -5.0% |     1.9%     1.7% |  10.43     all
+      tess 177115978     2011-01-19    4    96    4.8 |     -9.6%     -1.9% |     1.5%     1.4% |   9.37     all
+      tess 389568266     2010-12-08    4   164    4.8 |     -9.5%     -2.0% |     1.7%     1.4% |   9.97  3 of 4
+      tess 31740375      2010-11-28    3    23    3.2 |     -9.4%     -2.0% |     1.5%     1.4% |   9.18  2 of 3
+      tess 219993473     2010-12-11    3    23    3.2 |     -9.3%     -2.3% |     1.4%     1.2% |   9.33  2 of 3
+      tess 92858906      2011-01-13    3    21    3.2 |     -9.3%     -3.7% |     1.5%     1.4% |   9.21     all
+      tess 31780319      2010-11-22    3    41    3.2 |     -8.9%     -4.8% |     1.6%     1.6% |   8.97  2 of 3
+      tess 293273183     2010-10-28    3    58    6.4 |     -8.8%     -2.6% |     1.5%     1.4% |   9.51     all
+   the 10 deepest LOW runs seen in both bands and not deeper at 4.6 (what an eclipse gives):
+      star               date       exp.    of  hours |    at 4.6    at 3.4 | scat 4.6 scat 3.4 | mag4.6   sharp
+      tess 264767454     2010-12-02    3    42    3.2 |     -6.7%     -5.0% |     1.7%     1.5% |   9.85     all
+      tess 340065447     2010-11-22    3    45    3.2 |     -6.7%     -5.8% |     1.9%     1.5% |  10.17     all
+      tess 229742951     2011-01-23    3    88    3.2 |     -6.5%     -7.3% |     1.5%     5.2% |   7.53  2 of 3
+      tess 29779122      2010-11-21    3    64    3.2 |     -6.4%     -4.5% |     1.8%     1.5% |  10.52     all
+      tess 306931200     2011-01-27    4    41    4.8 |     -6.1%     -4.1% |     1.9%     1.5% |  10.38     all
+      tess 366488770     2011-01-17    3    46    3.2 |     -6.0%     -5.6% |     2.6%     1.8% |  11.32     all
+      kepler 9833666     2010-10-31    4    26    6.3 |     -5.9%    -17.6% |     1.2%     1.6% |   8.08     all
+      tess 12868098      2011-01-18    3    23    4.8 |     -5.8%     -4.1% |     1.8%     1.2% |   9.86  2 of 3
+      tess 469952937     2010-12-25    4    19    4.8 |     -5.8%     -8.4% |     1.5%     1.3% |   9.80     all
+      tess 238185204     2010-11-05    3    45    3.2 |     -5.7%     -4.0% |     1.6%     1.4% |   9.93     all
+   the 10 highest HIGH runs seen in both bands:
+      star               date       exp.    of  hours |    at 4.6    at 3.4 | scat 4.6 scat 3.4 | mag4.6   sharp
+      tess 233738348     2010-11-22    6    77   19.0 |    +92.8%   +119.7% |    21.6%    13.0% |  13.85     all
+      tess 233738348     2010-11-23    4    77    9.5 |    +61.5%    +75.9% |    21.6%    13.0% |  14.02     all
+      tess 388130395     2010-11-26    3    47    3.2 |     +8.0%     +3.8% |     2.0%     1.8% |   8.78  2 of 3
+      tess 279726713     2010-12-17    3    38    3.2 |     +7.6%     +1.6% |     1.5%     1.4% |   9.52     all
+      tess 199547911     2010-12-20    3    31    9.5 |     +7.2%     +4.5% |     1.6%     1.4% |   9.72  2 of 3
+      tess 220457603     2011-01-23    3    54    6.3 |     +7.1%     +1.8% |     1.6%     1.3% |  10.04     all
+      tess 148319776     2010-10-13    3    17    1.6 |     +7.0%     +2.4% |     1.4%     1.5% |   9.40     all
+      kepler 2557555     2010-10-16    3    24    1.6 |     +6.2%     +2.0% |     1.9%     1.4% |  10.29     all
+      tess 310646052     2010-12-30    3    31    3.2 |     +6.0%     +2.9% |     2.2%     1.6% |  10.53     all
+      tess 233074272     2010-10-09    3   149    1.6 |     +5.9%     +3.8% |     1.5%     1.4% |   9.60  1 of 3
+
+STARS MEASURED WELL (own scatter at 4.6 micrometres below 3%), WITHOUT THE WARM MONTHS: 1574466 exposures, 71429 pieces, 2932 stars; own scatter per exposure, middle value: 1.4% at 3.4 and 1.6% at 4.6 micrometres
+   single exposures lower than 2 scatters at 4.6: 4.38%; higher: 4.94% (bell curve: 2.28% each)
+   runs of 3 or more LOW  exposures:  260 on  240 stars | seen at 3.4 too:  68 (deeper at 4.6:  20, not deeper at 4.6:  48) | not seen at 3.4: 192
+      after shuffling each piece in time (20 times):   186.9 (spread 17.3)   | seen at 3.4 too:  36.0 ( 6.1)  (deeper at 4.6:  16.4 ( 3.5), not:  19.6 ( 4.5)) | not seen at 3.4: 150.9 (14.2)
+   runs of 3 or more HIGH exposures:  330 on  295 stars | seen at 3.4 too: 106 (higher at 4.6:  33, not higher at 4.6:  73) | not seen at 3.4: 224
+      after shuffling each piece in time (20 times):   246.9 (spread 18.9)   | seen at 3.4 too:  62.3 ( 7.0)  (higher at 4.6:  24.9 ( 4.4), not:  37.4 ( 5.3)) | not seen at 3.4: 184.7 (14.5)
+   stars with the most low runs: tess 277102246 (4), tess 359641042 (3), tess 118807628 (2), tess 148841573 (2), tess 153046829 (2), tess 160142472 (2), tess 179381768 (2), tess 207142605 (2)
+   stars with the most high runs: tess 167344029 (4), tess 149603524 (3), tess 236757919 (3), tess 271795905 (3), tess 288344202 (3), tess 8501064 (2), tess 122189102 (2), tess 137726810 (2)
+   the 10 deepest LOW runs seen in both bands and deeper at 4.6 (the sign a warm swarm would give); "of" = exposures in the piece:
+      star               date       exp.    of  hours |    at 4.6    at 3.4 | scat 4.6 scat 3.4 | mag4.6   sharp
+      tess 219771690     2024-07-19    3    57    3.1 |    -12.3%     -2.5% |     1.9%     1.5% |  10.34  1 of 3
+      tess 149101411     2024-07-16    3    38    6.1 |    -10.1%     -2.0% |     2.1%     1.5% |  10.97  0 of 3
+      tess 55453391      2023-06-24    3    35    6.2 |     -9.5%     -2.4% |     2.3%     1.5% |  10.88     all
+      kepler 11128748    2015-10-19    3    28    4.7 |     -8.0%     -2.9% |     3.0%     1.8% |  11.71  1 of 3
+      tess 167815117     2020-11-24    4    36   12.6 |     -7.8%     -3.8% |     2.6%     1.9% |  11.44  0 of 4
+      tess 207142605     2024-06-21    3    31    6.1 |     -7.4%     -2.1% |     1.8%     1.4% |  10.21  0 of 3
+      tess 356900912     2024-02-22    5    24    9.3 |     -7.2%     -3.7% |     2.2%     2.0% |   7.72     all
+      kepler 10449437    2023-04-12    3    30    1.6 |     -6.7%     -1.9% |     3.0%     1.5% |  11.62  1 of 3
+      tess 233070089     2017-04-07    3    51    6.3 |     -6.6%     -2.0% |     1.8%     1.5% |  10.51  2 of 3
+      tess 233211762     2010-03-30    3   111    3.2 |     -5.8%     -2.6% |     1.6%     1.5% |   9.87     all
+   the 10 deepest LOW runs seen in both bands and not deeper at 4.6 (what an eclipse gives):
+      star               date       exp.    of  hours |    at 4.6    at 3.4 | scat 4.6 scat 3.4 | mag4.6   sharp
+      kepler 7033830     2019-04-30    3    18    4.7 |     -8.7%     -5.2% |     3.0%     2.3% |  11.80  0 of 3
+      kepler 6535050     2022-10-14    3    17    3.1 |     -6.7%     -3.0% |     2.8%     1.9% |  11.66  1 of 3
+      tess 58544652      2010-08-30    3     9    6.4 |     -6.5%     -6.2% |     2.0%     2.4% |   7.03     all
+      tess 229949340     2014-06-01    4    31    9.5 |     -6.2%     -3.9% |     1.7%     1.6% |   9.97  0 of 4
+      kepler 1573138     2010-04-22    4    21    7.9 |     -6.2%     -7.9% |     1.9%     2.0% |   9.82     all
+      tess 382720578     2016-02-26    3    11    3.1 |     -6.0%     -4.4% |     1.8%     1.9% |   8.71     all
+      kepler 9405969     2024-05-03    3    19    4.6 |     -5.6%     -4.3% |     1.9%     1.6% |  10.53  0 of 3
+      tess 141334293     2010-09-25    3    51    4.8 |     -5.6%     -3.9% |     1.4%     1.3% |   9.73     all
+      tess 148841573     2015-04-29    3    23    6.3 |     -5.4%    -10.3% |     1.9%     6.8% |   7.48     all
+      tess 229552340     2010-06-03    3    44    6.4 |     -5.2%     -2.6% |     1.7%     1.6% |   9.86     all
+   the 10 highest HIGH runs seen in both bands:
+      star               date       exp.    of  hours |    at 4.6    at 3.4 | scat 4.6 scat 3.4 | mag4.6   sharp
+      tess 20325775      2015-12-20    3     9    4.7 |    +44.0%     +4.7% |     1.1%     1.1% |   8.85     all
+      tess 262609754     2010-06-06    3    33    3.2 |    +25.2%     +5.1% |     1.8%     1.7% |   9.19  2 of 3
+      tess 382720578     2022-08-10    5    12    6.3 |    +20.9%    +16.6% |     1.8%     1.9% |   8.64  1 of 5
+      tess 201289286     2023-11-03    3    16    6.2 |    +20.1%     +2.4% |     1.2%     1.0% |   8.38  1 of 3
+      tess 44310393      2019-03-17    3    16    6.3 |    +14.9%    +13.0% |     1.5%     1.1% |   9.05  1 of 3
+      tess 255548572     2015-03-23    5    34    4.7 |    +14.4%    +10.2% |     1.9%     1.7% |  10.39  4 of 5
+      tess 253011416     2022-09-29    3    13    3.1 |    +12.6%    +45.7% |     2.8%     9.5% |   6.76  2 of 3
+      tess 50232454      2024-05-01    5    22    3.1 |    +10.9%    +12.7% |     1.8%     1.4% |  10.51  4 of 5
+      tess 150100421     2015-09-30    3    75    6.3 |    +10.7%     +1.9% |     1.4%     1.4% |   8.67     all
+      tess 350142099     2010-06-09    3    43    3.2 |    +10.4%     +5.5% |     1.5%     1.4% |   8.73  2 of 3
+
+======================================================================================================================================================
+WHAT A SWARM WOULD DO AT THESE WAVELENGTHS (blackbodies; f = the share of the star's light the collectors take, 0.1258% as in the paper's example)
+   star of 3257 K
+      at  3.4 um | 1000 K: all around -0.431% (emission 0.556% less), belt in its plane +0.031% (emission 0.094% less) |  600 K: all around -0.126% (emission 0.252% less), belt in its plane +0.110% (emission 0.015% less) |  300 K: all around +0.122% (emission 0.003% less), belt in its plane +0.126% (emission 0.000% less)
+      at  4.6 um | 1000 K: all around -0.920% (emission 1.046% less), belt in its plane -0.052% (emission 0.178% less) |  600 K: all around -0.839% (emission 0.964% less), belt in its plane +0.067% (emission 0.059% less) |  300 K: all around +0.042% (emission 0.084% less), belt in its plane +0.125% (emission 0.001% less)
+      at 12.0 um | 1000 K: all around -2.593% (emission 2.719% less), belt in its plane -0.336% (emission 0.462% less) |  600 K: all around -7.498% (emission 7.623% less), belt in its plane -0.340% (emission 0.466% less) |  300 K: all around -14.436% (emission 14.561% less), belt in its plane -0.097% (emission 0.222% less)
+   star of 4000 K
+      at  3.4 um | 1000 K: all around -0.767% (emission 0.893% less), belt in its plane +0.025% (emission 0.100% less) |  600 K: all around -0.279% (emission 0.405% less), belt in its plane +0.109% (emission 0.016% less) |  300 K: all around +0.120% (emission 0.006% less), belt in its plane +0.126% (emission 0.000% less)
+      at  4.6 um | 1000 K: all around -1.624% (emission 1.750% less), belt in its plane -0.071% (emission 0.197% less) |  600 K: all around -1.487% (emission 1.613% less), belt in its plane +0.060% (emission 0.065% less) |  300 K: all around -0.014% (emission 0.140% less), belt in its plane +0.124% (emission 0.001% less)
+      at 12.0 um | 1000 K: all around -4.733% (emission 4.859% less), belt in its plane -0.421% (emission 0.547% less) |  600 K: all around -13.495% (emission 13.621% less), belt in its plane -0.426% (emission 0.552% less) |  300 K: all around -25.891% (emission 26.017% less), belt in its plane -0.138% (emission 0.264% less)
+   star of 5000 K
+      at  3.4 um | 1000 K: all around -1.417% (emission 1.543% less), belt in its plane +0.015% (emission 0.111% less) |  600 K: all around -0.573% (emission 0.699% less), belt in its plane +0.108% (emission 0.018% less) |  300 K: all around +0.116% (emission 0.010% less), belt in its plane +0.126% (emission 0.000% less)
+      at  4.6 um | 1000 K: all around -3.006% (emission 3.132% less), belt in its plane -0.100% (emission 0.226% less) |  600 K: all around -2.762% (emission 2.888% less), belt in its plane +0.051% (emission 0.075% less) |  300 K: all around -0.124% (emission 0.250% less), belt in its plane +0.124% (emission 0.002% less)
+      at 12.0 um | 1000 K: all around -9.071% (emission 9.197% less), belt in its plane -0.537% (emission 0.662% less) |  600 K: all around -25.657% (emission 25.783% less), belt in its plane -0.543% (emission 0.669% less) |  300 K: all around -49.121% (emission 49.247% less), belt in its plane -0.193% (emission 0.319% less)
+   (net change while the collectors are turned, minus = fainter; all around = collectors in every direction; the uncovered star adds f = 0.126% at every wavelength for an observer who sees the step, and that is included)
+
+done in 136 s

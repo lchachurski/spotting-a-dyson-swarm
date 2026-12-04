@@ -1,0 +1,149 @@
+{
+ "id": "176980970",
+ "threshold": 6.67,
+ "nsim": 20000,
+ "jitter": 0.25,
+ "scatter": 0.0,
+ "windows": {
+  "short": {
+   "score": -0.92,
+   "fade_fit": {
+    "flare_shape": 0.8487743571312818,
+    "tail_with_energy": 0.0,
+    "tail_common": 0.002069023600946161,
+    "stretch": 0.75,
+    "tail_hours": 4.0
+   },
+   "sim_score_percentiles": {
+    "50": 0.63,
+    "90": 1.93,
+    "99": 3.1,
+    "99.9": 4.16
+   },
+   "sim_score_max": 5.22,
+   "n_above_threshold": 0,
+   "n_above_threshold_all_checks": 0,
+   "n_at_least_observed": 18630,
+   "n_at_least_observed_all_checks": 0
+  },
+  "long": {
+   "score": 7.92,
+   "fade_fit": {
+    "flare_shape": 0.2760145904383426,
+    "tail_with_energy": 0.0,
+    "tail_common": 0.0018768127257606452,
+    "stretch": 1.5,
+    "tail_hours": 5.0
+   },
+   "sim_score_percentiles": {
+    "50": 2.43,
+    "90": 4.14,
+    "99": 5.71,
+    "99.9": 6.98
+   },
+   "sim_score_max": 9.02,
+   "n_above_threshold": 37,
+   "n_above_threshold_all_checks": 9,
+   "n_at_least_observed": 3,
+   "n_at_least_observed_all_checks": 1
+  }
+ },
+ "leave_one_out": {
+  "window": "long",
+  "n_flares": 14,
+  "scores": [
+   6.85,
+   7.17,
+   7.5,
+   6.44,
+   7.08,
+   7.13,
+   7.21,
+   6.68,
+   7.44,
+   6.45,
+   5.76,
+   7.05,
+   5.65,
+   5.6
+  ],
+  "ends_h": [
+   7.5,
+   7.5,
+   7.5,
+   7.5,
+   7.5,
+   7.5,
+   7.5,
+   7.5,
+   7.5,
+   7.5,
+   7.5,
+   7.5,
+   7.5,
+   7.5
+  ],
+  "steps_ppm": [
+   1203,
+   1289,
+   1300,
+   1315,
+   1340,
+   1419,
+   1108,
+   1195,
+   1265,
+   1151,
+   1199,
+   1307,
+   1256,
+   1323
+  ],
+  "verdicts": [
+   "candidate",
+   "candidate",
+   "candidate",
+   "below threshold",
+   "candidate",
+   "candidate",
+   "not level",
+   "candidate",
+   "candidate",
+   "below threshold",
+   "below threshold",
+   "not repeatable",
+   "below threshold",
+   "below threshold"
+  ]
+ },
+ "bootstrap": {
+  "window": "long",
+  "n": 1000,
+  "score_percentiles": {
+   "2.5": 3.24,
+   "16": 4.9,
+   "50": 6.61,
+   "84": 7.96,
+   "97.5": 9.39
+  },
+  "share_above_threshold": 0.48,
+  "verdicts": {
+   "below threshold": 520,
+   "not the same every time": 103,
+   "not repeatable": 76,
+   "candidate": 129,
+   "not level": 172
+  },
+  "end_h_percentiles": {
+   "16": 7.5,
+   "50": 7.5,
+   "84": 7.5
+  },
+  "step_ppm_percentiles": {
+   "16": 980.84,
+   "50": 1237.0,
+   "84": 1515.1599999999999
+  },
+  "share_same_end": 0.843
+ }
+}

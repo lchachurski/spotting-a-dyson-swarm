@@ -1,0 +1,26 @@
+PART 1. ONE FLARE OF TIC 176980970 (T = 13.28), from its 150 flare-free curves
+   one 2-minute point scatters by 6527 ppm; one 10-minute bin of the curves by 4183 ppm (middle value over the bins)
+   quantity measured on one flare                          scatter   uncorrelated   correlated
+   mean of one hour, 3 to 4 h                             1904 ppm       1708 ppm      842 ppm
+   mean of one hour, 5 to 6 h                             2244 ppm       1708 ppm     1456 ppm
+   mean of one hour, 6 to 7 h                             2427 ppm       1708 ppm     1725 ppm
+   one hour minus the next (6.5-7.5 minus 7.5-8.5 h)      2731 ppm       2415 ppm     1275 ppm
+   the plateau, mean of 3 to 7.5 h                        1305 ppm        805 ppm     1027 ppm
+   3 to 7.5 h minus 7.5 to 12 h (the test on new flares)   1563 ppm       1138 ppm     1071 ppm
+   5.25 to 7.5 h (the row of the eight flares)            1791 ppm       1118 ppm     1399 ppm
+   the excess is 1340 ppm in that last-but-one measure (plateau model) against 560 ppm for the fitted decay: a difference of 780 ppm
+   flares needed to separate the two by 2 and 3 standard deviations: now 16 and 36; with the uncorrelated noise gone 8 and 17
+   eight flares at 5.25 to 7.5 h: error 0.063% now (the paper has 0.06%); 0.049% with the uncorrelated noise gone
+
+PART 2. A TELESCOPE FOR ONE STAR (photon noise only; inputs from the notes of 24 November)
+   TESS: 779 electrons a second from the star, 307 from the sky; one 2-minute point 0.68%, so one hour 0.124% if points are independent
+   mirror of 10 cm:    701 electrons a second; photon noise per hour 0.063%, per 10 minutes 0.154%
+   mirror of 20 cm:   2804 electrons a second; photon noise per hour 0.031%, per 10 minutes 0.077%
+   mirror of 30 cm:   6310 electrons a second; photon noise per hour 0.021%, per 10 minutes 0.051%
+   mirror of 45 cm:  14197 electrons a second; photon noise per hour 0.014%, per 10 minutes 0.034%
+
+PART 3. TIMING THE END OF THE EXCESS FLARE BY FLARE: a region that rotates with the star against a hold of fixed length
+   light lasting to within 0.34 h of half a rotation (7.34 h): chance 0.0463 for one flare (drawn: 0.0462); two flares 2.1e-03; three 9.9e-05; fourteen 2.1e-19
+   light lasting to within 0.50 h of half a rotation (7.34 h): chance 0.0681 for one flare (drawn: 0.0681); two flares 4.6e-03; three 3.2e-04; fourteen 4.6e-17
+   light lasting to within 1.00 h of half a rotation (7.34 h): chance 0.1362 for one flare (drawn: 0.1367); two flares 1.9e-02; three 2.5e-03; fourteen 7.6e-13
+   mean time left in view: 3.67 h (drawn: 3.67 h)

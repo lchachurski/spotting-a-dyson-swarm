@@ -31,8 +31,9 @@ Existed already (*Known*):
 
 New here:
 
-- **A gap in the swarm that stays on the line from star to planet.** Through it the star is brighter than
-  usual, where the earlier ideas change only the dip.
+- **The gap seen from outside.** The gap itself had been proposed before us (see the check of 28 November
+  below). New is what it does to the star's light: through it the star is brighter than usual, where the
+  earlier ideas change only the dip.
 - **Its timing and shape.** Brightest for exactly as long as the transit lasts, with ramps of more than a day
   on each side, and visible from about 6 times more directions than the transit.
 - **Its speed.** The gap crosses the star about 6 times more slowly than the panels do, which nothing in a free
@@ -47,6 +48,27 @@ Earth's temperature.
 Why not 100%: the geometry is simple and both ingredients are in print, so it may have been noted in passing
 somewhere we did not look. The closest papers were opened again on 19 November 2026.
 
+**Checked again for an exact match on 28 November 2026** (asked by the owner). **The lane itself is not new.**
+Three pages, none of them a scientific paper, describe keeping the line from the Sun to Earth clear (all
+three opened; *Known* for what each says):
+
+- An essay of 6 May 2026 keeps collectors out of a thin band so that no orbit crosses the Sun–Earth line;
+  the keep-out moves round as Earth orbits; as another way, collectors step aside for a moment
+  ([Drescher 2026](https://impartial-priorities.org/p/welfare-biology-and-ai-the-ai-eats)).
+- An explainer of 17 October 2026 has one sentence on a gap left for Earth in a partial swarm
+  ([Thinker's Studio](https://thinkersstudio.in/dyson-swarm/)).
+- A web project with no date has a window in the swarm, just wide enough for all of Earth to see the whole
+  Sun, and mirrors that turn edge-on while they cross the line
+  ([A Dyson Swarm, Made Real](https://inny0127.github.io/dyson/)).
+
+Our first note on this idea is of 12 November 2026, so the essay and the explainer are earlier. None of the
+three says how the lane would look from another star. Still without a match after five more searches: the
+star brightening for exactly as long as the planet's transit lasts, the ramps on each side, and the lane
+crossing the star more slowly than the panels do. The white paper on transits was opened in full for this:
+its part on "inverting light curves" is about rebuilding an object's outline from the dip, not about a star
+getting brighter ([Wright and Kipping 2019](https://arxiv.org/abs/1907.07830)). The page still lists the gap
+itself under "New here"; changing the page needs the owner's word.
+
 ## Does the physics hold up?
 
 Our judgement: about 85% sure (*Guess*). This is the firmest of the four. It is geometry and orbits, with no
@@ -58,9 +80,17 @@ On solid ground (*Worked out*; x is the swarm's distance divided by the planet's
   radii.
 - The hole is wholly in front of the star exactly while the planet's centre is, whatever x is. So the top of
   the bump lasts as long as the transit.
+  That holds for the narrowest lane that keeps the planet in full light. A wider one (a safety margin, or a
+  moon's orbit kept lit as well) has a higher top of another length: 45% of the transit if the orbit of a Moon
+  is kept lit, none when the hole is as large as the star's disc, and longer than the transit when a zone of
+  more than two star radii is kept lit. The search finds such lanes more often when the swarm blocks 0.1% of
+  the light (*Worked out*, 1 December, test 04, point 3.3, corrected in round 4, section 5.6).
 - Each ramp lasts (1 − x)/x transits, and the top is (1 − x)² of the share of light the swarm blocks. For
   x = 0.3: a top of 13 hours, ramps of 30 hours, 0.49 of the share.
 - Cost: the hole's area over the sphere's area, 3 panels in 100,000.
+  For a swarm that hugs the planet's plane it is more: 3 in 100,000 divided by the sine of the swarm's
+  half-angle, 0.03% for 5 degrees, up to about 0.3% for a ring as thin as the lane. Such a swarm also shades the
+  planet more than its size suggests, by the same factor (*Worked out*, 30 November, test 04, point 2.4).
 - Why the lane is so much wider than the planet (asked by the user on 20 November 2026): light reaches the
   planet from the whole face of the star, so every panel inside the cone stands in front of some part of the
   star as seen from the planet. At x = 0.3 the hole is 488,900 km in radius, 77 times the radius of an
@@ -110,6 +140,10 @@ Against:
 - **A thin swarm needs no lane** (*Worked out*). The swarms our search could find take 0.1 to 1% of the light.
   At 0.1% the cooling is about a twentieth of the warming named above.
 - **They might want the shade.** Angel's study proposes exactly that for a planet that is getting too warm.
+- **Panels that hover need no moving lane** (*Worked out*, 1 December, test 04, point 3.4). Panels held up by
+  the pressure of the star's light, instead of circling the star, can leave empty for good the belt that the
+  lane sweeps: 1.1% of a shell in the example. Whoever sees the transit then always looks through the belt,
+  nothing changes at transit, and there is nothing for this search to see.
 - Keeping the lane open is work: each panel near the planet's orbital plane has to step aside again and
   again, in the example every 72 days for up to 6 hours (*Worked out*).
 
@@ -184,3 +218,10 @@ reads Kepler files only so far.
 A new tool. For each of the 695 planets: line up the light curve on the planet's transits and look for a
 broad brightening around each transit, wider than the transit itself and repeating with it. This was the
 recommended next build before test 04 of idea 1 was started.
+
+## Paper
+
+A first draft of a paper on this idea, written on 29 November 2026 and not reviewed:
+[`paper-2-sunlit-corridor/`](../../paper-2-sunlit-corridor/README.md), "The Sunlit Corridor: A Signature of
+Megastructures That Keep Their Planet Lit". It credits the lane itself to the three earlier pages named above
+and puts forward how the lane looks from another star.
