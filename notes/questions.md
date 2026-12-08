@@ -937,6 +937,32 @@ left is that it is not natural. "Do you find any fundamental errors in this logi
   with any telescope. What is certain: without the measurement noise the test on new flares needs 8 and 17
   flares where it needs 16 and 36.
 
+## 10. Does Davenport's limb idea explain TIC 176980970? (7 December 2026, 14:43)
+
+The owner: "Does that explain anything about the star we have in question? Does it help explain it, or have
+we already included his findings or his thinking in our conclusions so far? It does not explain this one."
+
+**Answer: it does not explain it, and the paper already tests the same mechanism, without crediting him.**
+
+- **His idea** (Davenport and others 2014, section 6, *read on arXiv on 7 December*): one large flare on GJ 1243
+  decayed slowly, almost linearly, for over an hour, which his template could not fit; he suggested,
+  as speculation, that the flare began near the limb and rotated partly out of view. It is about the shape
+  of one flare.
+- **Our star**: the average of 14 large flares shows a level excess from 3 to 7.5 hr that stops at about half
+  the rotation period (7.34 hr). A site that rotates out of view stays in view for anywhere between zero and
+  half a rotation after a flare, depending on where it is when the flare goes off; so each flare's excess
+  should end at a different time and the average should decline steadily, not stay level and stop. Paper,
+  section 6.3 and Table 5 (*worked out* there): the large flares are spread over six hours of rotational
+  phase; a bright region rotating out of view passes for the plateau in at most 1.1% of noise realizations;
+  eight flares whose site would have set by 5.25 hr still show 0.17 +- 0.06% at 5.25 to 7.5 hr; all
+  flares starting exactly as the site comes round the limb has a chance of about 2 x 10^-19 under the simple
+  model.
+- **What stays open**: a site at high latitude or a loop high above the surface stays in view longer and is
+  not covered by the simple model (said in the paper). So "does not explain it" holds for the simple form.
+- **Missing**: the paper credits Davenport 2014 for the template and for complex decays, not for the limb
+  idea. Recommended: one sentence and the citation in section 6.3 (needs the owner's word, a rebuild, the
+  arXiv-style compile and a new public PDF).
+
 ## Sources
 
 - [NOAA Space Weather Prediction Center](https://www.spaceweather.gov/phenomena/coronal-mass-ejections): the

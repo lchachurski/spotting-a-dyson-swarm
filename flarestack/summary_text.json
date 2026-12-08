@@ -114,6 +114,6 @@
     "Housekeeping: five idle processes left behind by a batch cancelled on 13 November were stopped.",
     "New this morning: pilot scripts for TESS full-frame light curves (reader for both processings, cross-check against 2-minute data, same flares in the other processing, new big flares). They reuse the first stage of the tool unchanged and sit in flarestack/extra/ffi_pilot/."
   ],
-  "where": "Everything is in the private repository github.com/lchachurski/spotting-a-dyson-swarm: the tool in flarestack/, one note per test in notes/. The public page keeps only the headlines.",
+  "where": "Everything is in the repository github.com/lchachurski/spotting-a-dyson-swarm: the tool in flarestack/, one note per test in notes/. The public page keeps only the headlines.",
   "kepler_limits": "Kepler, steps lasting 8 hours: found again at 0.05% or smaller in 786 stars, at 0.1% in 1,356 and at 0.2% in 1,697, of 1,847. At 30-minute sampling, steps shorter than about 3 hours are out of reach."
 }

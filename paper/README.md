@@ -8,8 +8,10 @@ the three reviews raised and what was done is in `review-notes.md`. The paper re
 `FLARESTACK_REPAIR=1`, tables `stage2_repaired.csv`), which flags no star, and the first version and its four
 stars as one section.
 
-Length: 21 pages, about 11,650 words of main text by the count used on 4 December (12,000 before the reading
-pass of that night, 10,650 before the infrared section went in), abstract 192 words (the journal asks for one paragraph of not more than 250). On the evening of
+Length: 21 pages, about 12,000 words of main text (11,650 by the count used on 4 December, and about 170 added late
+that night when the turn became an example, 119 on the afternoon of 7 December: Davenport's limb idea credited and a
+limitation on decay shapes, and about 65 that night: Pietras et al. 2022 cited in sections 2.3 and 9.3, and about 60 on 8 December: what the profiles of Pietras et al. give for TIC 176980970 and why that is a weak test; 12,000 before the reading
+pass of that night, 10,650 before the infrared section went in), abstract 222 words since 7 December, when it got the motive, protection, and the end of the excess in hours (the journal asks for one paragraph of not more than 250). On the evening of
 4 December 2026, on the owner's request, the paper got a section of its own on the infrared signature
 (Section 7: three equations, Figure 7, and the test with WISE and NEOWISE exposures, test 15 of idea 1), one
 closing section in place of three parts (Section 9, "Limits and next steps": where the measurement stops, what
@@ -35,7 +37,8 @@ sentence on 29 November, are the last two sections of `review-notes.md`.
 | File | What it is |
 |---|---|
 | `paper.tex` | the text (AASTeX 6.3.1, two columns) |
-| `paper.pdf` | the typeset paper |
+| `aastex631.cls` | the journal's class file, version 6.3.1 (LaTeX Project Public License). Kept here and in the package for arXiv because TeX Live ships only version 7 of the class since 4 August 2025 |
+| `paper.pdf` | the typeset paper (built with Tectonic; arXiv's own build differs in some line breaks, see "Before posting") |
 | `refs.bib`, `paper.bbl` | the reference list; every record checked against Crossref or arXiv |
 | `numbers_luck.tex` | numbers of the simulated searches and of the infrared estimate, written by `paper_numbers.py` |
 | `paper_numbers.py`, `paper_numbers.txt` | every number the text quotes from the search tables, and the printout |
@@ -63,6 +66,18 @@ sentence on 29 November, are the last two sections of `review-notes.md`.
     (cd figures && ../../flarestack/.venv/bin/python make_figures.py)
     tectonic --keep-intermediates paper.tex            # brew install tectonic
 
+To compile the way arXiv does (pdfLaTeX in TeX Live 2025 as it stood on 3 August 2025, which arXiv's help page
+gives for its default), unpack the package for arXiv into an empty folder and run, with Docker started:
+
+    D=$(mktemp -d) && tar -xzf arxiv-submission.tar.gz -C "$D"
+    docker run --rm --network none --user "$(id -u):$(id -g)" -e HOME=/tmp -v "$D":/work -w /work \
+        registry.gitlab.com/islandoftex/images/texlive:TL2025-2025-08-03-full \
+        sh -c 'for i in 1 2 3; do pdflatex -interaction=nonstopmode -halt-on-error paper.tex > run$i.console 2>&1; done; tail -n 2 run3.console'
+
+(The image is 5.3 GB. Do not send pdfLaTeX's console output to `paper.out`: hyperref reads that file.) A current
+pdfLaTeX (TeX Live 2026, the basic scheme and the packages this paper loads, 0.3 GB) is in `~/texlive-paper-test`;
+its programs are in `~/texlive-paper-test/bin/universal-darwin` and are not on the PATH.
+
 The per-star result files that the figures and the simulations read (`flarestack/out_v3`, `flarestack/out_kepler`)
 are not in the repository except for the stars named in the paper; `flarestack/README.md` says how to make them
 again from the public archive.
@@ -71,11 +86,28 @@ again from the public archive.
 
 - Optional: archive this repository together with the per-star stacks (0.55 GB) at Zenodo and put the DOI in
   "Data and code availability".
-- Compile once with pdfLaTeX (arXiv's engine); the PDF here is built with Tectonic, and pdfLaTeX is not
-  installed on this Mac (checked on 4 December). arXiv compiles the source itself and shows the result before
-  the submission is final: look at that PDF.
-- The files for arXiv are packed in `paper/arxiv-submission.tar.gz` (not in the repository; made on 4 December
-  from `paper.tex`, `paper.bbl`, `numbers_luck.tex` and the seven figures). Pack again after any change.
+- Compiled the way arXiv compiles on 4 December 2026, on 7 December at 16:18, 22:09, 22:17 and 22:27, and on 8 December at 09:25, after the last change to the text: the
+  package below, unpacked into an empty folder, with pdfLaTeX in TeX Live 2025 as of 3 August 2025, four passes:
+  21 pages, no error, no unresolved reference, every font embedded. It also compiles with pdfLaTeX of TeX Live
+  2026 and with Tectonic. arXiv's TeX Live 2023, which an author may choose instead, was not tried. In arXiv's
+  form keep the processor `pdflatex` and TeX Live 2025, and still look at the PDF arXiv shows before the
+  submission is final.
+- What that test found. (1) The first attempt failed: with the `array` package of that TeX Live, AASTeX 6.3.1
+  stops with "Extra \or" at any table that has `p{}` columns (arXiv's help page lists a clash between this class
+  and `array`; rolling `array` back does not help). Table 5 was the only such table. Its rows are now written with
+  `\checkrow`, two boxes of the same widths, and the table looks as before. Do not use `p{}`, `m{}` or `b{}`
+  columns with this class. (2) arXiv's PDF differs from `paper.pdf` in some line breaks: Tectonic sets the text in
+  Latin Modern, pdfLaTeX in Computer Modern. The words are the same, and with the measured rule for headings
+  (next point) both builds break their pages at the same places. (3) The five footnotes reach 4 mm into the
+  margin in every build; a bare test file with this class does the same, so it is the class and was left.
+- Headings: `\roomfor{N}` starts a new column before a heading when fewer than N lines are left in the column
+  (9 for a section, 6 for a subsection). Since 23:28 on 4 December it measures the room, as the needspace
+  package does. Before, it used stretchable glue and a penalty; that left gaps of up to 17 lines and broke
+  differently in the two builds. Now no column ends more than 5 lines early before a heading and every heading
+  has at least 5 lines below it, in both builds.
+- The files for arXiv are packed in `paper/arxiv-submission.tar.gz` (not in the repository; made on 8 December
+  at 09:25 from `paper.tex`, `paper.bbl`, `numbers_luck.tex`, `aastex631.cls` and the seven figures). Pack again
+  after any change, and compile the package as described under "Rebuild".
 - PLATO (Section 9.1): checked word for word in the mission paper's full text on 4 December (26 cameras, 24 of
   them in white light, read every 25 seconds; a minimum of two years of continuous observation per field).
   Whether TIC 176980970 is in PLATO's first field is not established (22.9 degrees from the centre of a field
@@ -89,5 +121,6 @@ again from the public archive.
 
 ## For arXiv
 
-Upload `paper.tex`, `paper.bbl`, `numbers_luck.tex` and `figures/*.pdf`. Primary class astro-ph.SR, cross-list
+Upload `arxiv-submission.tar.gz` (it holds `paper.tex`, `paper.bbl`, `numbers_luck.tex`, `aastex631.cls` and
+`figures/*.pdf`). Processor `pdflatex`, TeX Live 2025. Primary class astro-ph.SR, cross-list
 astro-ph.IM. A first submission in astro-ph needs an endorser.

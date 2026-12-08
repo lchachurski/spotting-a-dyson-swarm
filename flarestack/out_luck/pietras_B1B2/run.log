@@ -1,0 +1,6 @@
+start 2026-12-07 22:32:49
+2026-12-07 22:32:50  load 1.2/1.6/1.6 on 11 cores, 86% idle, our jobs use 0.0 cores | heat: no warning | memory free 55%, swap 4.2 GB | disk free 25 GB | graphics chip 0% | battery | OK
+made-up fades done 2026-12-07 23:46:38
+2026-12-07 23:46:39  load 5.2/9.3/12.3 on 11 cores, 88% idle, our jobs use 0.0 cores | heat: no warning | memory free 60%, swap 4.2 GB | disk free 25 GB | graphics chip 0% | battery | OK
+thresholds from the made-up fades: TESS 10.0, Kepler 8.6 (published, Davenport's template: 9.2 and 8.3)
+stopped on the owner's word 2026-12-07 23:48:10, during the search stage: the made-up fades and the thresholds are complete, the search (thresholds 10.0 and 8.6) is still to run

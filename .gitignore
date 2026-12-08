@@ -113,6 +113,11 @@ paper/*.blg
 paper/figures/*.png
 flarestack/out_luck/repaired/*.npz
 flarestack/out_luck/repaired/*.log
+# test 16 (Pietras's flare shape): the summaries and run.log are kept, as for the repaired run
+flarestack/out_luck/pietras_B1B2/*.npz
+flarestack/out_luck/pietras_B1B2/*_luck.log
+flarestack/out_luck/pietras_B1B2/search_*.txt
+flarestack/out_luck/*.nohup
 !flarestack/out_v3/stage2_repaired.csv
 !flarestack/out_kepler/stage2_repaired.csv
 

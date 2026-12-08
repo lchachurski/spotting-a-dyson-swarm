@@ -50,7 +50,16 @@ TURN = (-1.0, 2.0)                                # hours around a whole number 
 # (3) a step that ends at a half turn of the star is rejected like one that ends at a whole turn.
 REPAIR = os.environ.get('FLARESTACK_REPAIR') == '1'
 NNULL_FULL, NNULL_HALF = (200, 120) if REPAIR else (40, 30)
-TABLE = 'stage2_repaired.csv' if REPAIR else 'stage2.csv'
+# The flare shape of the fade model: Davenport et al. (2014), unless FLARESTACK_TEMPLATE names one of profiles.py (test 16,
+# 7 December 2026: the average profiles of Pietras et al. 2022). Without the switch every number is as before. With it the
+# table gets the shape's name, so the published one is not overwritten.
+TEMPLATE = os.environ.get('FLARESTACK_TEMPLATE', '')
+if TEMPLATE:
+    import profiles
+    SHAPE, K_AREA = profiles.get(TEMPLATE)
+else:
+    SHAPE, K_AREA = (lambda x: 0.689 * np.exp(-1.6 * x) + 0.303 * np.exp(-0.2783 * x)), 1.8
+TABLE = ('stage2_repaired' if REPAIR else 'stage2') + ('_' + TEMPLATE if TEMPLATE else '') + '.csv'
 
 
 def nnls_grid(G, b):
@@ -99,7 +108,7 @@ class Star:
         self.N, self.M = np.nan_to_num(N), np.nan_to_num(M)
         amp, ed = z[w + '_amp'][idx], z[w + '_ed_s'][idx]
         self.S = S = ed / np.median(ed)
-        half = np.clip(ed / (1.8 * amp) / 3600, 0.01, 3.0)                      # each flare's width at half height, hours
+        half = np.clip(ed / (K_AREA * amp) / 3600, 0.01, 3.0)                   # each flare's width at half height, hours
         after = 24 * (z[w + '_tend'][idx] - z[w + '_tpeak'][idx]) + SETTLE
         self.t0 = float(np.median(after))               # when the data of a typical flare begin, hours after its peak
         test = np.isfinite(self.R) & (t[None, :] > after[:, None]) & (t[None, :] <= W['wmax'])
@@ -109,7 +118,7 @@ class Star:
         self.y = np.nan_to_num(self.R)
         pos = (t > 0)[None, :]
         tt = np.maximum(t, 0)[None, None, :] / (QS[:, None, None] * half[None, :, None])
-        self.C1 = C1 = amp[None, :, None] * (0.689 * np.exp(-1.6 * tt) + 0.303 * np.exp(-0.2783 * tt)) * pos[None]
+        self.C1 = C1 = amp[None, :, None] * SHAPE(tt) * pos[None]
         self.E = E = np.exp(-np.maximum(t, 0)[None, :] / cfg['tl'][:, None]) * pos
         self.ST = ST = ((t[None, :] > 0) & (t[None, :] < cfg['ends'][:, None])).astype(float)
         Q, L, H = len(QS), len(cfg['tl']), len(cfg['ends'])

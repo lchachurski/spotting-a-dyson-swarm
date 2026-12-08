@@ -416,3 +416,236 @@ without the owner's word.
 Sources opened for this pass: the abstracts of [Boyajian and others 2016](https://arxiv.org/abs/1509.03622) and
 [Wright and others 2016](https://arxiv.org/abs/1510.04606), and the abstract and full text of
 [Rauer and others 2024, "The PLATO Mission"](https://arxiv.org/abs/2406.05447).
+
+## Compiled the way arXiv compiles on 4 December 2026 (22:45 to 23:19)
+
+The owner: "Install compiler and test the paper". Until then the paper had only been built with Tectonic.
+
+Installed: pdfLaTeX of TeX Live 2026 from CTAN (basic scheme plus the packages the paper loads, in
+`~/texlive-paper-test`, 0.3 GB), and a copy of TeX Live 2025 as it stood on 3 August 2025
+(`registry.gitlab.com/islandoftex/images/texlive:TL2025-2025-08-03-full`, a Docker image of 5.3 GB). arXiv's help
+page says it compiles with TeX Live 2025 by default, "state from 2025-08-03", and offers 2023 as the alternative.
+
+What the test found, in the order found:
+
+1. **TeX Live no longer ships the class.** Since 4 August 2025 the `aastex` package holds only `aastex701.cls`.
+   `aastex631.cls` (LaTeX Project Public License) is now in this folder and in the package for arXiv. It is
+   byte for byte the file in arXiv's TeX Live 2025.
+2. **The paper did not compile in arXiv's default TeX Live.** pdfLaTeX stopped at the `\enddata` of Table 5 with
+   "Extra \or". arXiv's page lists the clash ("aastex version 6 and 7") without a remedy. Tests with a small file
+   in that TeX Live: a `deluxetable` with `l`, `c`, `r` columns and `\multicolumn` compiles; any `p{}` column
+   fails; rolling `array` back before the class fails in another way; rolling the whole kernel back with
+   `latexrelease` compiles but changes everything else too, so it was not used.
+   **Change:** Table 5 has the columns `ll`, and each row is written `\checkrow{...}{...}`, which sets two
+   `\parbox`es of the widths the `p{}` columns had (0.36 and 0.50 of the text width), with the struts that a
+   `p{}` column adds. Compared on the page before and after: the same lines, the same breaks, rows within a
+   pixel at 100 dots per inch.
+3. **Result.** The package, unpacked into an empty folder, four passes of pdfLaTeX in that TeX Live: 21 pages,
+   no error, no unresolved reference, 46 fonts, all embedded. Tables 1 to 4 have their rules at the same rows
+   as in the Tectonic build. The same package compiles with pdfLaTeX of TeX Live 2026 and with Tectonic, whose
+   PDF has the same words on every page as before the change.
+4. **arXiv's PDF will not be line for line the PDF in this folder.** Tectonic sets the text in Latin Modern,
+   pdfLaTeX in Computer Modern, so some lines break at other words. The columns end at the same places through
+   page 16. On pages 17 to 19 three columns end 5, 11 and 9 lines early before a heading; columns on pages 7,
+   13 and 15 do the same in both builds. No heading is left at the foot of a column in either. Still 21 pages.
+
+Looked at and left as it is:
+
+- The five footnotes are 10.9 pt (4 mm) wider than their column in every build. A test file with nothing but
+  the class and one footnote gives the same warning, so it is how AASTeX 6.3.1 sets footnotes.
+- "Draft version" prints the date of compilation. arXiv's page advises against `\today` in a `\date` field; the
+  class prints this line by itself, as in other AASTeX papers on arXiv.
+- No `\pdfoutput` line: arXiv's page says not to set it; the processor is chosen in the form.
+- arXiv's TeX Live 2023 was not tried.
+- File names agree with the source in upper and lower case, and no file in the package is unused.
+
+One mistake of the test itself, for the next time: sending pdfLaTeX's console output to `<name>.out` overwrites
+the file in which hyperref keeps its bookmarks, and the next pass fails with "Missing { inserted".
+
+## Changed on 4 December 2026 (23:21 to 23:30): the turn is an example, not the reaction
+
+The owner: "we said in the paper that this satellite would move sideways, like the maneuver would be to position
+sideways. Having said that, it could be something else, and this is just an example. It could be folding or
+something completely different."
+
+Where the paper stood: the introduction ("Whatever the reaction, if it changes the area...") and Section 2.1
+(tumbling, folding) already allowed other reactions. The abstract, Figure 1 and the later sections spoke only
+of collectors that "turn edge-on" and "stay turned".
+
+Changed, sixteen places:
+
+1. **Abstract.** "If the collectors of a swarm presented less area to their star for hours after each large
+   flare, for example by turning edge-on or by folding, the star would brighten by the fraction of its disk
+   they uncovered". 204 words (was 192).
+2. **Section 2.1, rewritten.** First what the prediction requires of the reaction: that it reduce the area the
+   collectors present to their star, which for a collector in transit is the area the observer sees uncovered.
+   Then: "We do not know what form such a reaction would take, and the search does not depend on it. Our example
+   throughout is a turn, the simplest case." Folding or furling give the same result, a partial reaction (the
+   two tumbles) a lower plateau. $f$ is now defined as the fraction of the disk the reaction uncovers. One
+   sentence on the opposite case: a reaction that enlarged the area in view would dim the star, and the search
+   looks for a rise only (the plateau's height is fitted non-negative: Section 4.3, `nnls_grid` in the code).
+3. **Section 2.2, last paragraph.** "reacted" for "turned" (twice).
+4. **Figure 1, caption.** Panel (a) is "the example of a turn"; "Any other reaction that uncovers the disk, such
+   as folding, gives the same curves." The drawing is unchanged.
+5. **Section 2.3.** The time the reaction takes is "estimate[d] for a turn"; the second time scale is named.
+6. **Sections 6.3, 7.3, 8.2 and the caption of Figure 7.** "hold their changed state", "for as long as the
+   reaction lasts", "while the reaction lasts", "reacted", "in the changed state", where the text had "stay
+   turned" and "turned" (six places).
+7. **Section 7.1.** "While the reaction lasts and the collectors intercept nothing, this emission is missing":
+   the full withdrawal that the formula assumes is now said.
+8. **Section 8.2.** The area in front of the star is $f\pi R_\star^2$ "if the reaction uncovers all of it ...
+   and more if it uncovers a part".
+9. **Section 8.3.** "presenting less area does not reduce the dose that penetrating particles deliver to a thin
+   sheet" (was "a change of attitude"); "It also avoids the ... flash" (was "A turn also avoids"). Checked
+   before writing: particles that pass through leave energy in proportion to the mass they cross, so for
+   particles from all directions the dose of a thin sheet is the same turned or folded, as long as the folded
+   stack stays thin.
+
+Not changed: the drawing of Figure 1, the title, the conclusions (they say "if it reacted to stellar flares").
+Outside the paper: the abstract in `arxiv-metadata.txt` and the texts in the Google doc follow the paper; the
+public page and the table of ideas in the top README still describe the turn only.
+
+**The rule for headings, replaced in the same sitting.** The added lines in Section 2 moved every later page
+break, and the old `\roomfor` (stretchable glue and a penalty) answered with gaps of 12 to 17 lines at the foot
+of three columns and put the heading of Section 7 at the very foot of a column with two lines of text. The new
+`\roomfor` measures the room left in the column, as the needspace package does, and starts a new column only
+when fewer than 9 lines (section) or 6 lines (subsection) are left. Result in arXiv's build and in Tectonic's,
+which now break their pages at the same places: 21 pages; no column ends more than 5 lines early before a
+heading; each of the 45 headings has at least 5 lines below it; the last page is 40% full. This replaces
+point 4 of the section above (the gaps on pages 17 to 19 are gone).
+
+Compiled again the way arXiv compiles (package repacked at 23:28; four passes; 21 pages; no error; no
+unresolved reference; all fonts embedded), with pdfLaTeX of TeX Live 2026 and with Tectonic. Length: about
+170 words more of main text.
+
+## Changed on 7 December 2026 (16:17 to 16:20): Davenport's limb idea credited; a limitation on decay shapes
+
+After Davenport et al. 2014 (arXiv:1411.3723) and Davenport et al. 2022 (arXiv:2206.04092) were read and set
+against this paper (owner's request; see `notes/questions.md`,
+section 10), the owner: "add these improvements to the paper that you just mentioned".
+
+1. **Section 6.3.** After the sentence on an origin tied to the rotation: "Davenport et al. (2014) proposed such
+   an origin for one flare on GJ 1243 whose slow, almost linear decay their template could not fit: a flare
+   near the limb that rotates out of view." The paper already tested this mechanism; it did not credit him.
+2. **Section 9.3**, a new second item (the lead-in now says "Seven others remain"): the simulated decays take
+   their shapes from the decay model (the 2014 template with slow tails; the 2022 template of Tovar Mendoza
+   et al. was not tried), so decays outside that family, such as the slow, almost linear decays among the
+   poorly fitted flares of GJ 1243, mostly energetic ones, are not represented; if such decays are common
+   among the large flares we stack, false plateaus are more frequent than the simulations say, which would
+   weaken the limits and make the excess of TIC 176980970 easier to ascribe to chance.
+
+119 words more. Still 21 pages; reference list unchanged; no heading at the foot of a column. Package repacked
+at 16:18 and compiled in arXiv's TeX Live 2025 state: four passes, no error, no unresolved reference, all
+fonts embedded. The new PDF went to the public copy alone (public commit 3adb4a6).
+
+
+## Changed on 7 December 2026 (22:05 to 22:12): Pietras et al. 2022 cited
+
+The record of Pietras, Falewicz, Siarkowski, Bicz and Preś 2022 (ApJ 935, 143; arXiv:2207.11039) had been in
+`refs.bib` since the first draft. The paper cited it, with Günther et al. 2020, in one sentence of Section 3.1
+("Large published samples of TESS flare stars ... overlap these lists") until the reading of 29 November took
+that sentence out. The owner, 7 December: "we should add the citation of that paper regardless right now if it
+is relevant enough". Its abstract and the passages on the method, the results and the flare profiles were
+read (not every page): 329,176 stars of sectors 1 to 39, 25,229 of
+them flaring, 147,683 flares; each flare fitted with one profile (Gryciuk et al. 2017: a Gaussian heating
+function convolved with an exponential decay) or with two; about 60% need one, about 40% two; with two
+profiles a fast component (direct heating by non-thermal electrons) and a slower one, which the authors
+suggest may come from back-warming, and the slower one dominates the decay; flares above 10^35 erg are usually fitted with
+two; their three average profiles differ from the template of Davenport et al. 2014 after about two widths
+at half maximum, which the authors say may be related to different ways of determining the end of a flare.
+Relevant to the decay phase as a look-alike and to the limitation on decay shapes, so cited in two places:
+
+1. **Section 2.3, the decay phase**, after the sentence on fast and slow components: "In TESS data, flares
+   above 10^35 erg are usually fitted with two profiles, the slower of which dominates the decay (Pietras et
+   al. 2022)."
+2. **Section 9.3, item 2**: "Neither the updated template of Tovar Mendoza et al. (2022) nor the profiles that
+   Pietras et al. (2022) fitted to TESS flares were tried. The average profiles of the latter differ from that
+   template beyond about 2 t1/2 after the peak, which their authors suggest may come from how the end of a
+   flare is determined." "Decays outside that family" became "Decays outside the family of our model", so
+   that it is clear which family is meant. A two-profile decay is not claimed to lie outside that family: the
+   decay model already has slow exponential tails.
+
+Not done: their catalogue (25,229 flaring stars; the paper says it is available in machine-readable form) was not one of the
+three from which TESS targets were chosen (Section 3.1), and how many of its stars with 20 or more flares are
+missing from our 20,842 has not been checked.
+
+About 65 words more. Still 21 pages; 53 references; each of the 45 headings has at least 5 lines below it;
+no heading at the foot of a column. Package repacked at 22:09 and compiled in arXiv's TeX Live 2025 state:
+four passes, 21 pages, no error, no unresolved reference, all fonts embedded.
+
+## Changed on 7 December 2026 (22:13 to 22:22): the abstract gives the motive, protection
+
+The owner, reading the abstract: it goes straight into the action (turning edge-on, folding) without saying
+why anyone would do that; the first or second sentence needs the word protection ("the why is to protect,
+avoid destruction"). The owner also thought of a swarm that sends collectors it cannot save to another orbit,
+and thought it too much for the paper. It is in the paper already: Section 8.3 ends with "a swarm that gives up
+collectors it can no longer control: its star brightens for good, and this search requires an excess that
+ends". Nothing added for it.
+
+1. **Abstract**, second and third sentences. Before: "We propose and test an active one, the flare reflex. If
+   the collectors of a swarm presented less area to their star for hours after each large flare, for example
+   by turning edge-on or by folding, the star would brighten ..." Now: "We propose and test an active one, the
+   flare reflex, by which the collectors of a swarm would protect themselves from their star's large flares. If
+   they presented less area to the star for hours after each large flare, for example by turning edge-on or by
+   folding, the star would brighten ..." 215 words (204 before; the journal allows 250).
+2. **Introduction**, second paragraph: "Here we consider a structure that reacts to a flare to protect itself." (was
+   "... reacts to a flare."), so that the paper's own definition says the same as the abstract; the spacecraft
+   that protect their solar arrays follow in the next sentence, as before.
+
+What the protection would be against is left to Section 8.3, which already sets it out: presenting less area
+does not reduce the dose of penetrating protons, but it reduces what stops in the collector (the charge,
+momentum and energy of the ejecta's plasma) and the flash.
+
+Still 21 pages; each of the 45 headings has at least 5 lines below it; no heading at the foot of a column.
+Package repacked at 22:17 and compiled in arXiv's TeX Live 2025 state: four passes, 21 pages, no error, no
+unresolved reference, all fonts embedded. `arxiv-metadata.txt` carries the new abstract.
+
+## Changed on 7 December 2026 (22:26 to 22:30): the end of the excess in hours
+
+Asked whether the abstract should give the end of the excess in hours and not as "at half the star's rotation
+period", the owner said: "Yes, definitely." The abstract now reads "It ends about 7.5 hr after
+the flares, close to half the star's rotation period: perhaps a coincidence, but one we cannot explain." (was "It ends at
+half the star's rotation period: ..."; 222 words). The Conclusions said the same as the abstract and were changed with
+it: "The excess ends 7.5 hr after the flares, close to half the rotation period of the star (7.34 hr), a coincidence
+that neither chance nor a source that rotates with the star accounts for well, ..." Section 6, which gives the numbers
+(7.5 hr against 7.34 hr), is unchanged. The end at 7.5 hr holds with every flare profile of test 16.
+
+Still 21 pages; each of the 45 headings has at least 5 lines below it; no heading at the foot of a column. Package
+repacked at 22:27 and compiled in arXiv's TeX Live 2025 state: four passes, 21 pages, no error, no unresolved
+reference, all fonts embedded. `arxiv-metadata.txt` and the Google doc carry the new abstract.
+
+Not changed yet, waiting for the owner: what test 16 (the profiles of Pietras et al. in place of Davenport's template)
+would add to Section 6 and to item 2 of Section 9.3. (Done on 8 December, next section.)
+
+## Changed on 8 December 2026 (09:15 to 09:30): two sentences corrected after a review of the day before
+
+The changes of 7 December were read again against their sources (Davenport et al. 2014, arXiv:1411.3723, section 6;
+Pietras et al. 2022, arXiv:2207.11039, sections 3.2, 4.2 and 5 and Table 2; the journal reference against Crossref).
+The citation, the sentence in Section 2.3 and the limb credit in Section 6.3 hold. Two things did not, and the owner
+said: "apply the fixes you noticed".
+
+1. **Section 9.3, item 2.** It said "the slow, almost linear decays among the poorly fitted flares of GJ 1243,
+   mostly energetic ones". Davenport et al. describe one such flare, a complex event of high energy whose decay is
+   almost linear for over an hour, and say of the poorly fitted flares (49 events, 1.3%) that they are
+   preferentially of higher energy. Now: "such as the slow, almost linear decay of one energetic flare of GJ 1243;
+   the 1.3% of the flares of that star that the template fits poorly are preferentially energetic".
+2. **The same item** said that the profiles of Pietras et al. "were not tried". Since test 16 they have been, for
+   TIC 176980970. Now: "With them in place of the template, z of TIC 176980970 changes from 7.67 to between 7.78 and
+   7.90, and the plateau keeps its height and its end; the samples were not searched again. This is a weak test: the
+   decay model fits the stretch q and adds slow tails, so the decay rate of the template itself hardly enters." The
+   sentence on Tovar Mendoza et al. 2022 stands alone ("was not tried"), and the profiles "fall faster than" the
+   template, not merely "differ from" it (worked out from their Table 2: at 5 widths after the peak they keep 0.3% to
+   1.4% of the peak, the template 7.6%). Why the test is weak, with the numbers: the last section of the note of
+   test 16. Simulated decays of all stars with one of the profiles exist (thresholds 10.0 and 8.6 in place of 9.2
+   and 8.3, the rise mostly from one star and from a grid of stretches too short for the faster profile); the search
+   with them was not run, so they are not in the paper.
+3. **Section 6.3**: "proposed such an origin" is now "suggested such an origin"; the authors call it speculation.
+
+The Acknowledgments name Claude Fable 5.2 and are unchanged. For the record: about 100 words of the text as it now
+stands (the limb credit, one sentence in Section 2.3, the motive in the abstract and the Introduction, the end in
+hours in the abstract and the Conclusions) were drafted on 7 December by Claude Opus 5.5 and read against their
+sources by Claude Fable 5.2 on 8 December; item 2 of Section 9.3 is rewritten.
+
+About 60 words more. Still 21 pages; the heading of Section 10 has the rest of its column below it in both builds; no
+heading at the foot of a column. Package repacked at 09:25 and compiled in arXiv's TeX Live 2025 state: four passes,
+21 pages, no error, no unresolved reference, all fonts embedded.

@@ -62,7 +62,7 @@ rebuild them.
 ## About this copy
 
 The work has been done since 13 November 2026 in a private repository. This public repository is a copy of its
-files as of 4 December 2026, without the commit history. The project's dated journal is kept privately, and so
+files as of 8 December 2026, without the commit history. The project's dated journal is kept privately, and so
 are first drafts of papers on the other three ideas, which have not been reviewed.
 
 ## Licence
